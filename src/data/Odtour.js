@@ -22,7 +22,7 @@ export const tours = {
     },
     {
       id: "wild",
-      name: "Wildlife and Adventure Tours",
+      name: "Wildlife Tours",
       days: 2,
       nights: 1,
       start: "Chilika",

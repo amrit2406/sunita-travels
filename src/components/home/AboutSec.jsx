@@ -1,96 +1,105 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaBuilding, FaPlane, FaSmile } from "react-icons/fa";
-import { useMediaQuery } from "react-responsive";
+import { FaBuilding, FaPlane, FaSmile, FaStar } from "react-icons/fa";
 
 export default function AboutSection() {
-  const isMobile = useMediaQuery({ maxWidth: 768 });
-
   return (
-    <section className="bg-white text-zinc-900 py-18 px-6 sm:px-10 lg:px-20">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 items-center gap-16 lg:gap-24">
-        
-        {/* Left: Image & Decorative Elements */}
-        <motion.div
-          className="relative order-2 lg:order-1"
-          initial={{ opacity: 0, x: isMobile ? 0 : -60 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-        >
-          <motion.div
-            className="w-full h-96 md:h-[500px] overflow-hidden rounded-3xl shadow-3xl transform -rotate-3"
-            whileHover={{ rotate: 0, scale: 1.02 }}
-            transition={{ duration: 0.5 }}
-          >
-            <img 
-              src="https://img.freepik.com/free-photo/travel-concept-with-landmarks_23-2149153256.jpg?ga=GA1.1.968781606.1742631930&semt=ais_hybrid&w=740&q=80" 
-              alt="Misty landscape of Eastern India"
-              className="w-full h-full object-cover"
-            />
-          </motion.div>
-          <div className="absolute -bottom-8 -left-8 w-48 h-48 rounded-full bg-[#b8860b] opacity-20 blur-2xl z-0"></div>
-          <div className="absolute -top-8 -right-8 w-40 h-40 rounded-full bg-rose-500 opacity-20 blur-2xl z-0"></div>
-          <div className="absolute bottom-10 right-10 w-24 h-24 rounded-full bg-green-500 opacity-20 blur-2xl z-0 hidden md:block"></div>
-        </motion.div>
+    <section className="relative py-16 px-6 md:px-16 bg-gradient-to-br from-gray-900 via-zinc-900 to-black overflow-hidden text-white">
+      {/* Background glow elements */}
+      <div className="absolute inset-0">
+        <div className="absolute top-0 left-0 w-80 h-80 bg-teal-600/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-emerald-600/20 rounded-full blur-3xl translate-x-1/2 translate-y-1/2"></div>
+      </div>
 
-        {/* Right: Text Content */}
+      <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        {/* Left Text Content */}
         <motion.div
-          className="order-1 lg:order-2"
-          initial={{ opacity: 0, x: isMobile ? 0 : 60 }}
+          initial={{ opacity: 0, x: -60 }}
           whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="space-y-8"
         >
-          <div className="flex items-center gap-4 mb-4">
-            <h2 className="text-4xl md:text-5xl font-extrabold text-zinc-900 leading-tight tracking-tight">
-              Crafting Unforgettable Journeys
-            </h2>
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-teal-900/40 to-emerald-900/40 text-teal-300 text-sm font-medium px-4 py-1.5 rounded-full mb-4 border border-teal-700/40">
+            <FaStar className="text-teal-400" />
+            About Us
           </div>
-          <motion.div
-            className="h-1.5 w-24 bg-gradient-to-r from-[#b8860b] to-[#8b6508] rounded-full mb-8"
-            initial={{ scaleX: 0 }}
-            whileInView={{ scaleX: 1 }}
-            transition={{ duration: 0.6 }}
-          ></motion.div>
-          <p className="text-xl text-zinc-600 mb-6 font-light">
-            With decades of experience, we are your premier choice for curated adventures across the mesmerizing landscapes of Eastern India.
+
+          <h2 className="text-4xl md:text-5xl font-bold font-serif leading-tight">
+            Discover{" "}
+            <span className="bg-gradient-to-r from-teal-400 to-emerald-400 bg-clip-text text-transparent">
+              Unforgettable Journeys
+            </span>
+          </h2>
+
+          <div className="w-24 h-1.5 bg-gradient-to-r from-teal-500 to-emerald-500 rounded-full"></div>
+
+          <p className="text-lg text-gray-300">
+            Sunita Travels curates exclusive experiences that awaken your soul,
+            connecting you deeply with Eastern India's rich culture and
+            breathtaking landscapes.
           </p>
-          <p className="text-base text-zinc-700 mb-8 leading-relaxed">
-            Our passion lies in revealing the soul of the region, from the misty hills of Darjeeling to the enigmatic Sundarbans, and the vibrant heritage of Kolkata. We promise not just a trip, but an <b>authentic, luxurious, and personalized</b> experience that will create cherished memories for a lifetime.
+
+          <p className="text-gray-400 leading-relaxed">
+            Every itinerary is carefully designed with passion and precision,
+            offering you authentic moments with lasting memories. Embrace the
+            adventure of a lifetime, wrapped in comfort and style.
           </p>
-          
+
           {/* Stats */}
-          <motion.div
-            className="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-10"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={{
-              hidden: {},
-              visible: {
-                transition: { staggerChildren: 0.2 }
-              }
-            }}
-          >
+          <div className="grid grid-cols-3 gap-6 mt-10">
             {[
-              { icon: <FaBuilding />, value: "15+", label: "Years in Business" },
-              { icon: <FaPlane />, value: "2500+", label: "Happy Travelers" },
-              { icon: <FaSmile />, value: "100%", label: "Satisfaction Rate" }
+              {
+                icon: <FaBuilding className="text-teal-400 text-3xl" />,
+                value: "15+",
+                label: "Years Experience",
+              },
+              {
+                icon: <FaPlane className="text-teal-400 text-3xl" />,
+                value: "2500+",
+                label: "Happy Travelers",
+              },
+              {
+                icon: <FaSmile className="text-teal-400 text-3xl" />,
+                value: "100%",
+                label: "Satisfaction",
+              },
             ].map((stat, idx) => (
               <motion.div
                 key={idx}
-                className="flex flex-col items-center text-center"
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6 }}
+                className="bg-zinc-900/60 p-6 rounded-xl border border-zinc-700 text-center hover:border-teal-500 transition-all duration-300"
+                whileHover={{ y: -5, transition: { duration: 0.3 } }}
               >
-                <div className="text-3xl text-[#b8860b] mb-2">{stat.icon}</div>
-                <span className="text-3xl font-bold text-zinc-900">{stat.value}</span>
-                <span className="text-sm text-zinc-600">{stat.label}</span>
+                <div className="flex justify-center mb-3">{stat.icon}</div>
+                <motion.span
+                  className="text-3xl font-bold text-white block"
+                  initial={{ opacity: 0, scale: 0.5 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.5, delay: idx * 0.1 }}
+                >
+                  {stat.value}
+                </motion.span>
+                <span className="text-gray-400 text-sm block mt-1">
+                  {stat.label}
+                </span>
               </motion.div>
             ))}
-          </motion.div>
+          </div>
+        </motion.div>
+
+        {/* Right Image */}
+        <motion.div
+          initial={{ opacity: 0, x: 60 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="rounded-2xl overflow-hidden shadow-2xl"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop"
+            alt="Travel Landscape"
+            className="w-full object-cover h-[400px] lg:h-[500px]"
+          />
         </motion.div>
       </div>
     </section>

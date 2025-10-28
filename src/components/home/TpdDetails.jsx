@@ -13,6 +13,8 @@ import {
   FaUser,
   FaChild,
   FaComment,
+  FaCompass,
+  FaTag
 } from "react-icons/fa";
 import { ChevronDown, CheckCircle, ArrowLeft } from "lucide-react";
 import { useParams, useNavigate } from "react-router-dom";
@@ -165,12 +167,12 @@ export default function PackageDetailsPage() {
   // If package not found, show error page with debugging info
   if (!pkg) {
     return (
-      <div className="min-h-screen flex items-center justify-center p-8 bg-gradient-to-br from-stone-50 to-amber-50">
+      <div className="min-h-screen flex items-center justify-center p-8 bg-gradient-to-br from-teal-50 to-white">
         <div className="max-w-xl text-center">
-          <h2 className="text-2xl font-bold mb-4 text-red-500">
+          <h2 className="text-2xl font-bold mb-4 text-teal-700">
             Package Not Found
           </h2>
-          <p className="text-zinc-600 mb-6">
+          <p className="text-gray-600 mb-6">
             The package you're looking for doesn't exist or may have been
             removed.
           </p>
@@ -184,13 +186,13 @@ export default function PackageDetailsPage() {
           <div className="flex gap-3 justify-center">
             <button
               onClick={() => navigate(-1)}
-              className="px-4 py-2 rounded-md bg-amber-500 text-white"
+              className="px-4 py-2 rounded-md bg-gradient-to-r from-teal-600 to-emerald-500 text-white"
             >
               Go Back
             </button>
             <button
               onClick={() => navigate("/")}
-              className="px-4 py-2 rounded-md border border-zinc-300"
+              className="px-4 py-2 rounded-md border border-teal-300"
             >
               Home
             </button>
@@ -205,14 +207,14 @@ export default function PackageDetailsPage() {
     pkg.shortItinerary || pkg.itinerary.map((item) => item.detail);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-stone-50 to-amber-50 text-gray-800 font-inter antialiased relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-teal-50 to-white text-gray-800 font-inter antialiased relative overflow-hidden">
       {/* Hero Banner */}
-      <div className="relative h-[400px] overflow-hidden">
+      <div className="relative h-96 md:h-[500px] overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center transform scale-105 transition-transform duration-10000 hover:scale-110"
           style={{ backgroundImage: `url(${pkg.banner || pkg.heroImage})` }}
         ></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-gray-900/90 via-gray-800/60 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
         <div className="absolute inset-0 flex items-center justify-center">
           <motion.div
             initial={{ opacity: 0, y: 60 }}
@@ -220,37 +222,28 @@ export default function PackageDetailsPage() {
             transition={{ duration: 1, ease: "easeOut" }}
             className="text-center z-10 px-4"
           >
-            <h1
-              className="text-2xl md:text-4xl font-bold mb-4 tracking-wide"
-              style={{
-                color: "#e8bb47ff", // Darker golden color
-                textShadow: "0 4px 12px rgba(0,0,0,0.3)",
-              }}
-            >
+            <h1 className="text-3xl md:text-5xl font-bold mb-4 tracking-wide text-white">
               {pkg.name}
             </h1>
-            {/* <div className="flex flex-wrap items-center justify-center gap-4 text-white">
+            <div className="flex flex-wrap items-center justify-center gap-4 text-white">
               <div className="flex items-center gap-2">
-                <FaMapMarkerAlt className="text-[#D4A017]" />
+                <FaMapMarkerAlt className="text-teal-300" />
                 <span>{pkg.location}</span>
               </div>
               <div className="flex items-center gap-2">
-                <FaClock className="text-[#D4A017]" />
+                <FaClock className="text-teal-300" />
                 <span>{pkg.duration}</span>
               </div>
               <div className="flex items-center gap-2">
-                <FaUsers className="text-[#D4A017]" />
+                <FaUsers className="text-teal-300" />
                 <span>{pkg.groupSize}</span>
               </div>
               <div className="flex items-center gap-2">
-                <FaStar className="text-[#D4A017]" />
+                <FaStar className="text-teal-300" />
                 <span>{pkg.rating}</span>
               </div>
-            </div> */}
-            <div
-              className="w-24 h-1.5 mx-auto rounded-full mt-4"
-              style={{ backgroundColor: "#efb010ff" }}
-            ></div>
+            </div>
+            <div className="w-24 h-1.5 mx-auto rounded-full mt-4 bg-gradient-to-r from-teal-400 to-emerald-400"></div>
           </motion.div>
         </div>
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
@@ -272,18 +265,18 @@ export default function PackageDetailsPage() {
       </div>
 
       {/* Main Content Container */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 relative z-10 flex flex-col lg:flex-row gap-4">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16 relative z-10 flex flex-col lg:flex-row gap-8">
         {/* Left Content */}
         <div className="w-full lg:w-2/3">
           {/* Sticky Tabs Navigation */}
-          <div className="sticky top-20 z-30 bg-white/90 backdrop-blur-md rounded-xl shadow-md mb-8 border border-amber-200">
+          <div className="sticky top-20 z-30 bg-white/90 backdrop-blur-md rounded-xl shadow-sm mb-8 border border-gray-100">
             <div className="flex overflow-x-auto">
               <button
                 onClick={() => scrollToSection("overview")}
                 className={`flex-1 py-4 px-6 text-center font-medium transition-colors ${
                   activeTab === "overview"
-                    ? "text-amber-900 bg-amber-100"
-                    : "text-gray-600 hover:text-amber-800"
+                    ? "text-teal-900 bg-teal-100"
+                    : "text-gray-600 hover:text-teal-800"
                 }`}
               >
                 Overview
@@ -292,8 +285,8 @@ export default function PackageDetailsPage() {
                 onClick={() => scrollToSection("glance")}
                 className={`flex-1 py-4 px-6 text-center font-medium transition-colors ${
                   activeTab === "glance"
-                    ? "text-amber-900 bg-amber-100"
-                    : "text-gray-600 hover:text-amber-800"
+                    ? "text-teal-900 bg-teal-100"
+                    : "text-gray-600 hover:text-teal-800"
                 }`}
               >
                 Quick Glance
@@ -302,8 +295,8 @@ export default function PackageDetailsPage() {
                 onClick={() => scrollToSection("itinerary")}
                 className={`flex-1 py-4 px-6 text-center font-medium transition-colors ${
                   activeTab === "itinerary"
-                    ? "text-amber-900 bg-amber-100"
-                    : "text-gray-600 hover:text-amber-800"
+                    ? "text-teal-900 bg-teal-100"
+                    : "text-gray-600 hover:text-teal-800"
                 }`}
               >
                 Itinerary
@@ -312,8 +305,8 @@ export default function PackageDetailsPage() {
                 onClick={() => scrollToSection("gallery")}
                 className={`flex-1 py-4 px-6 text-center font-medium transition-colors ${
                   activeTab === "gallery"
-                    ? "text-amber-900 bg-amber-100"
-                    : "text-gray-600 hover:text-amber-800"
+                    ? "text-teal-900 bg-teal-100"
+                    : "text-gray-600 hover:text-teal-800"
                 }`}
               >
                 Gallery
@@ -321,14 +314,14 @@ export default function PackageDetailsPage() {
             </div>
           </div>
 
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-xl overflow-hidden border border-amber-100">
+          <div className="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
             {/* Introduction */}
             <div
               ref={overviewRef}
-              className="relative p-8 px-2 bg-gradient-to-br from-stone-50 via-amber-50/30 to-stone-100 border-b border-amber-100"
+              className="relative p-8 px-2 bg-gradient-to-br from-teal-50 to-white border-b border-gray-100"
             >
-              {/* Left Golden Accent Line */}
-              <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-yellow-700 via-[#B8860B] to-yellow-500 rounded-r-full shadow-lg"></div>
+              {/* Left Teal Accent Line */}
+              <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-teal-600 to-emerald-500 rounded-r-full shadow-lg"></div>
 
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
@@ -339,11 +332,12 @@ export default function PackageDetailsPage() {
               >
                 {/* Heading */}
                 <div className="flex items-center justify-between mb-8 flex-wrap gap-4">
-                  <h2 className="text-3xl font-extrabold text-[#B8860B] flex items-center gap-3">
+                  <h2 className="text-3xl font-extrabold text-teal-800 flex items-center gap-3">
+                    <FaCompass className="text-teal-600" />
                     Overview
                   </h2>
 
-                  <span className="text-sm font-medium px-5 py-2 rounded-full bg-yellow-100 text-yellow-800 border border-yellow-300 shadow-sm">
+                  <span className="text-sm font-medium px-5 py-2 rounded-full bg-gradient-to-r from-teal-100 to-emerald-100 text-teal-800 border border-teal-200 shadow-sm">
                     {pkg.duration}
                   </span>
                 </div>
@@ -358,7 +352,7 @@ export default function PackageDetailsPage() {
             {/* Quick Glance Section */}
             <section
               ref={glanceRef}
-              className="relative bg-gradient-to-r from-stone-50 to-amber-50 border-b border-amber-100"
+              className="relative bg-gradient-to-r from-teal-50 to-white border-b border-gray-100"
             >
               <div className="max-w-6xl mx-auto p-8 px-6">
                 <motion.div
@@ -369,12 +363,12 @@ export default function PackageDetailsPage() {
                 >
                   {/* Heading */}
                   <div className="flex items-center justify-between mb-10">
-                    <h2 className="text-3xl font-extrabold tracking-tight text-[#B8860B] flex items-center">
-                      <span className="bg-gradient-to-r from-yellow-700 to-yellow-500 bg-clip-text text-transparent">
+                    <h2 className="text-3xl font-extrabold tracking-tight text-teal-800 flex items-center">
+                      <span className="bg-gradient-to-r from-teal-600 to-emerald-500 bg-clip-text text-transparent">
                         Quick Glance
                       </span>
                     </h2>
-                    <span className="ml-4 text-sm font-semibold px-4 py-1.5 rounded-full bg-yellow-100 text-yellow-800 border border-yellow-300 shadow-sm">
+                    <span className="ml-4 text-sm font-semibold px-4 py-1.5 rounded-full bg-gradient-to-r from-teal-100 to-emerald-100 text-teal-800 border border-teal-200 shadow-sm">
                       {shortItinerary.length} Days
                     </span>
                   </div>
@@ -384,11 +378,11 @@ export default function PackageDetailsPage() {
                     {shortItinerary.map((item, idx) => (
                       <div
                         key={idx}
-                        className="flex items-start p-6 rounded-2xl bg-white shadow-md border border-amber-100 hover:shadow-xl hover:border-yellow-400 transition-all duration-300"
+                        className="flex items-start p-6 rounded-2xl bg-white shadow-sm border border-gray-100 hover:shadow-md hover:border-teal-300 transition-all duration-300"
                       >
                         {/* Number Badge */}
-                        <div className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center mr-5 bg-gradient-to-br from-yellow-100 to-yellow-50 border border-yellow-300 shadow-inner">
-                          <span className="font-bold text-[#B8860B] text-lg">
+                        <div className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center mr-5 bg-gradient-to-br from-teal-100 to-emerald-100 border border-teal-200 shadow-inner">
+                          <span className="font-bold text-teal-800 text-lg">
                             {idx + 1}
                           </span>
                         </div>
@@ -405,7 +399,7 @@ export default function PackageDetailsPage() {
             </section>
 
             {/* Pricing & Inclusions Section */}
-            <section className="relative bg-gradient-to-r from-stone-50 to-amber-50 border-b border-amber-100">
+            <section className="relative bg-gradient-to-r from-teal-50 to-white border-b border-gray-100">
               <div className="max-w-4xl mx-auto p-8 px-6">
                 <motion.div
                   initial={{ opacity: 0, y: 40 }}
@@ -416,8 +410,8 @@ export default function PackageDetailsPage() {
                   {/* Cards in Column */}
                   <div className="flex flex-col gap-6">
                     {/* Price Includes */}
-                    <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-md border border-amber-100 hover:shadow-lg hover:border-yellow-400 transition-all duration-300">
-                      <h3 className="text-xl font-semibold text-[#B8860B] mb-4">
+                    <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-md hover:border-teal-300 transition-all duration-300">
+                      <h3 className="text-xl font-semibold text-teal-800 mb-4">
                         What's Included
                       </h3>
                       <ul className="list-disc list-inside text-gray-700 space-y-2">
@@ -428,8 +422,8 @@ export default function PackageDetailsPage() {
                     </div>
 
                     {/* Price Excludes */}
-                    <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-md border border-amber-100 hover:shadow-lg hover:border-yellow-400 transition-all duration-300">
-                      <h3 className="text-xl font-semibold text-[#B8860B] mb-4">
+                    <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-md hover:border-teal-300 transition-all duration-300">
+                      <h3 className="text-xl font-semibold text-teal-800 mb-4">
                         What's Excluded
                       </h3>
                       <ul className="list-disc list-inside text-gray-700 space-y-2">
@@ -444,7 +438,7 @@ export default function PackageDetailsPage() {
             </section>
 
             {/* What to Expect Section */}
-            <section className="relative bg-gradient-to-r from-stone-50 to-amber-50">
+            <section className="relative bg-gradient-to-r from-teal-50 to-white">
               <div className="max-w-6xl mx-auto p-8 px-6">
                 <motion.div
                   initial={{ opacity: 0, y: 40 }}
@@ -453,8 +447,8 @@ export default function PackageDetailsPage() {
                   viewport={{ once: true }}
                 >
                   {/* Heading */}
-                  <h2 className="text-3xl font-extrabold mb-10 text-[#B8860B] flex items-center gap-3">
-                    <span className="bg-gradient-to-r from-yellow-700 to-yellow-500 bg-clip-text text-transparent">
+                  <h2 className="text-3xl font-extrabold mb-10 text-teal-800 flex items-center gap-3">
+                    <span className="bg-gradient-to-r from-teal-600 to-emerald-500 bg-clip-text text-transparent">
                       What to Expect
                     </span>
                   </h2>
@@ -464,12 +458,12 @@ export default function PackageDetailsPage() {
                     {(pkg.expect || pkg.whatToExpect).map((item, idx) => (
                       <div
                         key={idx}
-                        className="flex items-start p-6 rounded-2xl bg-white shadow-md border border-amber-100 hover:shadow-lg hover:border-yellow-400 transition-all duration-300 group"
+                        className="flex items-start p-6 rounded-2xl bg-white shadow-sm border border-gray-100 hover:shadow-md hover:border-teal-300 transition-all duration-300 group"
                       >
                         {/* Icon Badge */}
                         <div className="flex-shrink-0 mr-5">
-                          <div className="w-10 h-10 rounded-full flex items-center justify-center bg-gradient-to-br from-yellow-100 to-yellow-50 border border-yellow-300 shadow-inner transition-transform duration-300 group-hover:scale-110">
-                            <FaCheck className="text-[#B8860B]" />
+                          <div className="w-10 h-10 rounded-full flex items-center justify-center bg-gradient-to-br from-teal-100 to-emerald-100 border border-teal-200 shadow-inner transition-transform duration-300 group-hover:scale-110">
+                            <FaCheck className="text-teal-700" />
                           </div>
                         </div>
 
@@ -487,7 +481,7 @@ export default function PackageDetailsPage() {
             {/* Detailed Itinerary */}
             <div
               ref={itineraryRef}
-              className="p-8 px-6 bg-gradient-to-br from-amber-50 to-stone-50"
+              className="p-8 px-6 bg-gradient-to-br from-white to-teal-50"
             >
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
@@ -497,10 +491,10 @@ export default function PackageDetailsPage() {
               >
                 {/* Header */}
                 <div className="flex items-center justify-between mb-10">
-                  <h2 className="text-3xl font-extrabold text-[#B8860B]">
+                  <h2 className="text-3xl font-extrabold text-teal-800">
                     Detailed Itinerary
                   </h2>
-                  <span className="text-sm font-semibold px-5 py-2 rounded-full bg-yellow-100 text-yellow-800 border border-yellow-300 shadow-sm">
+                  <span className="text-sm font-semibold px-5 py-2 rounded-full bg-gradient-to-r from-teal-100 to-emerald-100 text-teal-800 border border-teal-200 shadow-sm">
                     Day by Day
                   </span>
                 </div>
@@ -508,7 +502,7 @@ export default function PackageDetailsPage() {
                 {/* Timeline */}
                 <div className="relative pl-0 md:pl-10">
                   {/* Vertical Line */}
-                  <div className="absolute hidden sm:block top-0 left-16 bottom-0 w-0.5 bg-gradient-to-b from-yellow-400 to-yellow-600"></div>
+                  <div className="absolute hidden sm:block top-0 left-16 bottom-0 w-0.5 bg-gradient-to-b from-teal-400 to-emerald-400"></div>
 
                   {/* Itinerary Items */}
                   <div className="space-y-10">
@@ -523,14 +517,14 @@ export default function PackageDetailsPage() {
                       >
                         {/* Day Badge */}
                         <div className="relative z-10 hidden sm:block">
-                          <span className="w-12 h-12 flex items-center justify-center rounded-full text-white font-bold text-lg shadow-md bg-gradient-to-br from-yellow-700 to-yellow-500">
+                          <span className="w-12 h-12 flex items-center justify-center rounded-full text-white font-bold text-lg shadow-md bg-gradient-to-br from-teal-600 to-emerald-500">
                             {idx + 1}
                           </span>
                         </div>
 
                         {/* Card Content */}
-                        <div className="flex-1 bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-md border border-amber-100 hover:shadow-lg hover:border-yellow-400 transition-all duration-300">
-                          <h3 className="text-xl font-semibold text-[#B8860B] mb-2">
+                        <div className="flex-1 bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-md hover:border-teal-300 transition-all duration-300">
+                          <h3 className="text-xl font-semibold text-teal-800 mb-2">
                             {day.day}
                           </h3>
                           <p className="text-gray-700 leading-relaxed">
@@ -547,7 +541,7 @@ export default function PackageDetailsPage() {
             {/* Gallery */}
             <div
               ref={galleryRef}
-              className="p-8 px-6 bg-gradient-to-br from-amber-50 via-stone-50 to-amber-100/20"
+              className="p-8 px-6 bg-gradient-to-br from-teal-50 via-white to-teal-100/20"
             >
               <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
@@ -557,10 +551,10 @@ export default function PackageDetailsPage() {
               >
                 {/* Header */}
                 <div className="flex items-center justify-between mb-12">
-                  <h2 className="text-3xl font-extrabold text-[#B8860B] flex items-center gap-3">
+                  <h2 className="text-3xl font-extrabold text-teal-800 flex items-center gap-3">
                     Gallery
                   </h2>
-                  <span className="text-sm font-semibold px-5 py-2 rounded-full bg-yellow-100 text-yellow-800 border border-yellow-300 shadow-sm">
+                  <span className="text-sm font-semibold px-5 py-2 rounded-full bg-gradient-to-r from-teal-100 to-emerald-100 text-teal-800 border border-teal-200 shadow-sm">
                     {pkg.gallery.length} Photos
                   </span>
                 </div>
@@ -574,7 +568,7 @@ export default function PackageDetailsPage() {
                       whileInView={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: idx * 0.1 }}
                       viewport={{ once: true }}
-                      className="relative group overflow-hidden rounded-2xl shadow-lg border border-amber-100 hover:border-amber-300 hover:shadow-xl transition-all duration-500"
+                      className="relative group overflow-hidden rounded-2xl shadow-sm border border-gray-100 hover:border-teal-300 hover:shadow-md transition-all duration-500"
                     >
                       {/* Image */}
                       <img
@@ -599,18 +593,16 @@ export default function PackageDetailsPage() {
             {/* Back Button */}
             <button
               onClick={() => navigate(-1)}
-              className="flex items-center gap-2 text-amber-700 hover:text-amber-900 transition-colors font-medium"
+              className="flex items-center gap-2 text-teal-700 hover:text-teal-900 transition-colors font-medium"
             >
               <ArrowLeft size={16} />
               <span>Back to Packages</span>
             </button>
 
             {/* Tour Information */}
-            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-md border border-amber-100">
-              <h3
-                className="text-xl font-bold mb-4"
-                style={{ color: "#B8860B" }}
-              >
+            <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-xl font-bold mb-4 text-teal-800 flex items-center gap-2">
+                <FaCompass />
                 Tour Information
               </h3>
               <div className="space-y-3">
@@ -640,25 +632,23 @@ export default function PackageDetailsPage() {
             </div>
 
             {/* Plan Your Journey Form */}
-            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-md border border-amber-100">
-              <h3
-                className="text-xl font-bold mb-4"
-                style={{ color: "#B8860B" }}
-              >
+            <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+              <h3 className="text-xl font-bold mb-4 text-teal-800 flex items-center gap-2">
+                <FaCalendarAlt />
                 Plan Your Journey
               </h3>
               <p className="text-center my-6">
                 Call us:{" "}
                 <a
                   href="tel:+919337124745"
-                  className="text-yellow-700 hover:underline"
+                  className="text-teal-700 hover:underline"
                 >
                   +91 9337124745
                 </a>{" "}
                 /{" "}
                 <a
                   href="tel:+918456840041"
-                  className="text-yellow-700 hover:underline"
+                  className="text-teal-700 hover:underline"
                 >
                   +91 8456840041
                 </a>{" "}
@@ -675,7 +665,7 @@ export default function PackageDetailsPage() {
                     value={formData.name}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -688,7 +678,7 @@ export default function PackageDetailsPage() {
                     value={formData.number}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -701,7 +691,7 @@ export default function PackageDetailsPage() {
                     value={formData.email}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -714,7 +704,7 @@ export default function PackageDetailsPage() {
                     value={formData.arrivalDate}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -727,7 +717,7 @@ export default function PackageDetailsPage() {
                     value={formData.departureDate}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -741,7 +731,7 @@ export default function PackageDetailsPage() {
                     onChange={handleInputChange}
                     required
                     min="1"
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -754,7 +744,7 @@ export default function PackageDetailsPage() {
                     value={formData.children}
                     onChange={handleInputChange}
                     min="0"
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   />
                 </div>
                 <div>
@@ -766,15 +756,17 @@ export default function PackageDetailsPage() {
                     value={formData.message}
                     onChange={handleInputChange}
                     rows="3"
-                    className="w-full px-4 py-2 border border-amber-200 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500"
+                    className="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   ></textarea>
                 </div>
-                <button
+                <motion.button
                   type="submit"
-                  className="w-full py-3 bg-amber-700 text-white font-medium rounded-lg hover:bg-amber-800 transition-colors"
+                  className="w-full py-3 bg-gradient-to-r from-teal-600 to-emerald-500 text-white font-medium rounded-lg shadow-sm hover:from-teal-700 hover:to-emerald-600 hover:shadow-md transition-all duration-300"
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
                 >
                   Send Enquiry
-                </button>
+                </motion.button>
               </form>
             </div>
           </div>

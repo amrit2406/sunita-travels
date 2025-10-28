@@ -1,7 +1,13 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { FaCalendarAlt, FaUser, FaQuoteLeft, FaArrowRight } from "react-icons/fa";
+import {
+  FaCalendarAlt,
+  FaUser,
+  FaQuoteLeft,
+  FaArrowRight,
+  FaBook,
+} from "react-icons/fa";
 // Import images from assets
 import odishaTripImg from "../assets/OdishaRoad.jpg";
 import konarkTempleImg from "../assets/konark.jpg";
@@ -52,7 +58,7 @@ Lastly, fuel up before heading to distant attractions like Nandankanan Zoo or Kh
   const BlogPostCard = ({ post }) => {
     return (
       <motion.div
-        className="bg-gradient-to-br from-yellow-50 to-white rounded-2xl shadow-lg overflow-hidden transform transition-all duration-500 hover:-translate-y-3 hover:shadow-xl group"
+        className="bg-white rounded-2xl shadow-sm overflow-hidden transform transition-all duration-500 hover:-translate-y-2 hover:shadow-md border border-gray-100 group"
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
@@ -63,38 +69,38 @@ Lastly, fuel up before heading to distant attractions like Nandankanan Zoo or Kh
           <img
             src={post.imageUrl}
             alt={post.title}
-            className="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110"
+            className="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <div className="absolute top-4 left-4 z-20">
-            <span className="bg-yellow-700 text-white px-3 py-1 rounded-full text-xs font-bold shadow-md flex items-center gap-1">
+            <span className="bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-3 py-1.5 rounded-full text-xs font-bold shadow-md flex items-center gap-1">
               <FaCalendarAlt className="text-xs" />
               {post.date}
             </span>
           </div>
         </div>
-        
+
         <div className="p-6 flex flex-col">
           <div className="flex items-center gap-2 mb-3">
-            <FaUser className="text-yellow-600" />
-            <span className="text-sm text-yellow-700">{post.author}</span>
+            <FaUser className="text-teal-600" />
+            <span className="text-sm text-gray-600">{post.author}</span>
           </div>
-          
-          <h3 className="text-xl font-bold text-yellow-800 mb-3 group-hover:text-yellow-600 transition-colors">
+
+          <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-teal-700 transition-colors">
             {post.title}
           </h3>
-          
+
           <div className="relative mb-4">
-            <FaQuoteLeft className="absolute -top-2 -left-2 text-yellow-200 text-2xl" />
-            <p className="text-yellow-900 text-sm pl-4 line-clamp-3">
+            <FaQuoteLeft className="absolute -top-2 -left-2 text-teal-100 text-2xl" />
+            <p className="text-gray-600 text-sm pl-4 line-clamp-3">
               {post.description}
             </p>
           </div>
-          
+
           <div className="mt-auto pt-4">
             <Link
               to={`/blog/${post.id}`}
               state={{ post }}
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-yellow-600 to-yellow-800 text-white px-4 py-2 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-md"
+              className="inline-flex items-center gap-2 bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-4 py-2.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-md"
             >
               <span>Read More</span>
               <FaArrowRight className="text-sm" />
@@ -108,50 +114,60 @@ Lastly, fuel up before heading to distant attractions like Nandankanan Zoo or Kh
   return (
     <>
       {/* Blog Hero Section */}
-      <section className="relative pt-32 pb-20 bg-gradient-to-br from-yellow-300 via-yellow-100 to-white overflow-hidden">
+      <section className="relative pt-32 pb-20 bg-gradient-to-br from-teal-50 to-white overflow-hidden">
         {/* Decorative elements */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-yellow-200 rounded-full filter blur-3xl opacity-30 -translate-y-1/2 translate-x-1/2"></div>
-        <div className="absolute bottom-0 left-0 w-72 h-72 bg-yellow-300 rounded-full filter blur-3xl opacity-20 translate-y-1/2 -translate-x-1/2"></div>
-        
+        <div className="absolute top-0 right-0 w-80 h-80 bg-teal-200/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-200/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+
         <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
-          <div className="inline-block bg-yellow-700 text-yellow-100 text-sm font-medium px-4 py-1 rounded-full mb-6">
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-teal-100 to-emerald-100 text-teal-800 text-sm font-medium px-4 py-1.5 rounded-full mb-6 border border-teal-200">
+            <FaBook className="text-teal-600" />
             TRAVEL INSIGHTS
           </div>
-          <h1 className="text-5xl md:text-6xl font-extrabold text-yellow-800 mb-6 tracking-tight leading-tight">
-            Our <span className="text-yellow-600">Travel Blog</span>
+
+          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+            Our{" "}
+            <span className="bg-gradient-to-r from-teal-600 to-emerald-500 bg-clip-text text-transparent">
+              Travel Blog
+            </span>
           </h1>
-          <p className="text-lg md:text-xl text-yellow-900 font-light max-w-2xl mx-auto leading-relaxed">
-            Discover travel tips, destination guides, and insider stories to inspire your next Eastern India adventure.
+
+          <p className="text-lg md:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+            Explore expert travel tips, destination highlights, and inspiring
+            stories from our journeys across Odisha, India, and beyond. Let your
+            next adventure begin here.
           </p>
-          <div className="mt-8 flex justify-center space-x-4">
-            <div className="h-1 w-12 bg-yellow-500 rounded-full"></div>
-            <div className="h-1 w-6 bg-yellow-300 rounded-full"></div>
-            <div className="h-1 w-8 bg-yellow-400 rounded-full"></div>
+
+          <div className="mt-8 flex justify-center">
+            <div className="h-1.5 w-24 bg-gradient-to-r from-teal-600 to-emerald-500 rounded-full"></div>
           </div>
         </div>
       </section>
 
       {/* Blog Posts Section */}
       <section className="max-w-6xl mx-auto px-6 py-20">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-yellow-800 mb-4">Latest Travel Stories</h2>
-          <p className="text-yellow-700 max-w-2xl mx-auto">
-            Get inspired by our collection of travel experiences, tips, and guides for exploring Eastern India.
+        {/* <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Latest Travel Stories
+          </h2>
+          <p className="text-gray-600 max-w-2xl mx-auto">
+            Get inspired by our collection of travel experiences, tips, and
+            guides for exploring Eastern India.
           </p>
-        </div>
-        
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        </div> */}
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogPosts.map((post) => (
             <BlogPostCard key={post.id} post={post} />
           ))}
         </div>
-        
-        <div className="mt-16 text-center">
-          <button className="inline-flex items-center gap-2 border-2 border-yellow-600 text-yellow-700 px-6 py-3 rounded-full font-medium transition-all duration-300 hover:bg-yellow-600 hover:text-white">
+
+        {/* <div className="mt-16 text-center">
+          <button className="inline-flex items-center gap-2 border-2 border-teal-500 text-teal-700 px-6 py-3 rounded-full font-medium transition-all duration-300 hover:bg-teal-50 hover:border-teal-600">
             <span>View All Articles</span>
             <FaArrowRight className="text-sm" />
           </button>
-        </div>
+        </div> */}
       </section>
       <WhatsAppFloatingButton />
     </>

@@ -89,15 +89,15 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 text-gray-400">
               <li>
-                <a
+                <Link
                   href="/"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/tours"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
@@ -105,7 +105,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/gallery"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
@@ -113,7 +113,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/destination"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
@@ -121,7 +121,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/contact"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
@@ -129,7 +129,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/blog"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >

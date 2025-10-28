@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { motion } from "framer-motion";
 import {
   FaFacebookF,
   FaTwitter,
@@ -7,13 +8,14 @@ import {
   FaEnvelope,
   FaPhoneAlt,
   FaMapMarkerAlt,
+  FaWhatsapp,
 } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
   const [form, setForm] = useState({
     name: "",
-    email: "", // ✅ Added email state
+    email: "",
     number: "",
     arrival: "",
     departure: "",
@@ -31,7 +33,7 @@ export default function Footer() {
     const message = encodeURIComponent(
       `Booking Request:
         Name: ${form.name}
-        Email: ${form.email}            // ✅ Included email
+        Email: ${form.email}
         Phone: ${form.number}
         Arrival: ${form.arrival}
         Departure: ${form.departure}
@@ -50,33 +52,33 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-gradient-to-br from-zinc-900 to-zinc-950 text-white py-16 px-6 sm:px-10 lg:px-20 relative overflow-hidden">
+    <footer className="bg-gradient-to-br from-gray-900 to-gray-950 text-white py-16 px-6 sm:px-10 lg:px-20 relative overflow-hidden">
       {/* Background radial gradients */}
-      <div className="absolute top-0 right-0 w-64 h-64 rounded-full bg-amber-400 opacity-10 blur-3xl"></div>
-      <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-yellow-300 opacity-10 blur-3xl"></div>
+      <div className="absolute top-0 right-0 w-64 h-64 rounded-full bg-teal-400 opacity-10 blur-3xl"></div>
+      <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-emerald-400 opacity-10 blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-4 gap-12">
         {/* Left Column: Contact Info + Quick Links */}
         <div className="space-y-8">
           <div>
-            <h3 className="text-2xl font-extrabold text-amber-500 mb-4">
+            <h3 className="text-2xl font-bold text-teal-400 mb-4">
               Eastern India Travels
             </h3>
-            <address className="space-y-4 not-italic text-zinc-400">
-              <div className="flex  gap-3">
-                <FaMapMarkerAlt className="text-amber-500 text-xl" />
+            <address className="space-y-4 not-italic text-gray-400">
+              <div className="flex gap-3">
+                <FaMapMarkerAlt className="text-teal-400 text-xl mt-1" />
                 <span>
-                  Address - Plot no - 1934/6866, Kishan Nagar, Satya Vihar,{" "}
+                  Plot no - 1934/6866, Kishan Nagar, Satya Vihar,{" "}
                   <br /> Rasulgarh, Bhubaneswar, Odisha 751010
                 </span>
               </div>
               <div className="flex items-center gap-3">
-                <FaEnvelope className="text-amber-500 text-xl" />
+                <FaEnvelope className="text-teal-400 text-xl" />
                 <span>info@easternindiatravels.com</span>
               </div>
               <div className="flex items-center gap-3">
-                <FaPhoneAlt className="text-amber-500 text-xl" />
-                <span>+91 9337124745,+91 8456840041</span>
+                <FaPhoneAlt className="text-teal-400 text-xl" />
+                <span>+91 9337124745, +91 8456840041</span>
               </div>
             </address>
           </div>
@@ -85,50 +87,50 @@ export default function Footer() {
             <h3 className="text-xl font-bold text-white mb-4 uppercase">
               Quick Links
             </h3>
-            <ul className="space-y-2 text-zinc-400">
+            <ul className="space-y-2 text-gray-400">
               <li>
-                <Link
-                  to="/"
+                <a
+                  href="/"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Home
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/tours"
+                <a
+                  href="/tours"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Tours
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/gallery"
+                <a
+                  href="/gallery"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Gallery
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/destination"
+                <a
+                  href="/destination"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Destination
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/contact"
+                <a
+                  href="/contact"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Contact
                 </Link>
               </li>
               <li>
-                <Link
-                  to="/blog"
+                <a
+                  href="/blog"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Blog
@@ -139,53 +141,39 @@ export default function Footer() {
               <a
                 href="https://www.facebook.com/people/Eastern-India-Travels/61567136137827/?sk=grid"
                 aria-label="Facebook"
-                className="text-zinc-500 hover:text-amber-500 transition-colors duration-300 text-xl"
+                className="text-gray-500 hover:text-teal-400 transition-colors duration-300 text-xl"
               >
                 <FaFacebookF />
               </a>
               <a
                 href="https://www.instagram.com/easternindiatravels/"
                 aria-label="Instagram"
-                className="text-zinc-500 hover:text-amber-500 transition-colors duration-300 text-xl"
+                className="text-gray-500 hover:text-teal-400 transition-colors duration-300 text-xl"
               >
                 <FaInstagram />
               </a>
-              {/* <a
-                href="#"
-                aria-label="Twitter"
-                className="text-zinc-500 hover:text-amber-500 transition-colors duration-300 text-xl"
-              >
-                <FaTwitter />
-              </a>
-              <a
-                href="#"
-                aria-label="LinkedIn"
-                className="text-zinc-500 hover:text-amber-500 transition-colors duration-300 text-xl"
-              >
-                <FaLinkedinIn />
-              </a> */}
             </div>
           </div>
         </div>
 
         {/* Middle Columns: Tour Packages */}
-        <div className="lg:col-span-2 grid grid-cols-2 gap-8 text-zinc-400">
+        <div className="lg:col-span-2 grid grid-cols-2 gap-8 text-gray-400">
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">Odisha</h4>
             <p className="flex flex-col gap-1">
               <Link
                 to="/tour-package/devotional"
-                className="hover:text-yellow-400"
+                className="hover:text-teal-400"
               >
                 Devotional Tours
               </Link>
-              <Link to="/tour-package/tribal" className="hover:text-yellow-400">
+              <Link to="/tour-package/tribal" className="hover:text-teal-400">
                 Tribal Tours
               </Link>
-              <Link to="/tour-package/wild" className="hover:text-yellow-400">
+              <Link to="/tour-package/wild" className="hover:text-teal-400">
                 Wildlife & Adventure Tours
               </Link>
-              <Link to="/tour-package/senior" className="hover:text-yellow-400">
+              <Link to="/tour-package/senior" className="hover:text-teal-400">
                 Senior Citizen Tours
               </Link>
             </p>
@@ -198,25 +186,25 @@ export default function Footer() {
             <p className="flex flex-col gap-1">
               <Link
                 to="/popular-tours/north-east/offbeat"
-                className="hover:text-yellow-400"
+                className="hover:text-teal-400"
               >
                 Offbeat & Scenic Excursion
               </Link>
               <Link
                 to="/popular-tours/north-east/honeymoon"
-                className="hover:text-yellow-400"
+                className="hover:text-teal-400"
               >
                 Honeymoon Special Tours
               </Link>
               <Link
                 to="/popular-tours/north-east/combo"
-                className="hover:text-yellow-400"
+                className="hover:text-teal-400"
               >
                 Northeast Combo Tours
               </Link>
               <Link
                 to="/popular-tours/north-east/arunachal"
-                className="hover:text-yellow-400"
+                className="hover:text-teal-400"
               >
                 Arunchal Pradesh Tour
               </Link>
@@ -225,7 +213,7 @@ export default function Footer() {
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/assam" className="hover:text-yellow-400">
+              <Link to="/packages/assam" className="hover:text-teal-400">
                 Assam
               </Link>
             </h4>
@@ -236,7 +224,7 @@ export default function Footer() {
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/kolkata" className="hover:text-yellow-400">
+              <Link to="/packages/kolkata" className="hover:text-teal-400">
                 Kolkata
               </Link>
             </h4>
@@ -247,7 +235,7 @@ export default function Footer() {
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/up" className="hover:text-yellow-400">
+              <Link to="/packages/up" className="hover:text-teal-400">
                 Uttar Pradesh
               </Link>
             </h4>
@@ -258,7 +246,7 @@ export default function Footer() {
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/vizag" className="hover:text-yellow-400">
+              <Link to="/packages/vizag" className="hover:text-teal-400">
                 Vizag
               </Link>
             </h4>
@@ -267,7 +255,13 @@ export default function Footer() {
         </div>
 
         {/* Right Column: Booking Form */}
-        <div className="bg-zinc-800 p-3 rounded-xl shadow-lg space-y-4">
+        <motion.div 
+          className="bg-gray-800 p-6 rounded-xl shadow-lg space-y-4"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
           <h3 className="text-xl font-bold text-white mb-4 uppercase">
             Booking Request
           </h3>
@@ -277,7 +271,7 @@ export default function Footer() {
             placeholder="Name"
             value={form.name}
             onChange={handleChange}
-            className="w-full px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+            className="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
           />
           <input
             type="tel"
@@ -285,7 +279,7 @@ export default function Footer() {
             placeholder="Phone Number"
             value={form.number}
             onChange={handleChange}
-            className="w-full px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+            className="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
           />
           <input
             type="email"
@@ -293,11 +287,11 @@ export default function Footer() {
             placeholder="Email"
             value={form.email}
             onChange={handleChange}
-            className="w-full px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+            className="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
           />
           <div className="grid grid-cols-2 gap-4">
             <div className="flex flex-col">
-              <label htmlFor="arrival" className="text-sm text-zinc-400 mb-1">
+              <label htmlFor="arrival" className="text-sm text-gray-400 mb-1">
                 Arrival Date
               </label>
               <input
@@ -306,12 +300,12 @@ export default function Footer() {
                 name="arrival"
                 value={form.arrival}
                 onChange={handleChange}
-                className="px-2 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+                className="px-3 py-2 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
               />
             </div>
 
             <div className="flex flex-col">
-              <label htmlFor="departure" className="text-sm text-zinc-400 mb-1">
+              <label htmlFor="departure" className="text-sm text-gray-400 mb-1">
                 Departure Date
               </label>
               <input
@@ -320,7 +314,7 @@ export default function Footer() {
                 name="departure"
                 value={form.departure}
                 onChange={handleChange}
-                className="px-2 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+                className="px-3 py-2 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
               />
             </div>
           </div>
@@ -332,7 +326,7 @@ export default function Footer() {
               placeholder="No. of Persons"
               value={form.adults}
               onChange={handleChange}
-              className="px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+              className="px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
             />
             <input
               type="number"
@@ -340,7 +334,7 @@ export default function Footer() {
               placeholder="No. of Children"
               value={form.children}
               onChange={handleChange}
-              className="px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+              className="px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
             />
           </div>
           <textarea
@@ -348,31 +342,25 @@ export default function Footer() {
             placeholder="Message"
             value={form.message}
             onChange={handleChange}
-            className="w-full px-4 py-2 rounded-lg bg-zinc-900 border border-zinc-700 focus:outline-none focus:border-amber-500"
+            className="w-full px-4 py-3 rounded-lg bg-gray-900 border border-gray-700 focus:outline-none focus:border-teal-500 transition-colors"
           />
-          <button
+          <motion.button
             onClick={handleWhatsAppClick}
-            className="w-full bg-amber-500 hover:bg-amber-600 text-white py-3 rounded-lg font-semibold transition-colors duration-300"
+            className="w-full bg-gradient-to-r from-teal-600 to-emerald-500 hover:from-teal-700 hover:to-emerald-600 text-white py-3 rounded-lg font-semibold transition-all duration-300 flex items-center justify-center gap-2"
+            whileHover={{ scale: 1.02 }}
+            whileTap={{ scale: 0.98 }}
           >
+            <FaWhatsapp />
             Send via WhatsApp
-          </button>
-        </div>
+          </motion.button>
+        </motion.div>
       </div>
 
-      <div className="mt-6 border-t border-zinc-700 text-zinc-500 text-center py-6 text-sm">
+      <div className="mt-6 border-t border-gray-800 text-gray-500 text-center py-6 text-sm">
         <p>
           &copy; {new Date().getFullYear()} Eastern India Travels. All rights
           reserved.
         </p>
-        {/* <p className="mt-2">
-          <a href="#" className="hover:text-amber-500 transition-colors duration-300">
-            Privacy Policy
-          </a>{" "}
-          <span className="mx-2">|</span>
-          <a href="#" className="hover:text-amber-500 transition-colors duration-300">
-            Terms of Service
-          </a>
-        </p> */}
       </div>
     </footer>
   );

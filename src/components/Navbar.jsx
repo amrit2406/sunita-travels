@@ -11,7 +11,7 @@ import {
   MapPin,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-import logo from "../assets/logo.png";
+import logo from "../assets/st-logo.png";
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -25,7 +25,7 @@ const navLinks = [
     name: "Book Now",
     href: "/booking",
     style:
-      "bg-gradient-to-r from-yellow-700 to-yellow-900 text-white px-4 py-2 rounded-full font-semibold shadow-md",
+      "bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300",
   },
 ];
 
@@ -34,8 +34,8 @@ export default function Navbar() {
 
   return (
     <>
-      {/* 🔹 Topbar */}
-      <div className="hidden md:block w-full bg-gradient-to-r from-yellow-900 to-yellow-700 text-yellow-100 text-sm py-2 px-6 fixed top-0 z-50">
+      {/* Topbar */}
+      <div className="hidden md:block w-full bg-gradient-to-r from-teal-800 to-emerald-700 text-white text-sm py-2 px-6 fixed top-0 z-50">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           {/* Left: Contact Info */}
           <div className="flex flex-wrap gap-6 items-center">
@@ -59,7 +59,7 @@ export default function Navbar() {
               href="https://www.facebook.com/people/Eastern-India-Travels/61567136137827/?sk=grid"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-yellow-400 transition"
+              className="hover:text-teal-200 transition-colors duration-300"
             >
               <Facebook className="w-5 h-5" />
             </a>
@@ -67,25 +67,17 @@ export default function Navbar() {
               href="https://www.instagram.com/easternindiatravels/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-yellow-400 transition"
+              className="hover:text-teal-200 transition-colors duration-300"
             >
               <Instagram className="w-5 h-5" />
             </a>
-            {/* <a
-              href="https://twitter.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-yellow-400 transition"
-            >
-              <Twitter className="w-5 h-5" />
-            </a> */}
           </div>
         </div>
       </div>
 
-      {/* 🔹 Main Navbar */}
-      <nav className="fixed w-full z-40 bg-white shadow-lg mt-0 md:mt-8">
-        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center h-22">
+      {/* Main Navbar */}
+      <nav className="fixed w-full z-40 bg-white shadow-sm mt-0 md:mt-9 backdrop-blur-sm bg-white/90">
+        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
             <img
@@ -104,7 +96,7 @@ export default function Navbar() {
                 className={
                   link.style
                     ? link.style
-                    : "text-black font-medium hover:text-yellow-800 transition-all duration-150"
+                    : "text-gray-700 font-medium hover:text-teal-700 transition-colors duration-300"
                 }
               >
                 {link.name}
@@ -119,9 +111,9 @@ export default function Navbar() {
             aria-label="Toggle menu"
           >
             {menuOpen ? (
-              <X className="text-black text-3xl" />
+              <X className="text-gray-800 text-3xl" />
             ) : (
-              <Menu className="text-black text-3xl" />
+              <Menu className="text-gray-800 text-3xl" />
             )}
           </button>
         </div>
@@ -129,12 +121,12 @@ export default function Navbar() {
         {/* Mobile Menu */}
         {menuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -30 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -30 }}
-            className="md:hidden bg-white shadow-xl py-4 px-6 rounded-b-lg"
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            className="md:hidden bg-white shadow-lg py-4 px-6 rounded-b-lg border-t border-gray-100"
           >
-            <div className="flex flex-col gap-6">
+            <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
@@ -142,7 +134,7 @@ export default function Navbar() {
                   className={
                     link.style
                       ? link.style + " w-fit"
-                      : "text-black font-medium hover:text-yellow-800 transition"
+                      : "text-gray-700 font-medium hover:text-teal-700 transition-colors duration-300 py-2"
                   }
                   onClick={() => setMenuOpen(false)}
                 >
@@ -155,7 +147,7 @@ export default function Navbar() {
       </nav>
 
       {/* Spacer to prevent content overlap */}
-      <div className="md:h-30 h-22"></div>
+      <div className="md:h-28 h-20"></div>
     </>
   );
 }

@@ -1,4 +1,5 @@
 import AboutSection from "../components/home/AboutSec";
+import Cabs from "../components/home/Cabs";
 import ContactUsSection from "../components/home/Contact";
 import FAQSection from "../components/home/Faq";
 import Faq2 from "../components/home/Faq 2";
@@ -27,6 +28,7 @@ export const Home = () => {
       <ToursSection />
       <AboutSection />
       <WhyChooseUs />
+      <Cabs />
       {/* <TourDestinations /> */}
       <TravelGuides />
       {/* <TestimonialSection /> */}

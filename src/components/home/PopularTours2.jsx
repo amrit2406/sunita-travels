@@ -4,87 +4,81 @@ import { Autoplay, Navigation } from "swiper/modules";
 import { motion } from "framer-motion";
 import "swiper/css";
 import "swiper/css/navigation";
-import { Phone, ArrowRight, MapPin } from "lucide-react";
+import { MapPin, ArrowRight, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
 import { tours } from "../../data/NEtour";
 
-const PopularTours2 = () => {
+const DomesticTours = () => {
   const containerVariants = {
     hidden: { opacity: 0 },
-    show: {
-      opacity: 1,
-      transition: { staggerChildren: 0.15 },
-    },
+    show: { opacity: 1, transition: { staggerChildren: 0.2 } },
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+    hidden: { opacity: 0, y: 40 },
+    show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: "easeOut" } },
   };
 
-  // Tour Card Renderer
+  // ✅ Completely new card design
   const renderTourCard = (tour) => (
     <SwiperSlide key={tour.id}>
       <motion.div
         variants={itemVariants}
-        whileHover={{ y: -4 }}
-        transition={{ duration: 0.4, ease: "easeOut" }}
-        className="group relative my-6 rounded-xl overflow-hidden bg-white shadow-sm hover:shadow-md border border-zinc-200 transition-all duration-500"
+        className="relative overflow-hidden rounded-3xl shadow-lg group cursor-pointer"
       >
-        {/* Image Section */}
-        <div className="relative h-54 w-full overflow-hidden shine-effect">
+        {/* Background Image */}
+        <div className="relative h-80 w-full">
           <img
             src={tour.img}
             alt={tour.name}
-            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
           />
 
-          {/* Gradient Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
-        </div>
+          {/* Diagonal Gradient Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-90"></div>
 
-        {/* Content Section */}
-        <div className="px-3 py-4">
-          {/* Tour Name */}
-          <h4 className="text-xl font-bold tracking-tight text-zinc-900 mb-2 group-hover:text-yellow-700 transition-colors duration-300">
-            {tour.name}
-          </h4>
-
-          {/* Location A → B */}
-          <div className="flex items-center gap-2 text-sm text-zinc-600 mb-3">
-            <MapPin size={16} className="text-yellow-600" />
-            <span>
-              {tour.start} → {tour.end}
-            </span>
+          {/* Badge */}
+          <div className="absolute top-4 left-4 bg-white/80 backdrop-blur-md text-gray-800 text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+            <Clock size={12} className="inline-block mr-1 text-teal-600" />
+            {tour.days}D / {tour.nights}N
           </div>
 
-          {/* Days & Nights */}
-          <div className="flex items-center gap-2 mb-4">
-            <span className="bg-yellow-100 text-yellow-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-yellow-300">
-              {tour.days} Days
-            </span>
-            <span className="bg-zinc-100 text-zinc-600 text-xs font-semibold px-2.5 py-1 rounded-full border border-zinc-200">
-              {tour.nights} Nights
-            </span>
-          </div>
+          {/* Hover Info Panel */}
+          <div className="absolute bottom-0 left-0 right-0 p-6 text-white transition-all duration-500 transform translate-y-28 group-hover:-translate-y-4">
+            {/* Hover Overlay (appears when hovered) */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-b-3xl"></div>
 
-          {/* Golden Divider */}
-          <div className="w-12 h-0.5 bg-gradient-to-r from-yellow-600 via-yellow-500 to-yellow-400 mb-4 rounded-full" />
+            {/* Content (text, buttons, etc.) */}
+            <div className="relative z-10">
+              <h4 className="text-2xl font-semibold mb-2 group-hover:text-teal-300 transition-colors">
+                {tour.name}
+              </h4>
 
-          {/* Actions */}
-          <div className="flex flex-col sm:flex-row gap-3 mt-4">
-            <a
-              href="tel:+919337124745"
-              className="flex-1 flex items-center justify-center gap-2 bg-gradient-to-r from-yellow-700 to-yellow-500 text-white py-3 rounded-lg font-medium shadow hover:from-yellow-600 hover:to-yellow-400 hover:shadow-lg transition-all duration-300"
-            >
-              <Phone size={16} /> Call
-            </a>
-            <Link
-              to={`/popular-tours/${tour.category}/${tour.id}`} // 🔹 Updated route
-              className="flex-1 flex items-center justify-center gap-2 border border-zinc-300 text-zinc-700 py-3 rounded-lg font-medium hover:border-yellow-600 hover:text-yellow-700 hover:shadow-md transition-all duration-300"
-            >
-              Details <ArrowRight size={16} />
-            </Link>
+              <div className="flex items-center text-sm text-gray-300 mb-3">
+                <MapPin size={14} className="mr-2 text-teal-400" />
+                <span>
+                  {tour.start} → {tour.end}
+                </span>
+              </div>
+
+              <p className="text-sm text-gray-300 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                Experience the charm and beauty of {tour.end} with curated
+                stays, local flavors, and cultural escapes.
+              </p>
+
+              {/* CTA Buttons */}
+              <div className="flex justify-between items-center opacity-0 group-hover:opacity-100 transition-all duration-500">
+                <Link
+                  to={`/popular-tours/${tour.category}/${tour.id}`}
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-white text-teal-700 hover:bg-teal-100 transition"
+                >
+                  View Tour <ArrowRight size={16} />
+                </Link>
+                <button className="px-4 py-2 text-sm font-medium rounded-full bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 transition">
+                  Book Now
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </motion.div>
@@ -92,42 +86,72 @@ const PopularTours2 = () => {
   );
 
   return (
-    <section className="bg-gradient-to-b from-zinc-50 via-white to-zinc-100 text-zinc-900 py-18 px-6 sm:px-10 lg:px-20 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto">
-        {/* North East Tours */}
+    <section className="relative bg-gradient-to-b from-emerald-50 via-white to-teal-50 py-16 px-6 sm:px-10 lg:px-20 overflow-hidden">
+      {/* Soft Glows */}
+      <div className="absolute inset-0">
+        <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-emerald-200/30 rounded-full blur-3xl -translate-x-1/3 -translate-y-1/3"></div>
+        <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-teal-200/30 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+      </div>
+
+      <div className="max-w-7xl mx-auto relative z-10">
+        {/* Heading */}
         <motion.div
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.15 }}
+          viewport={{ once: true, amount: 0.3 }}
           variants={containerVariants}
+          className="text-center mb-16"
         >
-          <motion.h3
+          <motion.h2
             variants={itemVariants}
-            className="text-3xl md:text-4xl font-bold font-serif text-zinc-800 mb-4 border-l-4 border-amber-600 pl-4"
+            className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-tight mb-4"
           >
-            North East
-          </motion.h3>
-          <Swiper
-            modules={[Autoplay, Navigation]}
-            spaceBetween={30}
-            slidesPerView={1}
-            loop
-            autoplay={{ delay: 3500, disableOnInteraction: false }}
-            breakpoints={{
-              640: { slidesPerView: 2, spaceBetween: 24 },
-              1024: { slidesPerView: 3, spaceBetween: 32 },
-              1280: { slidesPerView: 4, spaceBetween: 16 },
-            }}
-            className="tour-swiper"
+            Domestic{" "}
+            <span className="bg-gradient-to-r from-teal-600 to-emerald-500 bg-clip-text text-transparent">
+              Tours
+            </span>
+          </motion.h2>
+
+          <motion.div
+            variants={itemVariants}
+            className="w-28 h-[3px] bg-gradient-to-r from-emerald-500 to-teal-500 mx-auto mt-6 rounded-full"
+          ></motion.div>
+          <motion.p
+            variants={itemVariants}
+            className="text-lg text-gray-600 max-w-4xl mx-auto mt-4"
           >
-            {[...tours.northeast, ...tours.northeast, ...tours.northeast].map(
-              renderTourCard
-            )}
-          </Swiper>
+            Experience India like never before — curated getaways blending
+            culture, comfort, and adventure for the modern traveler.
+          </motion.p>
         </motion.div>
+
+        {/* Swiper */}
+        <Swiper
+          modules={[Autoplay, Navigation]}
+          spaceBetween={30}
+          slidesPerView={1}
+          loop
+          autoplay={{ delay: 4000, disableOnInteraction: false }}
+          breakpoints={{
+            640: { slidesPerView: 2, spaceBetween: 24 },
+            1024: { slidesPerView: 3, spaceBetween: 32 },
+            1280: { slidesPerView: 4, spaceBetween: 16 },
+          }}
+          navigation={{
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+          }}
+          className="pb-12"
+        >
+          {[...tours.northeast, ...tours.northeast].map(renderTourCard)}
+        </Swiper>
+
+        {/* Nav Buttons */}
+        {/* <div className="swiper-button-next !text-emerald-700 !bg-white !w-12 !h-12 !rounded-full !shadow-lg !border !border-emerald-200 after:!text-lg after:!font-bold hover:!bg-emerald-50 transition-all"></div>
+        <div className="swiper-button-prev !text-emerald-700 !bg-white !w-12 !h-12 !rounded-full !shadow-lg !border !border-emerald-200 after:!text-lg after:!font-bold hover:!bg-emerald-50 transition-all"></div> */}
       </div>
     </section>
   );
 };
 
-export default PopularTours2;
+export default DomesticTours;

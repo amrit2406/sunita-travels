@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { motion } from "framer-motion";
 import {
   FaUser,
   FaCalendarAlt,
@@ -9,6 +10,7 @@ import {
   FaPaperPlane,
   FaCheckCircle,
   FaWhatsapp,
+  FaMapMarkerAlt,
 } from "react-icons/fa";
 import WhatsAppFloatingButton from "../components/WhatsAppFloatButton";
 
@@ -64,24 +66,31 @@ export default function BookingPage() {
   return (
     <main className="bg-white min-h-screen">
       {/* Booking Hero */}
-      <section className="relative pt-32 pb-20 bg-gradient-to-br from-yellow-300 via-yellow-100 to-white overflow-hidden">
-        <div className="absolute top-0 right-0 w-64 h-64 bg-yellow-200 rounded-full filter blur-3xl opacity-30 -translate-y-1/2 translate-x-1/2"></div>
-        <div className="absolute bottom-0 left-0 w-72 h-72 bg-yellow-300 rounded-full filter blur-3xl opacity-20 translate-y-1/2 -translate-x-1/2"></div>
+      <section className="relative pt-32 pb-20 bg-gradient-to-br from-teal-50 to-white overflow-hidden">
+        <div className="absolute top-0 right-0 w-80 h-80 bg-teal-200/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-200/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
 
         <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
-          <div className="inline-block bg-yellow-700 text-yellow-100 text-sm font-medium px-4 py-1 rounded-full mb-6">
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-teal-100 to-emerald-100 text-teal-800 text-sm font-medium px-4 py-1.5 rounded-full mb-6 border border-teal-200">
             BOOK YOUR JOURNEY
           </div>
-          <h1 className="text-5xl md:text-6xl font-extrabold text-yellow-800 mb-6 tracking-tight leading-tight">
-            Book Your <span className="text-yellow-600">Eastern India Adventure</span>
+
+          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+            Book Your{" "}
+            <span className="bg-gradient-to-r from-teal-600 to-emerald-500 bg-clip-text text-transparent">
+              Dream Getaway
+            </span>
           </h1>
-          <p className="text-lg md:text-xl text-yellow-900 font-light max-w-2xl mx-auto leading-relaxed">
-            Easy, secure, and personalized tour booking for your next journey in Eastern India.
+
+          <p className="text-lg md:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+            Whether it’s a relaxing escape, a cultural exploration, or an
+            international holiday — book your next adventure with ease and
+            confidence. Our team at Sunita Travels ensures a seamless, secure,
+            and personalized booking experience.
           </p>
-          <div className="mt-8 flex justify-center space-x-4">
-            <div className="h-1 w-12 bg-yellow-500 rounded-full"></div>
-            <div className="h-1 w-6 bg-yellow-300 rounded-full"></div>
-            <div className="h-1 w-8 bg-yellow-400 rounded-full"></div>
+
+          <div className="mt-8 flex justify-center">
+            <div className="h-1.5 w-24 bg-gradient-to-r from-teal-600 to-emerald-500 rounded-full"></div>
           </div>
         </div>
       </section>
@@ -91,15 +100,25 @@ export default function BookingPage() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           {/* Booking Form */}
           <div className="lg:col-span-2">
-            <div className="bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-2xl shadow-xl p-8 md:p-10 transform transition-all duration-300 hover:-translate-y-2">
-              <h2 className="text-3xl font-bold text-yellow-800 mb-2">Book Your Adventure</h2>
-              <p className="text-yellow-700 mb-8">Fill in the details below to start your journey</p>
+            <motion.div
+              className="bg-white rounded-2xl shadow-sm p-8 md:p-10 border border-gray-100 transform transition-all duration-300 hover:-translate-y-2"
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7 }}
+              viewport={{ once: true }}
+            >
+              <h2 className="text-3xl font-bold text-gray-900 mb-2">
+                Book Your Adventure
+              </h2>
+              <p className="text-gray-600 mb-8">
+                Fill in the details below to start your journey
+              </p>
 
               <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Name + Phone */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex flex-col">
-                    <label className="text-sm font-medium text-yellow-800 mb-2 flex items-center gap-1">
+                    <label className="text-sm font-medium text-gray-800 mb-2 flex items-center gap-1">
                       <FaUser /> Full Name
                     </label>
                     <input
@@ -108,12 +127,12 @@ export default function BookingPage() {
                       required
                       value={form.name}
                       onChange={handleChange}
-                      className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none bg-white text-sm sm:text-base"
+                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none bg-white"
                     />
                   </div>
 
                   <div className="flex flex-col">
-                    <label className="text-sm font-medium text-yellow-800 mb-2 flex items-center gap-1">
+                    <label className="text-sm font-medium text-gray-800 mb-2 flex items-center gap-1">
                       <FaPhoneAlt /> Phone Number
                     </label>
                     <input
@@ -122,15 +141,15 @@ export default function BookingPage() {
                       required
                       value={form.phone}
                       onChange={handleChange}
-                      className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none bg-white text-sm sm:text-base"
+                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none bg-white"
                     />
                   </div>
                 </div>
 
                 {/* Email + Tour */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex flex-col">
-                    <label className="text-sm font-medium text-yellow-800 mb-2 flex items-center gap-1">
+                    <label className="text-sm font-medium text-gray-800 mb-2 flex items-center gap-1">
                       <FaEnvelope /> Email Address
                     </label>
                     <input
@@ -139,27 +158,29 @@ export default function BookingPage() {
                       required
                       value={form.email}
                       onChange={handleChange}
-                      className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none bg-white text-sm sm:text-base"
+                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none bg-white"
                     />
                   </div>
 
                   <div className="flex flex-col">
-                    <label className="text-sm font-medium text-yellow-800 mb-2">Tour / Package</label>
+                    <label className="text-sm font-medium text-gray-800 mb-2">
+                      Tour / Package
+                    </label>
                     <input
                       type="text"
                       name="tour"
                       required
                       value={form.tour}
                       onChange={handleChange}
-                      className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none bg-white text-sm sm:text-base"
+                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none bg-white"
                     />
                   </div>
                 </div>
 
                 {/* Start Date + Travelers */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex flex-col">
-                    <label className="text-sm font-medium text-yellow-800 mb-2 flex items-center gap-1">
+                    <label className="text-sm font-medium text-gray-800 mb-2 flex items-center gap-1">
                       <FaCalendarAlt /> Start Date
                     </label>
                     <input
@@ -168,12 +189,12 @@ export default function BookingPage() {
                       required
                       value={form.start}
                       onChange={handleChange}
-                      className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none bg-white text-sm sm:text-base"
+                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none bg-white"
                     />
                   </div>
 
                   <div className="flex flex-col">
-                    <label className="text-sm font-medium text-yellow-800 mb-2 flex items-center gap-1">
+                    <label className="text-sm font-medium text-gray-800 mb-2 flex items-center gap-1">
                       <FaUserFriends /> Travelers
                     </label>
                     <input
@@ -183,117 +204,137 @@ export default function BookingPage() {
                       required
                       value={form.travelers}
                       onChange={handleChange}
-                      className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none bg-white text-sm sm:text-base"
+                      className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none bg-white"
                     />
                   </div>
                 </div>
 
                 {/* Message */}
                 <div className="flex flex-col">
-                  <label className="text-sm font-medium text-yellow-800 mb-2">Additional Details</label>
+                  <label className="text-sm font-medium text-gray-800 mb-2">
+                    Additional Details
+                  </label>
                   <textarea
                     name="message"
                     value={form.message}
                     onChange={handleChange}
-                    className="w-full px-3 sm:px-4 py-3 rounded-lg border border-yellow-300 focus:border-yellow-600 focus:ring-2 focus:ring-yellow-400 outline-none resize-none bg-white text-sm sm:text-base"
+                    className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-teal-500 focus:ring-2 focus:ring-teal-100 outline-none resize-none bg-white"
                     rows="4"
                   />
                 </div>
 
                 {/* Submit Button */}
-                <button
+                <motion.button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-yellow-600 to-yellow-800 text-white font-semibold py-3 sm:py-4 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2 text-sm sm:text-base"
+                  className="w-full bg-gradient-to-r from-teal-600 to-emerald-500 text-white font-semibold py-4 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2"
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
                 >
                   <span>Send via WhatsApp</span>
                   <FaPaperPlane />
-                </button>
+                </motion.button>
               </form>
-            </div>
+            </motion.div>
           </div>
 
           {/* Booking Assistance/Info */}
-          <div className="col-span-1 lg:col-span-1">
-            <div className="bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-2xl shadow-xl p-6 sm:p-8 h-full transform transition-all duration-300 hover:-translate-y-2">
-              <div className="flex flex-col items-center text-center mb-6 sm:mb-8">
-                <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-yellow-600 flex items-center justify-center mb-4">
-                  <FaInfoCircle className="text-white text-xl sm:text-2xl" />
+          <motion.div
+            className="col-span-1"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.2 }}
+            viewport={{ once: true }}
+          >
+            <div className="bg-white rounded-2xl shadow-sm p-8 border border-gray-100 h-full transform transition-all duration-300 hover:-translate-y-2">
+              <div className="flex flex-col items-center text-center mb-8">
+                <div className="w-16 h-16 rounded-full bg-gradient-to-r from-teal-600 to-emerald-500 flex items-center justify-center mb-4">
+                  <FaInfoCircle className="text-white text-2xl" />
                 </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-yellow-800">Need Assistance?</h3>
-                <p className="text-yellow-700 mt-2 text-sm sm:text-base">Our team is here to help</p>
+                <h3 className="text-2xl font-bold text-gray-900">
+                  Need Assistance?
+                </h3>
+                <p className="text-gray-600 mt-2">Our team is here to help</p>
               </div>
 
               {/* Contact Options */}
-              <div className="space-y-5 sm:space-y-6">
+              <div className="space-y-6">
                 {/* Call */}
-                <div className="bg-white rounded-xl p-4 sm:p-5 shadow-sm">
-                  <div className="flex items-center gap-3 mb-2 sm:mb-3">
-                    <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-yellow-100 flex items-center justify-center">
-                      <FaPhoneAlt className="text-yellow-600 text-sm sm:text-base" />
+                <div className="bg-teal-50 rounded-xl p-5 shadow-sm border border-teal-100">
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center">
+                      <FaPhoneAlt className="text-teal-600" />
                     </div>
-                    <h4 className="font-bold text-yellow-800 text-sm sm:text-base">Call Us</h4>
+                    <h4 className="font-bold text-gray-900">Call Us</h4>
                   </div>
-                  <p className="text-yellow-900 font-medium text-sm sm:text-base">+91 9337124745</p>
-                  <p className="text-yellow-900 font-medium text-sm sm:text-base">+91 8456840041</p>
-                  <p className="text-yellow-700 text-xs sm:text-sm mt-1">Mon-Sat: 9am-7pm</p>
+                  <p className="text-gray-800 font-medium">+91 9337124745</p>
+                  <p className="text-gray-800 font-medium">+91 8456840041</p>
+                  <p className="text-gray-600 text-sm mt-1">Mon-Sat: 9am-7pm</p>
                 </div>
 
                 {/* WhatsApp */}
-                <div className="bg-white rounded-xl p-4 sm:p-5 shadow-sm">
-                  <div className="flex items-center gap-3 mb-2 sm:mb-3">
-                    <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-yellow-100 flex items-center justify-center">
-                      <FaWhatsapp className="text-yellow-600 text-sm sm:text-base" />
+                <div className="bg-teal-50 rounded-xl p-5 shadow-sm border border-teal-100">
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center">
+                      <FaWhatsapp className="text-teal-600" />
                     </div>
-                    <h4 className="font-bold text-yellow-800 text-sm sm:text-base">WhatsApp</h4>
+                    <h4 className="font-bold text-gray-900">WhatsApp</h4>
                   </div>
-                  <p className="text-yellow-900 font-medium text-sm sm:text-base">+91 9337124745</p>
-                  <p className="text-yellow-900 font-medium text-sm sm:text-base">+91 8456840041</p>
-                  <p className="text-yellow-700 text-xs sm:text-sm mt-1">Available 24/7</p>
+                  <p className="text-gray-800 font-medium">+91 9337124745</p>
+                  <p className="text-gray-800 font-medium">+91 8456840041</p>
+                  <p className="text-gray-600 text-sm mt-1">Available 24/7</p>
                 </div>
 
                 {/* Email */}
-                <div className="bg-white rounded-xl p-4 sm:p-5 shadow-sm">
-                  <div className="flex items-center gap-3 mb-2 sm:mb-3">
-                    <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-yellow-100 flex items-center justify-center">
-                      <FaEnvelope className="text-yellow-600 text-sm sm:text-base" />
+                <div className="bg-teal-50 rounded-xl p-5 shadow-sm border border-teal-100">
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center">
+                      <FaEnvelope className="text-teal-600" />
                     </div>
-                    <h4 className="font-bold text-yellow-800 text-sm sm:text-base">Email Us</h4>
+                    <h4 className="font-bold text-gray-900">Email Us</h4>
                   </div>
-                  <p className="text-yellow-900 font-medium text-sm sm:text-base break-words">
+                  <p className="text-gray-800 font-medium break-words">
                     info@easternindiatravels.com
                   </p>
-                  <p className="text-yellow-700 text-xs sm:text-sm mt-1">Response within 24 hours</p>
+                  <p className="text-gray-600 text-sm mt-1">
+                    Response within 24 hours
+                  </p>
                 </div>
               </div>
 
               {/* FAQ */}
-              <div className="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-yellow-200">
-                <h4 className="font-bold text-yellow-800 mb-3 text-sm sm:text-base">
+              <div className="mt-8 pt-6 border-t border-gray-200">
+                <h4 className="font-bold text-gray-900 mb-3">
                   Frequently Asked Questions
                 </h4>
-                <ul className="space-y-2 sm:space-y-3 text-xs sm:text-sm">
+                <ul className="space-y-3">
                   <li className="flex items-start">
-                    <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-yellow-500 flex items-center justify-center flex-shrink-0 mt-0.5 mr-2">
-                      <FaCheckCircle className="text-white text-[10px] sm:text-xs" />
+                    <div className="w-5 h-5 rounded-full bg-teal-500 flex items-center justify-center flex-shrink-0 mt-0.5 mr-2">
+                      <FaCheckCircle className="text-white text-xs" />
                     </div>
-                    <span className="text-yellow-900">Flexible payment & cancellation options</span>
+                    <span className="text-gray-700">
+                      Flexible payment & cancellation options
+                    </span>
                   </li>
                   <li className="flex items-start">
-                    <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-yellow-500 flex items-center justify-center flex-shrink-0 mt-0.5 mr-2">
-                      <FaCheckCircle className="text-white text-[10px] sm:text-xs" />
+                    <div className="w-5 h-5 rounded-full bg-teal-500 flex items-center justify-center flex-shrink-0 mt-0.5 mr-2">
+                      <FaCheckCircle className="text-white text-xs" />
                     </div>
-                    <span className="text-yellow-900">All bookings confirmed by email & phone</span>
+                    <span className="text-gray-700">
+                      All bookings confirmed by email & phone
+                    </span>
                   </li>
                   <li className="flex items-start">
-                    <div className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-yellow-500 flex items-center justify-center flex-shrink-0 mt-0.5 mr-2">
-                      <FaCheckCircle className="text-white text-[10px] sm:text-xs" />
+                    <div className="w-5 h-5 rounded-full bg-teal-500 flex items-center justify-center flex-shrink-0 mt-0.5 mr-2">
+                      <FaCheckCircle className="text-white text-xs" />
                     </div>
-                    <span className="text-yellow-900">Support team helps with itinerary & travel docs</span>
+                    <span className="text-gray-700">
+                      Support team helps with itinerary & travel docs
+                    </span>
                   </li>
                 </ul>
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
       <WhatsAppFloatingButton />

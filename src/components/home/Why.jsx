@@ -5,33 +5,38 @@ import { FaStar, FaHeadset, FaGlobeAsia, FaUserTie } from "react-icons/fa";
 const reasons = [
   {
     icon: FaStar,
-    title: "Award-Winning Service",
+    title: "Unmatched Value & Quality",
     description:
-      "Trusted by thousands, our service is recognized for excellence and reliability, ensuring your journey is nothing short of perfect.",
+      "Sunita Travels ensures you get the best travel experiences without compromising on quality or budget. Trusted by thousands for reliable journeys.",
   },
   {
     icon: FaHeadset,
-    title: "24/7 Premium Support",
+    title: "Dedicated Local Support",
     description:
-      "Our dedicated team is available around the clock to provide help, guidance, and peace of mind for every step of your adventure.",
+      "From planning to execution, our local experts are on-call 24/7 to provide immediate assistance, personalized tips, and peace of mind on the road.",
   },
   {
     icon: FaGlobeAsia,
-    title: "Deep Local Expertise",
+    title: "True Regional Insight",
     description:
-      "Benefit from our deep knowledge of Eastern India, allowing us to craft authentic, tailored experiences you won't find anywhere else.",
+      "Specializing in destinations across India, we offer deep, authentic local knowledge to craft itineraries that reveal the soul of each region.",
   },
   {
     icon: FaUserTie,
-    title: "Personalized Attention",
+    title: "Seamless Custom Itineraries",
     description:
-      "We don’t do one-size-fits-all. Every itinerary is meticulously designed to perfectly match your unique interests and travel style.",
+      "Every journey is personalized. We meticulously design your trip—from flights to accommodation—to perfectly match your style and needs, hassle-free.",
   },
 ];
 
 export default function WhyChooseUs() {
   return (
-    <section className="relative bg-gradient-to-br from-[#0D0D0D] via-[#1A1A1A] to-black text-white py-20 px-6 sm:px-10 lg:px-20 overflow-hidden">
+    <section className="relative bg-white py-16 px-6 sm:px-10 lg:px-20 overflow-hidden">
+      {/* Subtle Background Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGZpbGw9IiMwMDAiIGQ9Ik0zNiAzNGMwLTIuMjA5LTEuNzktNC00LTRzLTQgMS43OTEtNCA0YzAgMi4yMDkgMS43OSA0IDQgNHM0LTEuNzkxIDQtNEM0MCAzNS43OTEgMzguMjA5IDM0IDM2IDM0em0wLTZjMS4xMDUgMCAyIC44OTUgMiAycy0uODk1IDItMiAyLTItLjg5NS0yLTJzLjg5NS0yIDItMnoiLz48L2c+PC9zdmc+')]"></div>
+      </div>
+
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Header */}
         <motion.div
@@ -41,17 +46,17 @@ export default function WhyChooseUs() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
+          <h2 className="text-4xl md:text-5xl font-bold font-serif tracking-tight leading-tight text-gray-900">
             Why Travel With Us?
           </h2>
           <motion.div
-            className="h-1.5 w-28 bg-gradient-to-r from-amber-300 to-yellow-500 mx-auto mt-5 rounded-full shadow-md"
+            className="h-1.5 w-28 bg-gradient-to-r from-teal-500 to-emerald-500 mx-auto mt-5 rounded-full shadow-md"
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             viewport={{ once: true }}
           ></motion.div>
-          <p className="mt-6 text-lg md:text-xl text-yellow-100 font-light max-w-2xl mx-auto">
+          <p className="mt-6 text-lg md:text-xl text-gray-600 font-light max-w-2xl mx-auto">
             We combine passion, expertise, and care to create unforgettable
             journeys that go beyond the ordinary.
           </p>
@@ -78,48 +83,60 @@ export default function WhyChooseUs() {
                 visible: { opacity: 1, y: 0 },
               }}
               transition={{ duration: 0.8 }}
-              className="group relative bg-gradient-to-br from-[#8F520B]/95 to-[#5A3003]/95 border border-[#A5661D]/90 
-             rounded-3xl p-8 shadow-xl backdrop-blur-sm 
-             hover:shadow-amber-400/50 hover:-translate-y-4 hover:scale-[1.02]
-             transition-all duration-500 ease-out overflow-hidden"
+              className="group relative bg-white border border-gray-100 rounded-2xl p-8 shadow-lg 
+       hover:shadow-xl hover:-translate-y-2 transition-all duration-500 ease-out overflow-hidden"
             >
-              {/* Glow Overlay on Hover */}
+              {/* Gradient background (behind content) */}
               <div
-                className="absolute inset-0 bg-gradient-to-tr from-amber-400/10 via-transparent to-yellow-600/10 
-                  opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                className="absolute inset-0 bg-gradient-to-tr from-teal-50 to-emerald-50 
+          opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10 rounded-2xl"
               ></div>
 
-              {/* Floating Icon */}
-              <motion.div
-                whileHover={{ rotate: [0, -10, 10, 0] }}
-                transition={{ duration: 0.6 }}
-                className="relative flex items-center justify-center w-16 h-16 rounded-full 
-                  bg-gradient-to-br from-amber-400 to-yellow-600 mb-6 
-                  shadow-lg group-hover:scale-110 transition-transform duration-500"
-              >
-                <reason.icon className="text-3xl text-white drop-shadow-md" />
-              </motion.div>
+              {/* Content container (above background) */}
+              <div className="relative z-10">
+                {/* Icon */}
+                <motion.div
+                  whileHover={{ rotate: [0, -10, 10, 0] }}
+                  transition={{ duration: 0.6 }}
+                  className="flex items-center justify-center w-16 h-16 rounded-full 
+            bg-gradient-to-br from-teal-500 to-emerald-600 mb-6 
+            shadow-md group-hover:shadow-lg transition-all duration-500"
+                >
+                  <reason.icon className="text-3xl text-white" />
+                </motion.div>
 
-              {/* Title */}
-              <h3
-                className="text-2xl font-extrabold mb-4 tracking-tight 
-                 text-white group-hover:text-amber-300 transition-colors duration-300"
-              >
-                {reason.title}
-              </h3>
+                {/* Title */}
+                <h3
+                  className="text-2xl font-bold mb-4 tracking-tight 
+           text-gray-900 group-hover:text-teal-700 transition-colors duration-300"
+                >
+                  {reason.title}
+                </h3>
 
-              {/* Description */}
-              <p className="text-yellow-100/90 text-base leading-relaxed mb-6">
-                {reason.description}
-              </p>
+                {/* Description */}
+                <p className="text-gray-600 text-base leading-relaxed mb-6">
+                  {reason.description}
+                </p>
 
-              {/* Decorative Gradient Bar */}
-              <div
-                className="h-1.5 w-14 bg-gradient-to-r from-amber-400 to-yellow-600 rounded-full 
-                  group-hover:w-24 transition-all duration-500"
-              ></div>
+                {/* Decorative line */}
+                <div
+                  className="h-1.5 w-14 bg-gradient-to-r from-teal-500 to-emerald-500 rounded-full 
+            group-hover:w-20 transition-all duration-500"
+                ></div>
+              </div>
             </motion.div>
           ))}
+        </motion.div>
+
+        {/* Bottom Decorative Element */}
+        <motion.div
+          className="mt-20 flex justify-center"
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.5 }}
+          viewport={{ once: true }}
+        >
+          <div className="h-px w-32 bg-gradient-to-r from-transparent via-teal-300 to-transparent"></div>
         </motion.div>
       </div>
     </section>

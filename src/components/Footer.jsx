@@ -94,7 +94,7 @@ export default function Footer() {
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Home
-                </Link>
+                </a>
               </li>
               <li>
                 <a

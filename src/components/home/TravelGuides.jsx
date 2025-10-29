@@ -77,7 +77,7 @@ function TravelGuides() {
   };
 
   return (
-    <div className="relative bg-gradient-to-br from-teal-50 to-white py-24 px-6 lg:px-8 overflow-hidden">
+    <div className="relative bg-gradient-to-br from-teal-50 to-white py-16 px-6 lg:px-8 overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0">
         <div className="absolute top-0 left-0 w-80 h-80 bg-teal-200/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />

@@ -35,13 +35,13 @@ const DomesticTours = () => {
           />
 
           {/* Diagonal Gradient Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent opacity-90"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent opacity-90"></div>
 
           {/* Badge */}
-          <div className="absolute top-4 left-4 bg-white/80 backdrop-blur-md text-gray-800 text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+          {/* <div className="absolute top-4 left-4 bg-white/80 backdrop-blur-md text-gray-800 text-xs font-semibold px-3 py-1 rounded-full shadow-md">
             <Clock size={12} className="inline-block mr-1 text-teal-600" />
             {tour.days}D / {tour.nights}N
-          </div>
+          </div> */}
 
           {/* Hover Info Panel */}
           <div className="absolute bottom-0 left-0 right-0 p-6 text-white transition-all duration-500 transform translate-y-28 group-hover:-translate-y-4">
@@ -54,12 +54,12 @@ const DomesticTours = () => {
                 {tour.name}
               </h4>
 
-              <div className="flex items-center text-sm text-gray-300 mb-3">
+              {/* <div className="flex items-center text-sm text-gray-300 mb-3">
                 <MapPin size={14} className="mr-2 text-teal-400" />
                 <span>
                   {tour.start} → {tour.end}
                 </span>
-              </div>
+              </div> */}
 
               <p className="text-sm text-gray-300 mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                 Experience the charm and beauty of {tour.end} with curated
@@ -74,9 +74,12 @@ const DomesticTours = () => {
                 >
                   View Tour <ArrowRight size={16} />
                 </Link>
-                <button className="px-4 py-2 text-sm font-medium rounded-full bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 transition">
-                  Book Now
-                </button>
+                <a
+                  href="tel:+9182496 20746"
+                  className="inline-block px-4 py-2 text-sm font-medium rounded-full bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 transition text-white"
+                >
+                  Call Now
+                </a>
               </div>
             </div>
           </div>

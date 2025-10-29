@@ -1,42 +1,46 @@
+import o1 from "../assets/o3.png";
+import o2 from "../assets/o4.png";
+import o3 from "../assets/o1.png";
+import o4 from "../assets/o2.png";
 
 // Tours Data
 export const tours = {
   odisha: [
     {
-      id: "devotional",
-      name: "Devotional Tours",
+      id: "puri-konark",
+      name: "Puri–Konark Tour",
       days: 3,
       nights: 2,
       start: "Puri",
       end: "Konark",
-      img: "https://bhubaneswartourism.in/images/places-to-visit/headers/puri-darshan-packages-header-bhubaneswar-tourism.jpg.jpg",
+      img: o1,
     },
     {
-      id: "tribal",
-      name: "Tribal Tours",
-      days: 2,
-      nights: 1,
-      start: "Bhubaneswar",
-      end: "Koraput",
-      img: "https://www.desiakoraput.com/wp-content/uploads/2020/01/odisha-tribal-tour-packages.jpg",
-    },
-    {
-      id: "wild",
-      name: "Wildlife Tours",
+      id: "chilika",
+      name: "Chilika–Kalijai",
       days: 2,
       nights: 1,
       start: "Chilika",
-      end: "Satapada",
-      img: "https://media.tripinvites.com/places/jim-corbett-national-park/breathtaking-moment-during-jeep-safari-featured.jpg",
+      end: "Kalijai",
+      img: o2,
     },
     {
-      id: "senior",
-      name: "Senior Citizen Tours",
+      id: "berhampur",
+      name: "Berhampur",
+      days: 2,
+      nights: 1,
+      start: "Bhubaneswar",
+      end: "Berhampur",
+      img: o3,
+    },
+    {
+      id: "koraput",
+      name: "Koraput",
       days: 3,
       nights: 2,
       start: "Cuttack",
-      end: "Simlipal",
-      img: "https://media.istockphoto.com/id/171583658/photo/senior-couple-sitting-on-outdoor-seat-together.jpg?s=612x612&w=0&k=20&c=EekaiT7ak3NmnXiZmVGuHPlbHfE8MrVShANgEhNaMfc=",
+      end: "Koraput",
+      img: o4,
     },
   ],
 };

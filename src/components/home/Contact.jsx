@@ -89,9 +89,19 @@ export default function ContactUsSection() {
               <div className="flex items-start gap-4">
                 <FaPhoneAlt className="text-2xl mt-1 text-teal-200 flex-shrink-0" />
                 <div>
-                  <h4 className="font-semibold text-xl">Call/WhatsApp</h4>
+                  <h4 className="font-semibold text-xl">Call</h4>
                   <a href="tel:+919337124745" className="text-teal-50 hover:text-white transition-colors block">
-                    +91 9337124745
+                    +91 82496 20746
+                  </a>
+                </div>
+              </div>
+              {/* wp */}
+              <div className="flex items-start gap-4">
+                <FaWhatsapp className="text-2xl mt-1 text-teal-200 flex-shrink-0" />
+                <div>
+                  <h4 className="font-semibold text-xl">WhatsApp</h4>
+                  <a href="https://wa.me/919338336867" className="text-teal-50 hover:text-white transition-colors block">
+                    +91 9338336867 
                   </a>
                 </div>
               </div>
@@ -102,7 +112,7 @@ export default function ContactUsSection() {
                 <div>
                   <h4 className="font-semibold text-xl">Email Address</h4>
                   <a href="mailto:info@easternindiatravels.com" className="text-teal-50 hover:text-white transition-colors block">
-                    info@easternindiatravels.com
+                    sunitatravelsbbsr@gmail.com
                   </a>
                 </div>
               </div>
@@ -113,7 +123,7 @@ export default function ContactUsSection() {
                 <div>
                   <h4 className="font-semibold text-xl">Office Location</h4>
                   <p className="text-teal-50">
-                    Satya Vihar, Rasulgarh, Bhubaneswar, Odisha 751010
+                    Ruchika market near Rbi colony Baramunda bbsr
                   </p>
                 </div>
               </div>

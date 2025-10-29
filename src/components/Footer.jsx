@@ -29,7 +29,7 @@ export default function Footer() {
   };
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "919337124745";
+    const phoneNumber = "919338336867 ";
     const message = encodeURIComponent(
       `Booking Request:
         Name: ${form.name}
@@ -62,23 +62,20 @@ export default function Footer() {
         <div className="space-y-8">
           <div>
             <h3 className="text-2xl font-bold text-teal-400 mb-4">
-              Eastern India Travels
+              Sunita Travels
             </h3>
             <address className="space-y-4 not-italic text-gray-400">
               <div className="flex gap-3">
                 <FaMapMarkerAlt className="text-teal-400 text-xl mt-1" />
-                <span>
-                  Plot no - 1934/6866, Kishan Nagar, Satya Vihar,{" "}
-                  <br /> Rasulgarh, Bhubaneswar, Odisha 751010
-                </span>
+                <span>Ruchika market near Rbi colony Baramunda bbsr</span>
               </div>
               <div className="flex items-center gap-3">
                 <FaEnvelope className="text-teal-400 text-xl" />
-                <span>info@easternindiatravels.com</span>
+                <span>sunitatravelsbbsr@gmail.com</span>
               </div>
               <div className="flex items-center gap-3">
                 <FaPhoneAlt className="text-teal-400 text-xl" />
-                <span>+91 9337124745, +91 8456840041</span>
+                <span>+91 82496 20746</span>
               </div>
             </address>
           </div>
@@ -138,15 +135,15 @@ export default function Footer() {
               </li>
             </ul>
             <div className="flex space-x-4 mt-6">
-              <a
+              {/* <a
                 href="https://www.facebook.com/people/Eastern-India-Travels/61567136137827/?sk=grid"
                 aria-label="Facebook"
                 className="text-gray-500 hover:text-teal-400 transition-colors duration-300 text-xl"
               >
                 <FaFacebookF />
-              </a>
+              </a> */}
               <a
-                href="https://www.instagram.com/easternindiatravels/"
+                href="https://www.instagram.com/sunita_travels_odisha?igsh=MWZtOTdtajV1b3N1eQ=="
                 aria-label="Instagram"
                 className="text-gray-500 hover:text-teal-400 transition-colors duration-300 text-xl"
               >
@@ -162,100 +159,107 @@ export default function Footer() {
             <h4 className="text-lg font-semibold text-white mb-2">Odisha</h4>
             <p className="flex flex-col gap-1">
               <Link
-                to="/tour-package/devotional"
+                to="/tour-package/puri-konark"
                 className="hover:text-teal-400"
               >
-                Devotional Tours
+                Puri -Konark
               </Link>
-              <Link to="/tour-package/tribal" className="hover:text-teal-400">
-                Tribal Tours
+              <Link to="/tour-package/chilika" className="hover:text-teal-400">
+                Chilika - Kalijai
               </Link>
-              <Link to="/tour-package/wild" className="hover:text-teal-400">
-                Wildlife & Adventure Tours
+              <Link
+                to="/tour-package/berhampur"
+                className="hover:text-teal-400"
+              >
+                Berhampur
               </Link>
-              <Link to="/tour-package/senior" className="hover:text-teal-400">
-                Senior Citizen Tours
+              <Link to="/tour-package/koraput" className="hover:text-teal-400">
+                Koraput
               </Link>
             </p>
           </div>
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              North East (Sikkim & Darjeeling)
+              Domestic Tours
             </h4>
             <p className="flex flex-col gap-1">
               <Link
-                to="/popular-tours/north-east/offbeat"
+                to="/popular-tours/north-east/delhi"
                 className="hover:text-teal-400"
               >
-                Offbeat & Scenic Excursion
+                Delhi
               </Link>
               <Link
-                to="/popular-tours/north-east/honeymoon"
+                to="/popular-tours/north-east/kerala"
                 className="hover:text-teal-400"
               >
-                Honeymoon Special Tours
+                Kerala
               </Link>
               <Link
-                to="/popular-tours/north-east/combo"
+                to="/popular-tours/north-east/himachal"
                 className="hover:text-teal-400"
               >
-                Northeast Combo Tours
+                Himachal Pradesh
               </Link>
               <Link
-                to="/popular-tours/north-east/arunachal"
+                to="/popular-tours/north-east/rajasthan"
                 className="hover:text-teal-400"
               >
-                Arunchal Pradesh Tour
+                Rajasthan
               </Link>
             </p>
           </div>
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/assam" className="hover:text-teal-400">
-                Assam
+              <Link to="/packages/paris" className="hover:text-teal-400">
+                Paris
               </Link>
             </h4>
             <p>
-              Wildlife <br /> Spiritual Tours <br /> Scenic Tours
+              City Tours <br /> Cultural Experiences <br /> Romantic Getaways
             </p>
           </div>
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/kolkata" className="hover:text-teal-400">
-                Kolkata
+              <Link to="/packages/bali" className="hover:text-teal-400">
+                Bali
               </Link>
             </h4>
             <p>
-              City Tours <br /> Sundarban Tours <br /> Gangasagar Tours
+              Beach Holidays <br /> Temple Tours <br /> Adventure Activities
             </p>
           </div>
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/up" className="hover:text-teal-400">
-                Uttar Pradesh
+              <Link to="/packages/switzerland" className="hover:text-teal-400">
+                Switzerland
               </Link>
             </h4>
             <p>
-              Varanasi <br /> Prayagraj <br /> Mathura <br /> Agra Tours
+              Alpine Tours <br /> Scenic Train Rides <br /> Lake Cruises <br />{" "}
+              Adventure Sports
             </p>
           </div>
 
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">
-              <Link to="/packages/vizag" className="hover:text-teal-400">
-                Vizag
+              <Link to="/packages/dubai" className="hover:text-teal-400">
+                Dubai
               </Link>
             </h4>
-            <p>Vizag & Araku Valley Tours</p>
+            <p>
+              Desert Safaris <br /> City Tours <br /> Luxury Shopping <br />{" "}
+              Cruise Dinners
+            </p>
           </div>
         </div>
 
         {/* Right Column: Booking Form */}
-        <motion.div 
+        <motion.div
           className="bg-gray-800 p-6 rounded-xl shadow-lg space-y-4"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -356,10 +360,13 @@ export default function Footer() {
         </motion.div>
       </div>
 
-      <div className="mt-6 border-t border-gray-800 text-gray-500 text-center py-6 text-sm">
+      <div className="mt-6 border-t border-gray-800 text-gray-500 text-center py-2 text-sm">
         <p>
-          &copy; {new Date().getFullYear()} Eastern India Travels. All rights
+          &copy; {new Date().getFullYear()} Sunita Travels. All rights
           reserved.
+        </p>
+        <p>
+          Made & Maintained by <a href="https://nexprosolution.com/" className="text-teal-400"> Nexpro Solution</a>
         </p>
       </div>
     </footer>

@@ -34,7 +34,7 @@ export default function BookingPage() {
     e.preventDefault();
 
     // Build WhatsApp message
-    const message = `Hello Eastern India Travels,%0A
+    const message = `Hello Sunita Travels,%0A
 *New Booking Request*%0A
 ------------------------%0A
 👤 Name: ${form.name}%0A
@@ -46,7 +46,7 @@ export default function BookingPage() {
 📝 Message: ${form.message || "N/A"}`;
 
     // WhatsApp number in international format (no +, no spaces)
-    const whatsappNumber = "919337124745"; // +91 9337124745
+    const whatsappNumber = "919338336867 "; // +91 9337124745
 
     // Redirect to WhatsApp
     window.open(`https://wa.me/${whatsappNumber}?text=${message}`, "_blank");
@@ -266,8 +266,8 @@ export default function BookingPage() {
                     </div>
                     <h4 className="font-bold text-gray-900">Call Us</h4>
                   </div>
-                  <p className="text-gray-800 font-medium">+91 9337124745</p>
-                  <p className="text-gray-800 font-medium">+91 8456840041</p>
+                  <p className="text-gray-800 font-medium">+91 8249620746</p>
+                  {/* <p className="text-gray-800 font-medium">+91 8456840041</p> */}
                   <p className="text-gray-600 text-sm mt-1">Mon-Sat: 9am-7pm</p>
                 </div>
 
@@ -279,9 +279,9 @@ export default function BookingPage() {
                     </div>
                     <h4 className="font-bold text-gray-900">WhatsApp</h4>
                   </div>
-                  <p className="text-gray-800 font-medium">+91 9337124745</p>
-                  <p className="text-gray-800 font-medium">+91 8456840041</p>
-                  <p className="text-gray-600 text-sm mt-1">Available 24/7</p>
+                  <p className="text-gray-800 font-medium">+91 9338336867 </p>
+                  {/* <p className="text-gray-800 font-medium">+91 8456840041</p>
+                  <p className="text-gray-600 text-sm mt-1">Available 24/7</p> */}
                 </div>
 
                 {/* Email */}
@@ -293,7 +293,7 @@ export default function BookingPage() {
                     <h4 className="font-bold text-gray-900">Email Us</h4>
                   </div>
                   <p className="text-gray-800 font-medium break-words">
-                    info@easternindiatravels.com
+                    sunitatravelsbbsr@gmail.com
                   </p>
                   <p className="text-gray-600 text-sm mt-1">
                     Response within 24 hours

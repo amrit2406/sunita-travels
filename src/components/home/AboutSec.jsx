@@ -47,44 +47,45 @@ export default function AboutSection() {
           </p>
 
           {/* Stats */}
-          <div className="grid grid-cols-3 gap-6 mt-10">
-            {[
-              {
-                icon: <FaBuilding className="text-teal-400 text-3xl" />,
-                value: "15+",
-                label: "Years Experience",
-              },
-              {
-                icon: <FaPlane className="text-teal-400 text-3xl" />,
-                value: "2500+",
-                label: "Happy Travelers",
-              },
-              {
-                icon: <FaSmile className="text-teal-400 text-3xl" />,
-                value: "100%",
-                label: "Satisfaction",
-              },
-            ].map((stat, idx) => (
-              <motion.div
-                key={idx}
-                className="bg-zinc-900/60 p-6 rounded-xl border border-zinc-700 text-center hover:border-teal-500 transition-all duration-300"
-                whileHover={{ y: -5, transition: { duration: 0.3 } }}
-              >
-                <div className="flex justify-center mb-3">{stat.icon}</div>
-                <motion.span
-                  className="text-3xl font-bold text-white block"
-                  initial={{ opacity: 0, scale: 0.5 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.5, delay: idx * 0.1 }}
-                >
-                  {stat.value}
-                </motion.span>
-                <span className="text-gray-400 text-sm block mt-1">
-                  {stat.label}
-                </span>
-              </motion.div>
-            ))}
-          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10">
+  {[
+    {
+      icon: <FaBuilding className="text-teal-400 text-3xl" />,
+      value: "15+",
+      label: "Years Experience",
+    },
+    {
+      icon: <FaPlane className="text-teal-400 text-3xl" />,
+      value: "2500+",
+      label: "Happy Travelers",
+    },
+    {
+      icon: <FaSmile className="text-teal-400 text-3xl" />,
+      value: "100%",
+      label: "Satisfaction",
+    },
+  ].map((stat, idx) => (
+    <motion.div
+      key={idx}
+      className="bg-zinc-900/60 p-6 rounded-xl border border-zinc-700 text-center hover:border-teal-500 transition-all duration-300"
+      whileHover={{ y: -5, transition: { duration: 0.3 } }}
+    >
+      <div className="flex justify-center mb-3">{stat.icon}</div>
+      <motion.span
+        className="text-3xl font-bold text-white block"
+        initial={{ opacity: 0, scale: 0.5 }}
+        whileInView={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 0.5, delay: idx * 0.1 }}
+      >
+        {stat.value}
+      </motion.span>
+      <span className="text-gray-400 text-sm block mt-1">
+        {stat.label}
+      </span>
+    </motion.div>
+  ))}
+</div>
+
         </motion.div>
 
         {/* Right Image */}

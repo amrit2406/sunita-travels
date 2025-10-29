@@ -198,7 +198,7 @@ export default function TourPackage() {
                         </motion.button>
                         <motion.button
                           onClick={() =>
-                            (window.location.href = "tel:+919337124745")
+                            (window.location.href = "tel:+918249620746")
                           }
                           className="flex-1 bg-white border border-teal-500 text-teal-700 font-medium py-2.5 px-4 rounded-full text-sm shadow-sm hover:bg-teal-50 transition-all duration-300"
                           whileHover={{ scale: 1.02 }}
@@ -267,7 +267,7 @@ export default function TourPackage() {
                   </div>
                   <div>
                     <p className="text-sm opacity-80">Call us now</p>
-                    <p className="font-semibold">+91 9337124745</p>
+                    <p className="font-semibold">+91 8249620746</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -277,13 +277,13 @@ export default function TourPackage() {
                   <div>
                     <p className="text-sm opacity-80">Email us</p>
                     <p className="font-semibold">
-                      info@easternindiatravels.com
+                      sunitatravelsbbsr@gmail.com
                     </p>
                   </div>
                 </div>
               </div>
               <motion.button
-                onClick={() => (window.location.href = "tel:+919337124745")}
+                onClick={() => (window.location.href = "tel:+918249620746")}
                 className="mt-6 w-full bg-white text-teal-700 font-semibold py-3 px-6 rounded-full shadow-md hover:shadow-lg transition-all duration-300"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}

@@ -62,7 +62,7 @@ const PTPDetails = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "919337124745"; // Include country code (India: 91)
+    const whatsappNumber = "919338336867 "; // Include country code (India: 91)
 
     // Build WhatsApp message
     const message = `
@@ -647,18 +647,18 @@ const PTPDetails = () => {
               <p className="text-center my-6">
                 Call us:{" "}
                 <a
-                  href="tel:+919337124745"
+                  href="tel:+918249620746"
                   className="text-teal-700 hover:underline"
                 >
-                  +91 9337124745
+                  +91 8249620746
                 </a>{" "}
-                /{" "}
+                {/* /{" "}
                 <a
                   href="tel:+918456840041"
                   className="text-teal-700 hover:underline"
                 >
                   +91 8456840041
-                </a>{" "}
+                </a>{" "} */}
                 or fill the booking form below
               </p>
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -780,7 +780,7 @@ const PTPDetails = () => {
         </div>
       </div>
 
-      <RelatedT />
+      {/* <RelatedT /> */}
       <Testi2 />
     </div>
   ); 

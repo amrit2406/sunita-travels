@@ -8,15 +8,15 @@ import {
   FaFilter,
   FaCompass,
 } from "react-icons/fa";
-import g1 from "../assets/g1.png";
-import g2 from "../assets/g2.png";
-import g3 from "../assets/g3.png";
-import g4 from "../assets/g4.png";
-import g5 from "../assets/g5.png";
-import g6 from "../assets/g6.png";
-import g7 from "../assets/g7.png";
-import g8 from "../assets/g8.png";
-import g9 from "../assets/g9.png";
+import g1 from "../assets/o1.png";
+import g2 from "../assets/o2.png";
+import g3 from "../assets/o3.png";
+import g4 from "../assets/o4.png";
+import g5 from "../assets/i1.png";
+import g6 from "../assets/i2.png";
+import g7 from "../assets/i3.png";
+import g8 from "../assets/i4.png";
+import g9 from "../assets/in1.png";
 import WhatsAppFloatingButton from "../components/WhatsAppFloatButton";
 
 const images = [

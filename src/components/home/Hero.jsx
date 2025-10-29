@@ -132,7 +132,7 @@ export default function HeroSection() {
           {/* Main Heading */}
           <motion.h1
             variants={itemVariants}
-            className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-tight mb-6"
+            className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-tight mb-6 text-center sm:text-left"
           >
             <span className="block">Journey Beyond</span>
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-400 to-emerald-500">
@@ -168,7 +168,7 @@ export default function HeroSection() {
 
             <motion.div variants={buttonVariants} whileHover="hover">
               <Link
-                to="/destinations"
+                to="/destination"
                 className="group inline-flex items-center justify-center gap-3 px-8 py-4 text-lg border-2 border-teal-400/50 text-teal-300 font-semibold rounded-xl hover:bg-teal-900/30 hover:border-teal-400 transition-all duration-300"
               >
                 <span>Explore Destinations</span>

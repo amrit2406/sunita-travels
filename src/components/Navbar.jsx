@@ -17,7 +17,7 @@ const navLinks = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
   { name: "Tours & Packages", href: "/tours" },
-  { name: "Destination", href: "/destination" },
+  { name: "International", href: "/destination" },
   { name: "Gallery", href: "/gallery" },
   { name: "Blogs", href: "/blog" },
   { name: "Contact", href: "/contact" },
@@ -41,30 +41,30 @@ export default function Navbar() {
           <div className="flex flex-wrap gap-6 items-center">
             <div className="flex items-center gap-2">
               <Mail className="w-4 h-4" />
-              <span>info@easternindiatravels.com</span>
+              <span>sunitatravelsbbsr@gmail.com</span>
             </div>
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4" />
-              <span>+91 9337124745</span>
+              <span>+91 82496 20746</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4" />
-              <span>Bhubaneswar, Odisha 751010</span>
+              <span>Ruchika market near Rbi colony Baramunda bbsr</span>
             </div>
           </div>
 
           {/* Right: Social Media */}
           <div className="flex gap-4">
-            <a
+            {/* <a
               href="https://www.facebook.com/people/Eastern-India-Travels/61567136137827/?sk=grid"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-200 transition-colors duration-300"
             >
               <Facebook className="w-5 h-5" />
-            </a>
+            </a> */}
             <a
-              href="https://www.instagram.com/easternindiatravels/"
+              href="https://www.instagram.com/sunita_travels_odisha?igsh=MWZtOTdtajV1b3N1eQ=="
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-200 transition-colors duration-300"

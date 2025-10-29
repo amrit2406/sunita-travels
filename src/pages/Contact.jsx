@@ -11,6 +11,7 @@ import {
   FaClock,
   FaUser,
   FaAt,
+  FaWhatsapp,
   FaCommentAlt,
 } from "react-icons/fa";
 import WhatsAppFloatingButton from "../components/WhatsAppFloatButton";
@@ -99,8 +100,7 @@ export default function ContactPage() {
                       Our Location
                     </h3>
                     <p className="text-gray-600 mt-1">
-                      Plot no - 1934/6866, Kishan Nagar, Satya Vihar, Rasulgarh,
-                      Bhubaneswar, Odisha 751010
+                      Ruchika market near Rbi colony Baramunda bbsr
                     </p>
                   </div>
                 </div>
@@ -113,8 +113,18 @@ export default function ContactPage() {
                     <h3 className="font-bold text-gray-900 text-lg">
                       Phone Number
                     </h3>
-                    <p className="text-gray-600 mt-1">+91 9337124745</p>
-                    <p className="text-gray-600 mt-1">+91 8456840041</p>
+                    <p className="text-gray-600 mt-1">+91 8249620746</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4 group">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-r from-teal-600 to-emerald-500 flex items-center justify-center flex-shrink-0">
+                    <FaWhatsapp className="text-white text-xl" />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-gray-900 text-lg">
+                      Whatsapp Number
+                    </h3>
+                    <p className="text-gray-600 mt-1">+91 9338336867 </p>
                   </div>
                 </div>
 
@@ -127,7 +137,7 @@ export default function ContactPage() {
                       Email Address
                     </h3>
                     <p className="text-gray-600 mt-1">
-                      info@easternindiatravels.com
+                      sunitatravelsbbsr@gmail.com
                     </p>
                   </div>
                 </div>
@@ -138,15 +148,15 @@ export default function ContactPage() {
                   Follow Us
                 </h3>
                 <div className="flex gap-4">
-                  <a
+                  {/* <a
                     href="https://www.facebook.com/people/Eastern-India-Travels/61567136137827/?sk=grid"
                     className="w-12 h-12 rounded-full bg-teal-100 flex items-center justify-center text-teal-700 hover:bg-teal-600 hover:text-white transition-all duration-300 transform hover:scale-110"
                     aria-label="Facebook"
                   >
                     <FaFacebookF className="text-xl" />
-                  </a>
+                  </a> */}
                   <a
-                    href="https://www.instagram.com/easternindiatravels/"
+                    href="https://www.instagram.com/sunita_travels_odisha?igsh=MWZtOTdtajV1b3N1eQ=="
                     className="w-12 h-12 rounded-full bg-teal-100 flex items-center justify-center text-teal-700 hover:bg-teal-600 hover:text-white transition-all duration-300 transform hover:scale-110"
                     aria-label="Instagram"
                   >

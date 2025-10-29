@@ -40,7 +40,7 @@ const PopularTours = ({ showHeading = true }) => {
         variants={itemVariants} // Added variants here for stagger effect
         whileHover={{ scale: 1.02 }}
         transition={{ type: "spring", stiffness: 220, damping: 18 }}
-        className="relative flex flex-col overflow-hidden rounded-3xl bg-zinc-50 shadow-sm hover:shadow-lg transition-all duration-500 border border-zinc-100 my-2"
+        className="relative flex flex-col overflow-hidden rounded-3xl bg-zinc-50 shadow-sm transition-all duration-500 border border-zinc-100 my-2"
       >
         {/* IMAGE SECTION */}
         <div className="relative h-64 w-full overflow-hidden">
@@ -54,28 +54,27 @@ const PopularTours = ({ showHeading = true }) => {
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
 
           {/* Floating Label (Green Accent) */}
-          <div
+          {/* <div
             className={`absolute top-4 left-4 bg-white/90 backdrop-blur-md text-xs font-semibold ${GREEN_ACCENT} uppercase px-3 py-1 rounded-full shadow-md border ${GREEN_BORDER_LIGHT}`}
           >
-            {/* Added Days/Nights here for more utility, removed the generic category */}
             {tour.days}D / {tour.nights}N
-          </div>
+          </div> */}
         </div>
 
         {/* CONTENT SECTION (Layered effect) */}
         <div className="relative -mt-10 mx-3 bg-white rounded-2xl p-6 shadow-sm z-10 border border-teal-200 hover:border-teal-600 transition-all duration-300 hover:shadow-teal-400">
           {/* Title */}
-          <h3 className="text-xl font-bold text-zinc-900 leading-snug mb-2 group-hover:text-teal-700 transition-colors duration-300">
+          <h3 className="text-xl font-bold text-zinc-900 leading-snug mb-6 group-hover:text-teal-700 transition-colors duration-300">
             {tour.name}
           </h3>
 
           {/* Route */}
-          <div className="flex items-center gap-2 text-sm text-zinc-600 mb-4">
+          {/* <div className="flex items-center gap-2 text-sm text-zinc-600 mb-4">
             <MapPin size={16} className="text-emerald-600" />
             <span>
               {tour.start} → {tour.end}
             </span>
-          </div>
+          </div> */}
 
           {/* Description */}
           {tour.description && (

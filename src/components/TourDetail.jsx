@@ -59,7 +59,7 @@ const TourDetails = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "919338336867 "; // Include country code (India: 91)
+    const whatsappNumber = "917752036737"; // Include country code (India: 91)
 
     // Build WhatsApp message
     const message = `
@@ -78,7 +78,7 @@ const TourDetails = () => {
   `;
 
     // Encode message for URL
-    const whatsappURL = `https://wa.me/${9337124745}?text=${encodeURIComponent(
+    const whatsappURL = `https://wa.me/${7752036737}?text=${encodeURIComponent(
       message
     )}`;
 
@@ -654,10 +654,10 @@ const TourDetails = () => {
               <p className="text-center my-6">
                 Call us:{" "}
                 <a
-                  href="tel:+918249620746"
+                  href="tel:+917752036737"
                   className="text-teal-700 hover:underline"
                 >
-                  +91 8249620746
+                  +91 7752036737
                 </a>{" "}
                 {/* /{" "}
                 <a

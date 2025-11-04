@@ -100,8 +100,8 @@ export default function ContactUsSection() {
                 <FaWhatsapp className="text-2xl mt-1 text-teal-200 flex-shrink-0" />
                 <div>
                   <h4 className="font-semibold text-xl">WhatsApp</h4>
-                  <a href="https://wa.me/919338336867" className="text-teal-50 hover:text-white transition-colors block">
-                    +91 9338336867 
+                  <a href="https://wa.me/917752036737" className="text-teal-50 hover:text-white transition-colors block">
+                    +91 7752036737 
                   </a>
                 </div>
               </div>
@@ -123,7 +123,7 @@ export default function ContactUsSection() {
                 <div>
                   <h4 className="font-semibold text-xl">Office Location</h4>
                   <p className="text-teal-50">
-                    Ruchika market near Rbi colony Baramunda bbsr
+                    A-36, Ruchika Market Near RBI Colony Baramunda Bhubaneswar
                   </p>
                 </div>
               </div>

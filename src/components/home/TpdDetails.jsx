@@ -79,7 +79,7 @@ export default function PackageDetailsPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const whatsappNumber = "919338336867 "; // must include country code (91 for India)
+    const whatsappNumber = "917752036737"; // must include country code (91 for India)
 
     // Build WhatsApp message
     const message = `
@@ -643,7 +643,7 @@ export default function PackageDetailsPage() {
                   href="tel:+918249620746"
                   className="text-teal-700 hover:underline"
                 >
-                  +91 8249620746
+                  +91 7752036737
                 </a>{" "}
                 {/* /{" "}
                 <a

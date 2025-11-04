@@ -100,7 +100,7 @@ export default function ContactPage() {
                       Our Location
                     </h3>
                     <p className="text-gray-600 mt-1">
-                      Ruchika market near Rbi colony Baramunda bbsr
+                      A-36, Ruchika Market Near RBI Colony Baramunda Bhubaneswar
                     </p>
                   </div>
                 </div>
@@ -113,7 +113,7 @@ export default function ContactPage() {
                     <h3 className="font-bold text-gray-900 text-lg">
                       Phone Number
                     </h3>
-                    <p className="text-gray-600 mt-1">+91 8249620746</p>
+                    <p className="text-gray-600 mt-1">+91 7752036737</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4 group">
@@ -124,7 +124,7 @@ export default function ContactPage() {
                     <h3 className="font-bold text-gray-900 text-lg">
                       Whatsapp Number
                     </h3>
-                    <p className="text-gray-600 mt-1">+91 9338336867 </p>
+                    <p className="text-gray-600 mt-1">+91 7752036737 </p>
                   </div>
                 </div>
 

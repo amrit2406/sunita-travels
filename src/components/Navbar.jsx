@@ -45,11 +45,11 @@ export default function Navbar() {
             </div>
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4" />
-              <span>+91 82496 20746</span>
+              <span>+91 7752036737</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4" />
-              <span>Ruchika market near Rbi colony Baramunda bbsr</span>
+              <span>A-36, Ruchika Market Near RBI Colony Baramunda Bhubaneswar</span>
             </div>
           </div>
 

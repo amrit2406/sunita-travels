@@ -67,7 +67,7 @@ export default function Footer() {
             <address className="space-y-4 not-italic text-gray-400">
               <div className="flex gap-3">
                 <FaMapMarkerAlt className="text-teal-400 text-xl mt-1" />
-                <span>Ruchika market near Rbi colony Baramunda bbsr</span>
+                <span>A-36, Ruchika Market Near RBI Colony Baramunda Bhubaneswar</span>
               </div>
               <div className="flex items-center gap-3">
                 <FaEnvelope className="text-teal-400 text-xl" />
@@ -75,7 +75,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <FaPhoneAlt className="text-teal-400 text-xl" />
-                <span>+91 82496 20746</span>
+                <span>+91 7752036737</span>
               </div>
             </address>
           </div>

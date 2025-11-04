@@ -109,6 +109,22 @@ const cabData = [
     },
   },
   {
+    id: 9,
+    name: "Traveller 13",
+    image: c6,
+    description:
+      "For large groups and corporate events. Equipped with charging points and ample space for luggage.",
+    details: {
+      seats: 13,
+      price24hr: "₹ 15,000",
+      amenities: [
+        "With 1 driver",
+        "Bottled Water (2)",
+        "24*7 support",
+      ],
+    },
+  },
+  {
     id: 6,
     name: "Traveller 17",
     image: c6,

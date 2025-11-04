@@ -1,3 +1,4 @@
+import FloatingBookingWidget from "../components/Booking-btn";
 import AboutSection from "../components/home/AboutSec";
 import Cabs from "../components/home/Cabs";
 import ContactUsSection from "../components/home/Contact";
@@ -39,6 +40,7 @@ export const Home = () => {
       <ContactUsSection />
       <LogoSlider />
       <WhatsAppFloatingButton />
+      <FloatingBookingWidget />
     </main>
   );
 };

@@ -48,44 +48,43 @@ export default function AboutSection() {
 
           {/* Stats */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10">
-  {[
-    {
-      icon: <FaBuilding className="text-teal-400 text-3xl" />,
-      value: "15+",
-      label: "Years Experience",
-    },
-    {
-      icon: <FaPlane className="text-teal-400 text-3xl" />,
-      value: "2500+",
-      label: "Happy Travelers",
-    },
-    {
-      icon: <FaSmile className="text-teal-400 text-3xl" />,
-      value: "100%",
-      label: "Satisfaction",
-    },
-  ].map((stat, idx) => (
-    <motion.div
-      key={idx}
-      className="bg-zinc-900/60 p-6 rounded-xl border border-zinc-700 text-center hover:border-teal-500 transition-all duration-300"
-      whileHover={{ y: -5, transition: { duration: 0.3 } }}
-    >
-      <div className="flex justify-center mb-3">{stat.icon}</div>
-      <motion.span
-        className="text-3xl font-bold text-white block"
-        initial={{ opacity: 0, scale: 0.5 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.5, delay: idx * 0.1 }}
-      >
-        {stat.value}
-      </motion.span>
-      <span className="text-gray-400 text-sm block mt-1">
-        {stat.label}
-      </span>
-    </motion.div>
-  ))}
-</div>
-
+            {[
+              {
+                icon: <FaBuilding className="text-teal-400 text-3xl" />,
+                value: "15+",
+                label: "Years Experience",
+              },
+              {
+                icon: <FaPlane className="text-teal-400 text-3xl" />,
+                value: "2500+",
+                label: "Happy Travelers",
+              },
+              {
+                icon: <FaSmile className="text-teal-400 text-3xl" />,
+                value: "100%",
+                label: "Satisfaction",
+              },
+            ].map((stat, idx) => (
+              <motion.div
+                key={idx}
+                className="bg-zinc-900/60 p-6 rounded-xl border border-zinc-700 text-center hover:border-teal-500 transition-all duration-300"
+                whileHover={{ y: -5, transition: { duration: 0.3 } }}
+              >
+                <div className="flex justify-center mb-3">{stat.icon}</div>
+                <motion.span
+                  className="text-3xl font-bold text-white block"
+                  initial={{ opacity: 0, scale: 0.5 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.5, delay: idx * 0.1 }}
+                >
+                  {stat.value}
+                </motion.span>
+                <span className="text-gray-400 text-sm block mt-1">
+                  {stat.label}
+                </span>
+              </motion.div>
+            ))}
+          </div>
         </motion.div>
 
         {/* Right Image */}
@@ -97,7 +96,7 @@ export default function AboutSection() {
           className="rounded-2xl overflow-hidden shadow-2xl"
         >
           <img
-            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop"
+            src="https://img.freepik.com/free-photo/travel-concept-with-worldwide-landmarks_23-2149153263.jpg?t=st=1762170275~exp=1762173875~hmac=83c029ba91950ba70eceaf9a517dd5196e3d0b1c4c27b846e0d6550b318ea6d7&w=1480"
             alt="Travel Landscape"
             className="w-full object-cover h-[400px] lg:h-[500px]"
           />

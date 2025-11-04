@@ -200,5 +200,317 @@ export const toursData = {
         // },
       ],
     },
+    {
+      id: "bbsr",
+      name: "Bhubaneswar",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Bhubaneswar Temple & Caves Tour",
+          days: 2,
+          nights: 1,
+          img: "https://media.istockphoto.com/id/586049140/photo/old-old-temple-in-bhubaneswar-india.jpg?s=612x612&w=0&k=20&c=NosPaJ12-Y_kP3_th7SjHP6Ug0qO3U9VZKGjku3aX-A=",
+          start: "Bhubaneswar",
+          end: "Bhubaneswar",
+          description:
+            "A short spiritual getaway visiting Bhubaneswar’s ancient wonders — Lingaraj Temple, Mukteshwar Temple, Rajarani Temple, and the historic Khandagiri & Udayagiri caves.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Bhubaneswar City Heritage & Nature Tour",
+          days: 3,
+          nights: 2,
+          img: "https://t4.ftcdn.net/jpg/02/94/90/97/360_F_294909747_BaFKNTF7G5j0h9nEU2UjPixUXf1Xj8Qk.jpg",
+          start: "Bhubaneswar",
+          end: "Bhubaneswar",
+          description:
+            "Immerse yourself in Bhubaneswar’s mix of heritage and nature — explore Lingaraj, Rajarani, Mukteshwar Temples, Khandagiri-Udayagiri caves, ISKCON Temple, Ram Mandir, and the lush Nandankanan Zoological Park.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Bhubaneswar Cultural & Spiritual Experience",
+          days: 4,
+          nights: 3,
+          img: "https://media.istockphoto.com/id/1444930725/photo/archeological-ruins-of-udayagiri-caves-built-during-the-1st-century-bce-at-bhubaneswar-odisha.jpg?s=612x612&w=0&k=20&c=yARDIxxEbZjDCizVAz2yIgzkSQuTjKXrfNt75m4SOLY=",
+          start: "Bhubaneswar",
+          end: "Bhubaneswar",
+          description:
+            "A complete Bhubaneswar city experience — from the sacred Lingaraj and Mukteshwar Temples to ISKCON, Ram Mandir, Rajarani, Khandagiri & Udayagiri caves, Nandankanan Zoo, and the peace-filled Dhauli Shanti Stupa.",
+        },
+      ],
+    },
+    {
+      id: "satapada",
+      name: "Satapada",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Satapada Dolphin & Lake Tour",
+          days: 2,
+          nights: 1,
+          img: "https://thumbs.dreamstime.com/b/chilika-lake-india-s-largest-coastal-lagoon-chilika-lake-india-s-largest-coastal-lagoon-avian-paradise-384721124.jpg",
+          start: "Satapada",
+          end: "Satapada",
+          description:
+            "A short and refreshing trip to Satapada on Chilika Lake — enjoy boating, spot Irrawaddy dolphins, and relax by the lake’s serene beauty.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Satapada & Chilika Nature Escape",
+          days: 3,
+          nights: 2,
+          img: "https://thejourneyguru.com/cdn/shop/files/c2_ad7422ee-4be4-4dfb-9fe6-5d7129b9e0b8.png?v=1738822773&width=1946",
+          start: "Bhubaneswar",
+          end: "Satapada",
+          description:
+            "A peaceful nature getaway combining the tranquil waters of Chilika Lake, Satapada dolphin sighting, and visits to nearby bird islands and fishing villages — perfect for families and nature lovers.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Bhubaneswar–Satapada–Chilika Experience",
+          days: 4,
+          nights: 3,
+          img: "https://thejourneyguru.com/cdn/shop/files/c2_ad7422ee-4be4-4dfb-9fe6-5d7129b9e0b8.png?v=1738822773&width=1946",
+          start: "Bhubaneswar",
+          end: "Satapada",
+          description:
+            "Explore Bhubaneswar’s temples and then unwind at Satapada, home to the Irrawaddy dolphins of Chilika Lake. Enjoy scenic boat rides, birdwatching, and local seafood while surrounded by Odisha’s natural charm.",
+        },
+      ],
+    },
+    {
+      id: "gajapati",
+      name: "Gajapati",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Gajapati Waterfall & Temple Tour",
+          days: 2,
+          nights: 1,
+          img: "https://images.pexels.com/photos/9303369/pexels-photo-9303369.jpeg",
+          start: "Paralakhemundi",
+          end: "Paralakhemundi",
+          description:
+            "A short getaway covering Gajapati’s top natural and spiritual sites — Gandahati Waterfall, Balkumari Temple, and scenic countryside views.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Gajapati Hills & Heritage Escape",
+          days: 3,
+          nights: 2,
+          img: "https://images.pexels.com/photos/9303369/pexels-photo-9303369.jpeg",
+          start: "Paralakhemundi",
+          end: "Taptapani",
+          description:
+            "Experience the charm of Gajapati’s lush landscapes — visit Gandahati and Khasada waterfalls, explore the peaceful Jiranga Monastery, and relax in the Taptapani hot springs.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Gajapati–Mahendragiri–Taptapani Adventure",
+          days: 4,
+          nights: 3,
+          img: "https://images.pexels.com/photos/9303369/pexels-photo-9303369.jpeg",
+          start: "Paralakhemundi",
+          end: "Sonpur Beach",
+          description:
+            "Discover the best of Gajapati — from the sacred Mahendragiri Hill and Jiranga Monastery to the refreshing Gandahati Waterfall, soothing Taptapani springs, and the coastal calm of Sonpur Beach.",
+        },
+      ],
+    },
+    {
+      id: "phulbani",
+      name: "Phulbani",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Phulbani Hill & Nature Retreat",
+          days: 2,
+          nights: 1,
+          img: "https://images.pexels.com/photos/29233284/pexels-photo-29233284.jpeg",
+          start: "Phulbani",
+          end: "Phulbani",
+          description:
+            "A short nature escape to the scenic hills of Phulbani — visit Daringbadi, the 'Kashmir of Odisha', and relax amidst cool pine forests and waterfalls.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Phulbani & Daringbadi Nature Tour",
+          days: 3,
+          nights: 2,
+          img: "https://images.pexels.com/photos/29233284/pexels-photo-29233284.jpeg",
+          start: "Bhubaneswar",
+          end: "Phulbani",
+          description:
+            "Explore Daringbadi, Putudi Waterfall, and the lush Belghar Nature Camp. Visit Lord Jagannath Temple and enjoy nature trails through serene forests and valleys.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Phulbani–Daringbadi–Belghar Adventure",
+          days: 4,
+          nights: 3,
+          img: "https://images.pexels.com/photos/29233284/pexels-photo-29233284.jpeg",
+          start: "Bhubaneswar",
+          end: "Phulbani",
+          description:
+            "A perfect blend of nature, spirituality, and adventure — visit Daringbadi hill station, Belghar Nature Camp, Putudi Waterfall, Padmatala Sanctuary, Lord Jagannath Temple, and Barala Devi Temple.",
+        },
+      ],
+    },
+    {
+      id: "sambalpur",
+      name: "Sambalpur",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Sambalpur Highlights Tour",
+          days: 2,
+          nights: 1,
+          img: "https://images.pexels.com/photos/17562114/pexels-photo-17562114.jpeg",
+          start: "Sambalpur",
+          end: "Sambalpur",
+          description:
+            "A short cultural and scenic getaway in Sambalpur — visit Samaleswari Temple, Hirakud Dam, and Huma Temple while enjoying the city's spiritual and natural charm.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Nature & Heritage Tour of Sambalpur",
+          days: 3,
+          nights: 2,
+          img: "https://images.pexels.com/photos/17562114/pexels-photo-17562114.jpeg",
+          start: "Sambalpur",
+          end: "Sambalpur",
+          description:
+            "Explore Sambalpur’s top attractions including Debrigarh Wildlife Sanctuary, Gudguda Waterfall, Hirakud Dam, and revered temples like Samaleswari and Huma. A perfect mix of devotion and adventure.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Complete Sambalpur Experience",
+          days: 4,
+          nights: 3,
+          img: "https://images.pexels.com/photos/17562114/pexels-photo-17562114.jpeg",
+          start: "Sambalpur",
+          end: "Sambalpur",
+          description:
+            "A detailed Sambalpur journey covering Hirakud Dam, Debrigarh and Khalasuni sanctuaries, Gudguda Waterfall, Samaleswari & Ghanteswari Temples, Deer Park, Budharaja Temple, and local shopping at City Centre Mall.",
+        },
+      ],
+    },
+    {
+      id: "kalahandi",
+      name: "Kalahandi",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Kalahandi Waterfall & Temple Tour",
+          days: 2,
+          nights: 1,
+          img: "https://images.pexels.com/photos/1427477/pexels-photo-1427477.jpeg",
+          start: "Bhawanipatna",
+          end: "Bhawanipatna",
+          description:
+            "A refreshing short trip covering Phurlijharan Waterfall and Maa Manikeswari Temple — experience nature’s charm and divine serenity in Kalahandi’s heartland.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Nature & Heritage Trail of Kalahandi",
+          days: 3,
+          nights: 2,
+          img: "https://images.pexels.com/photos/1427477/pexels-photo-1427477.jpeg",
+          start: "Bhawanipatna",
+          end: "Bhawanipatna",
+          description:
+            "Explore Kalahandi’s stunning natural and cultural treasures — visit Karlapat Wildlife Sanctuary, Rabandhar Waterfall, and Maa Manikeswari Temple while soaking in local traditions.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Complete Kalahandi Experience",
+          days: 4,
+          nights: 3,
+          img: "https://images.pexels.com/photos/1427477/pexels-photo-1427477.jpeg",
+          start: "Bhawanipatna",
+          end: "Bhawanipatna",
+          description:
+            "Discover the best of Kalahandi with visits to Phurlijharan & Rabandhar waterfalls, Karlapat & Ambapani sanctuaries, Gudahandi caves, Mukhiguda hydro site, Maa Manikeswari Temple, Junagarh, Mohangori, and Bhagirathi Park — a journey through nature, history, and devotion.",
+        },
+      ],
+    },
+    {
+      id: "balasore",
+      name: "Balasore",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Chandipur & Panchalingeswar Getaway",
+          days: 2,
+          nights: 1,
+          img: "https://images.pexels.com/photos/1406995/pexels-photo-1406995.jpeg",
+          start: "Balasore",
+          end: "Balasore",
+          description:
+            "A short trip to the serene beaches of Chandipur where the sea vanishes mysteriously, combined with a peaceful visit to the sacred Panchalingeswar Temple nestled in the Nilgiri hills.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Balasore Beach & Nature Retreat",
+          days: 3,
+          nights: 2,
+          img: "https://images.pexels.com/photos/1406995/pexels-photo-1406995.jpeg",
+          start: "Balasore",
+          end: "Chandipur",
+          description:
+            "Experience the calm charm of Balasore with visits to Chandipur Beach, Panchalingeswar, Kuldiha Wildlife Sanctuary, and Nilgiri Hill — a perfect blend of sea, spirituality, and nature.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Balasore Heritage & Coastal Experience",
+          days: 4,
+          nights: 3,
+          img: "https://images.pexels.com/photos/1406995/pexels-photo-1406995.jpeg",
+          start: "Bhubaneswar",
+          end: "Balasore",
+          description:
+            "Explore Balasore’s natural beauty and heritage — from the receding waves of Chandipur Beach and lush forests of Kuldiha to historical sites and temples around Nilgiri and Remuna. A complete coastal and cultural delight.",
+        },
+      ],
+    },
+    {
+      id: "keonjhar",
+      name: "Keonjhar",
+      packages: [
+        {
+          id: "basic",
+          name: "1 Night 2 Days Keonjhar Waterfall & Temple Tour",
+          days: 2,
+          nights: 1,
+          img: "https://images.pexels.com/photos/12976230/pexels-photo-12976230.jpeg",
+          start: "Keonjhar",
+          end: "Keonjhar",
+          description:
+            "A short and refreshing getaway to Keonjhar — visit the scenic Sana Ghagara and Bada Ghagara waterfalls, explore Gonasika Temple, and experience the origin of the sacred Baitarani River.",
+        },
+        {
+          id: "standard",
+          name: "2 Nights 3 Days Keonjhar Nature & Heritage Trail",
+          days: 3,
+          nights: 2,
+          img: "https://images.pexels.com/photos/12976230/pexels-photo-12976230.jpeg",
+          start: "Bhubaneswar",
+          end: "Keonjhar",
+          description:
+            "Discover the charm of Keonjhar through its waterfalls, forest trails, and temples. Visit Sana Ghagara, Bada Ghagara, Murga Mahadev Temple, and Baladev Jew Temple for a perfect mix of nature and spirituality.",
+        },
+        {
+          id: "premium",
+          name: "3 Nights 4 Days Keonjhar Hills, Waterfalls & Wildlife Expedition",
+          days: 4,
+          nights: 3,
+          img: "https://images.pexels.com/photos/12976230/pexels-photo-12976230.jpeg",
+          start: "Bhubaneswar",
+          end: "Keonjhar",
+          description:
+            "An adventurous and scenic journey across Keonjhar — covering waterfalls like Sana and Bada Ghagara, temples like Gonasika and Murga Mahadev, plus an exciting trip to Hadagarh Wildlife Sanctuary and local tribal villages.",
+        },
+      ],
+    },
   ],
 };

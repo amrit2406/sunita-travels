@@ -87,48 +87,48 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-400">
               <li>
                 <Link
-                  to="/"
-                  className="hover:text-teal-400 transition-colors duration-300"
+                  href="/"
+                  className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Home
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/tours"
-                  className="hover:text-teal-400 transition-colors duration-300"
+                  href="/tours"
+                  className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Tours
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/gallery"
-                  className="hover:text-teal-400 transition-colors duration-300"
+                  href="/gallery"
+                  className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Gallery
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/destination"
-                  className="hover:text-teal-400 transition-colors duration-300"
+                  href="/destination"
+                  className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Destination
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/contact"
-                  className="hover:text-teal-400 transition-colors duration-300"
+                  href="/contact"
+                  className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Contact
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/blog"
-                  className="hover:text-teal-400 transition-colors duration-300"
+                  href="/blog"
+                  className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Blog
                 </Link>

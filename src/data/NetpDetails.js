@@ -623,7 +623,7 @@ export const toursData = {
             "Discover the charming hill stations of Dehradun and Mussoorie. Visit Kempty Falls, Lal Tibba, Robber’s Cave, and explore the scenic beauty of the Doon Valley — a perfect short getaway to the Queen of Hills.",
           days: 4,
           nights: 3,
-          banner: 
+          banner:
             "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fm=jpg&q=60&w=3000",
           intro:
             "A refreshing hill station retreat in the heart of Uttarakhand. Experience the misty charm of Mussoorie and the tranquil vibes of Dehradun with scenic drives and local exploration.",
@@ -675,7 +675,7 @@ export const toursData = {
             "Experience the pristine lakes of Nainital, the serene hills of Ranikhet, and the thrilling wildlife of Jim Corbett National Park. A perfect combination of adventure, nature, and relaxation amidst the Himalayas.",
           days: 7,
           nights: 6,
-          banner: 
+          banner:
             "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fm=jpg&q=60&w=3000",
           intro:
             "A complete Uttarakhand circuit offering lakes, wildlife, and hill serenity. From boating in Nainital to jungle safaris in Corbett, this journey captures the state’s best attractions.",
@@ -754,7 +754,7 @@ export const toursData = {
             "Witness the divine beauty of the Ganges, evening Aarti, and sacred temples in the spiritual capital of India.",
           days: 3,
           nights: 2,
-          banner: 
+          banner:
             "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fm=jpg&q=60&w=3000",
           intro:
             "Experience the soul of India in this short yet spiritually fulfilling 2 Nights 3 Days Varanasi getaway. Visit the iconic Kashi Vishwanath Temple, witness the mesmerizing Ganga Aarti at Dashashwamedh Ghat, and enjoy a peaceful morning boat ride on the Ganges. This journey offers tranquility, devotion, and cultural immersion in the world’s oldest living city.",
@@ -1763,7 +1763,7 @@ export const toursData = {
                 "Arrive in Agra and check into your hotel. Visit Agra Fort in the afternoon and enjoy sunset views of the Taj Mahal from Mehtab Bagh.",
             },
             {
-              day: "Day 2 Taj Mahal & Local Exploration" ,
+              day: "Day 2 Taj Mahal & Local Exploration",
               title: "Taj Mahal & Local Exploration",
               details:
                 "Early morning visit to the Taj Mahal for a sunrise experience. Later, explore Itmad-ud-Daulah’s Tomb, the local markets, and sample traditional Mughlai cuisine.",
@@ -1831,6 +1831,270 @@ export const toursData = {
           gallery: [d1, d2, d3, d4, d5, d6, d7, d8],
           start: "Delhi",
           end: "Jaipur",
+        },
+      ],
+    },
+    {
+      id: "4dham",
+      name: "Char Dham Yatra",
+      packages: [
+        {
+          id: "pkg1",
+          name: "12 Nights 13 Days Char Dham Pilgrimage Tour",
+          description:
+            "Embark on a sacred journey to the four divine abodes of Lord Vishnu — Badrinath, Dwarka, Puri, and Rameswaram — representing the spiritual corners of India.",
+          days: 13,
+          nights: 12,
+          banner:
+            "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fm=jpg&q=60&w=3000",
+          intro:
+            "The Char Dham Yatra is a revered pilgrimage covering India’s four sacred shrines — Badrinath in the North, Dwarka in the West, Puri in the East, and Rameswaram in the South. This 13-day journey offers a spiritually uplifting experience, blending divine darshans, cultural heritage, and serene natural beauty. Perfect for devotees and travelers seeking peace, purpose, and connection with the divine.",
+          shortItinerary: [
+            "Day 1: Arrival in Delhi & Spiritual Orientation",
+            "Day 2: Delhi to Haridwar – Gateway to Devotion",
+            "Day 3: Haridwar to Badrinath – Himalayan Drive",
+            "Day 4: Badrinath Temple Visit & Local Sights",
+            "Day 5: Fly to Dwarka via Ahmedabad",
+            "Day 6: Dwarka & Bet Dwarka Visit",
+            "Day 7: Dwarka to Puri (Flight via Bhubaneswar)",
+            "Day 8: Puri Jagannath Temple & Konark Excursion",
+            "Day 9: Fly to Madurai & Drive to Rameswaram",
+            "Day 10: Rameswaram Temple Darshan & Dhanushkodi",
+            "Day 11: Return to Madurai & Leisure",
+            "Day 12: Fly to Delhi",
+            "Day 13: Departure with Blessings",
+          ],
+          expect: [
+            "Seek blessings at all four sacred Vishnu temples — Badrinath, Dwarka, Puri, and Rameswaram.",
+            "Witness the Ganga Aarti at Haridwar and the Jagannath Rath Yatra traditions at Puri.",
+            "Experience the divine energy of the Himalayas and coastal serenity of Rameswaram.",
+            "Immerse yourself in India’s diverse spiritual cultures and temple architecture.",
+            "Travel seamlessly with comfortable transfers and guided temple visits.",
+          ],
+          itinerary: [
+            {
+              day: "Day 1 Arrival in Delhi",
+              title: "Arrival in Delhi & Orientation",
+              details:
+                "Arrive in Delhi and check in to your hotel. Attend an evening briefing about the Char Dham Yatra and visit Akshardham Temple. Overnight stay in Delhi.",
+            },
+            {
+              day: "Day 2 Delhi to Haridwar",
+              title: "Haridwar – Gateway to the Gods",
+              details:
+                "Drive to Haridwar (5-6 hrs). Visit Har Ki Pauri and witness the mesmerizing Ganga Aarti in the evening. Overnight stay in Haridwar.",
+            },
+            {
+              day: "Day 3 Haridwar to Badrinath",
+              title: "Journey to Badrinath",
+              details:
+                "Early morning scenic drive through the Himalayas to Badrinath. En route, stop at Devprayag and Rudraprayag — confluences of sacred rivers. Overnight stay in Badrinath.",
+            },
+            {
+              day: "Day 4 Badrinath Temple Visit",
+              title: "Divine Badrinath Darshan",
+              details:
+                "Attend early morning prayers at the Badrinath Temple, dedicated to Lord Vishnu. Visit Mana Village — the last Indian village before the Tibet border. Evening at leisure.",
+            },
+            {
+              day: "Day 5 Fly to Dwarka",
+              title: "Badrinath to Dwarka via Ahmedabad",
+              details:
+                "Fly from Dehradun to Ahmedabad and transfer to Dwarka (8 hrs). Rest upon arrival and prepare for next day’s temple visit.",
+            },
+            {
+              day: "Day 6 Dwarka & Bet Dwarka Visit",
+              title: "Sacred Dwarka Exploration",
+              details:
+                "Visit the Dwarkadhish Temple, Nageshwar Jyotirlinga, and Bet Dwarka Island. Attend evening aarti on the Dwarka Ghat. Overnight stay in Dwarka.",
+            },
+            {
+              day: "Day 7 Fly to Puri",
+              title: "Dwarka to Puri via Bhubaneswar",
+              details:
+                "Fly to Bhubaneswar and drive to Puri. Relax by the beach or attend the evening aarti at Jagannath Temple.",
+            },
+            {
+              day: "Day 8 Puri & Konark Excursion",
+              title: "Divine Puri & Sun Temple Visit",
+              details:
+                "Attend morning darshan at Jagannath Temple. Later, visit Konark Sun Temple and Chandrabhaga Beach. Overnight stay in Puri.",
+            },
+            {
+              day: "Day 9 Puri to Rameswaram",
+              title: "Fly to Madurai & Drive to Rameswaram",
+              details:
+                "Fly to Madurai and drive to Rameswaram. Check into your hotel and rest after a long travel day.",
+            },
+            {
+              day: "Day 10 Rameswaram Temple Visit",
+              title: "Rameswaram Darshan & Dhanushkodi",
+              details:
+                "Visit the Ramanathaswamy Temple for early morning rituals. Explore Dhanushkodi Beach and the ancient floating stone bridge site. Overnight stay in Rameswaram.",
+            },
+            {
+              day: "Day 11 Return to Madurai",
+              title: "Madurai Sightseeing & Leisure",
+              details:
+                "Drive back to Madurai and explore Meenakshi Temple and the local markets. Overnight stay in Madurai.",
+            },
+            {
+              day: "Day 12 Fly Back to Delhi",
+              title: "Return to Delhi",
+              details:
+                "Board your flight to Delhi. Evening free for shopping or optional visit to India Gate and local temples.",
+            },
+            {
+              day: "Day 13 Departure",
+              title: "Farewell with Blessings",
+              details:
+                "After breakfast, transfer to the airport for your onward journey. Depart with divine memories and blessings from the four sacred dhams.",
+            },
+          ],
+          gallery: [d1, d2, d3, d4, d5, d6, d7, d8],
+          start: "Delhi",
+          end: "Delhi",
+        },
+      ],
+    },
+    {
+      id: "jyotirlinga-yatra",
+      name: "12 Jyotirlinga Yatra",
+      packages: [
+        {
+          id: "pkg1",
+          name: "18 Nights 19 Days 12 Jyotirlinga Darshan Yatra",
+          description:
+            "A sacred pilgrimage across India visiting all 12 Jyotirlingas of Lord Shiva — from Somnath in the West to Rameswaram in the South, this divine circuit unites the soul with the essence of devotion and spirituality.",
+          days: 19,
+          nights: 18,
+          banner:
+            "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?fm=jpg&q=60&w=3000",
+          intro:
+            "The 12 Jyotirlinga Yatra is one of the holiest pilgrimages for devotees of Lord Shiva. Each Jyotirlinga represents a unique manifestation of the Lord, spread across India’s spiritual landscape. This 19-day journey takes you through all twelve temples — Somnath, Mallikarjun, Mahakaleshwar, Omkareshwar, Kedarnath, Bhimashankar, Kashi Vishwanath, Trimbakeshwar, Baidyanath, Nageshwar, Rameswaram, and Grishneshwar — blending devotion, culture, and heritage into one unforgettable experience.",
+          shortItinerary: [
+            "Day 1: Arrival in Somnath (Gujarat)",
+            "Day 2: Somnath Temple Darshan & Transfer to Dwarka",
+            "Day 3: Visit Nageshwar Jyotirlinga & Fly to Hyderabad",
+            "Day 4: Mallikarjun Temple (Srisailam) Visit",
+            "Day 5: Fly to Indore & Drive to Omkareshwar",
+            "Day 6: Omkareshwar & Mahakaleshwar Darshan (Ujjain)",
+            "Day 7: Fly to Pune & Drive to Bhimashankar",
+            "Day 8: Bhimashankar Darshan & Drive to Nashik",
+            "Day 9: Trimbakeshwar Temple Visit",
+            "Day 10: Fly to Varanasi – Kashi Vishwanath Temple",
+            "Day 11: Fly to Deoghar – Baidyanath Temple",
+            "Day 12: Baidyanath Darshan & Fly to Delhi",
+            "Day 13: Delhi to Haridwar – Drive to Kedarnath Base",
+            "Day 14: Kedarnath Temple Darshan",
+            "Day 15: Return from Kedarnath & Fly to Madurai",
+            "Day 16: Rameswaram Temple Visit",
+            "Day 17: Fly to Aurangabad – Grishneshwar Temple",
+            "Day 18: Leisure & Reflection in Aurangabad",
+            "Day 19: Departure from Mumbai",
+          ],
+          expect: [
+            "Seek blessings at all 12 Jyotirlingas of Lord Shiva across India.",
+            "Experience the divine vibration of each temple steeped in ancient legends.",
+            "Enjoy seamless travel with flights, transfers, and guided temple visits.",
+            "Witness India’s diversity — from Himalayan shrines to coastal temples.",
+            "Ideal for devotees, spiritual travelers, and cultural explorers.",
+          ],
+          itinerary: [
+            {
+              day: "Day 1 Arrival in Somnath",
+              title: "Somnath Temple Darshan",
+              details:
+                "Arrive in Somnath, Gujarat. Visit the first Jyotirlinga — Somnath Temple, located on the shores of the Arabian Sea. Attend evening aarti. Overnight stay in Somnath.",
+            },
+            {
+              day: "Day 2 Dwarka & Nageshwar Visit",
+              title: "Nageshwar Jyotirlinga",
+              details:
+                "Drive to Dwarka and visit the Nageshwar Jyotirlinga Temple, one of the 12 sacred Shiva shrines. Explore Dwarkadhish Temple and Gomti Ghat. Overnight in Dwarka.",
+            },
+            {
+              day: "Day 3 Fly to Hyderabad",
+              title: "Journey to Srisailam",
+              details:
+                "Fly to Hyderabad and drive to Srisailam. En route, visit scenic views of the Krishna River valley. Overnight stay in Srisailam.",
+            },
+            {
+              day: "Day 4 Mallikarjun Temple",
+              title: "Mallikarjun Jyotirlinga Darshan",
+              details:
+                "Attend morning darshan at Mallikarjun Temple, situated on the banks of the Krishna River. Explore nearby sacred sites before returning to Hyderabad. Overnight in Hyderabad.",
+            },
+            {
+              day: "Day 5 Fly to Indore",
+              title: "Omkareshwar Temple Visit",
+              details:
+                "Fly to Indore and drive to Omkareshwar (3 hrs). Visit the temple situated on an island in the Narmada River shaped like the Hindu symbol 'Om'. Overnight stay in Omkareshwar.",
+            },
+            {
+              day: "Day 6 Ujjain Mahakaleshwar",
+              title: "Mahakaleshwar Jyotirlinga Darshan",
+              details:
+                "Drive to Ujjain (3 hrs). Attend early morning Bhasma Aarti at Mahakaleshwar Temple, one of the most revered Jyotirlingas. Evening leisure. Overnight in Ujjain.",
+            },
+            {
+              day: "Day 7 Pune & Bhimashankar",
+              title: "Bhimashankar Jyotirlinga Darshan",
+              details:
+                "Fly to Pune and drive to Bhimashankar (4 hrs). Visit the Bhimashankar Temple nestled in the Sahyadri Hills. Overnight stay in Pune.",
+            },
+            {
+              day: "Day 8 Nashik Trimbakeshwar",
+              title: "Trimbakeshwar Jyotirlinga Darshan",
+              details:
+                "Drive to Nashik and visit the Trimbakeshwar Temple, located near the origin of the Godavari River. Explore Panchavati and Sita Gufa. Overnight stay in Nashik.",
+            },
+            {
+              day: "Day 9 Varanasi – Kashi Vishwanath",
+              title: "Sacred Ganga & Vishwanath Darshan",
+              details:
+                "Fly to Varanasi and visit the Kashi Vishwanath Temple. Take an evening boat ride on the Ganges and witness the famous Ganga Aarti. Overnight in Varanasi.",
+            },
+            {
+              day: "Day 10 Deoghar – Baidyanath Temple",
+              title: "Baidyanath Jyotirlinga Darshan",
+              details:
+                "Fly to Deoghar and visit Baidyanath Dham, one of the most powerful Shiva shrines. Attend rituals and explore nearby Basukinath Temple. Overnight in Deoghar.",
+            },
+            {
+              day: "Day 11 Kedarnath",
+              title: "Journey to Kedarnath",
+              details:
+                "Fly to Dehradun and drive to Sonprayag. Trek or take a helicopter to Kedarnath for darshan at the Himalayan Jyotirlinga. Overnight stay near Kedarnath.",
+            },
+            {
+              day: "Day 12 Return from Kedarnath",
+              title: "Back to Rishikesh",
+              details:
+                "Return from Kedarnath to Rishikesh via Rudraprayag. Rest and enjoy Ganga Aarti at Parmarth Niketan Ashram. Overnight in Rishikesh.",
+            },
+            {
+              day: "Day 13 Rameswaram Temple",
+              title: "Rameswaram Jyotirlinga Darshan",
+              details:
+                "Fly to Madurai and drive to Rameswaram. Visit Ramanathaswamy Temple, where Lord Rama worshipped Shiva. Overnight stay in Rameswaram.",
+            },
+            {
+              day: "Day 14 Grishneshwar Temple",
+              title: "Grishneshwar Jyotirlinga Darshan",
+              details:
+                "Fly to Aurangabad and visit Grishneshwar Temple near the Ellora Caves, marking the completion of your 12 Jyotirlinga pilgrimage. Overnight in Aurangabad.",
+            },
+            {
+              day: "Day 15 Reflection & Departure",
+              title: "Departure from Mumbai",
+              details:
+                "Drive to Mumbai and spend time reflecting on your spiritual journey. Depart with divine blessings and unforgettable experiences.",
+            },
+          ],
+          gallery: [d1, d2, d3, d4, d5, d6, d7, d8],
+          start: "Somnath (Gujarat)",
+          end: "Mumbai (Maharashtra)",
         },
       ],
     },

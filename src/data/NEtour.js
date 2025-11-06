@@ -13,6 +13,8 @@ import in12 from "../assets/in12.png";
 import in13 from "../assets/in13.png";
 import in14 from "../assets/in14.png";
 import in15 from "../assets/in15.png";
+import in16 from "../assets/in16.png";
+import in17 from "../assets/in17.png";
 
 export const tours = {
   northeast: [
@@ -175,6 +177,26 @@ export const tours = {
       start: "Jaipur",
       end: "Udaipur",
       img: in15,
+    },
+    {
+      id: "4dham",
+      name: "Char Dham Yatra",
+      category: "north-east",
+      days: 7,
+      nights: 6,
+      start: "Jaipur",
+      end: "Udaipur",
+      img: in16,
+    },
+    {
+      id: "jyotirlinga-yatra",
+      name: "12 Jyotirlinga Yatra",
+      category: "north-east",
+      days: 7,
+      nights: 6,
+      start: "Jaipur",
+      end: "Udaipur",
+      img: in17,
     },
   ],
 };

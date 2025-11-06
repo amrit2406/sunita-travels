@@ -46,7 +46,7 @@ export default function BookingPage() {
 📝 Message: ${form.message || "N/A"}`;
 
     // WhatsApp number in international format (no +, no spaces)
-    const whatsappNumber = "919338336867 "; // +91 9337124745
+    const whatsappNumber = "917752036737 "; // +91 9337124745
 
     // Redirect to WhatsApp
     window.open(`https://wa.me/${whatsappNumber}?text=${message}`, "_blank");
@@ -266,7 +266,7 @@ export default function BookingPage() {
                     </div>
                     <h4 className="font-bold text-gray-900">Call Us</h4>
                   </div>
-                  <p className="text-gray-800 font-medium">+91 8249620746</p>
+                  <p className="text-gray-800 font-medium">+91 7752036737</p>
                   {/* <p className="text-gray-800 font-medium">+91 8456840041</p> */}
                   <p className="text-gray-600 text-sm mt-1">Mon-Sat: 9am-7pm</p>
                 </div>
@@ -279,7 +279,7 @@ export default function BookingPage() {
                     </div>
                     <h4 className="font-bold text-gray-900">WhatsApp</h4>
                   </div>
-                  <p className="text-gray-800 font-medium">+91 9338336867 </p>
+                  <p className="text-gray-800 font-medium">+91 7752036737 </p>
                   {/* <p className="text-gray-800 font-medium">+91 8456840041</p>
                   <p className="text-gray-600 text-sm mt-1">Available 24/7</p> */}
                 </div>

@@ -1,3 +1,6 @@
+import in16 from "../assets/in16.png";
+import in17 from "../assets/in17.png";
+
 export const toursData = {
   northeast: [
     {
@@ -158,7 +161,8 @@ export const toursData = {
           name: "3 Nights 4 Days Somnath–Dwarka Spiritual Journey",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/1630114/pexels-photo-1630114.jpeg",
+          image:
+            "https://images.pexels.com/photos/1630114/pexels-photo-1630114.jpeg",
           start: "Dwarka",
           end: "Somnath",
           description:
@@ -169,7 +173,8 @@ export const toursData = {
           name: "5 Nights 6 Days Gujarat Heritage & Wildlife Tour",
           days: 6,
           nights: 5,
-          image: "https://images.pexels.com/photos/1630114/pexels-photo-1630114.jpeg",
+          image:
+            "https://images.pexels.com/photos/1630114/pexels-photo-1630114.jpeg",
           start: "Ahmedabad",
           end: "Ahmedabad",
           description:
@@ -187,7 +192,8 @@ export const toursData = {
           name: "3 Nights 4 Days Mussoorie & Dehradun Escape",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/9968103/pexels-photo-9968103.jpeg",
+          image:
+            "https://images.pexels.com/photos/9968103/pexels-photo-9968103.jpeg",
           start: "Dehradun",
           end: "Dehradun",
           description:
@@ -198,7 +204,8 @@ export const toursData = {
           name: "6 Nights 7 Days Nainital – Ranikhet – Jim Corbett Adventure",
           days: 7,
           nights: 6,
-          image: "https://images.pexels.com/photos/808463/pexels-photo-808463.jpeg",
+          image:
+            "https://images.pexels.com/photos/808463/pexels-photo-808463.jpeg",
           start: "Kathgodam",
           end: "Kathgodam",
           description:
@@ -216,7 +223,8 @@ export const toursData = {
           name: "2 Nights 3 Days Varanasi Spiritual Getaway",
           days: 3,
           nights: 2,
-          image: "https://images.pexels.com/photos/19272041/pexels-photo-19272041.jpeg",
+          image:
+            "https://images.pexels.com/photos/19272041/pexels-photo-19272041.jpeg",
           start: "Varanasi",
           end: "Varanasi",
           description:
@@ -227,7 +235,8 @@ export const toursData = {
           name: "4 Nights 5 Days Varanasi – Sarnath – Prayagraj Pilgrimage",
           days: 5,
           nights: 4,
-          image: "https://images.pexels.com/photos/19272041/pexels-photo-19272041.jpeg",
+          image:
+            "https://images.pexels.com/photos/19272041/pexels-photo-19272041.jpeg",
           start: "Varanasi",
           end: "Prayagraj",
           description:
@@ -245,7 +254,8 @@ export const toursData = {
           name: "2 Nights 3 Days Rameswaram Temple & Beach Getaway",
           days: 3,
           nights: 2,
-          image: "https://images.pexels.com/photos/15571574/pexels-photo-15571574.jpeg",
+          image:
+            "https://images.pexels.com/photos/15571574/pexels-photo-15571574.jpeg",
           start: "Madurai",
           end: "Rameswaram",
           description:
@@ -256,7 +266,8 @@ export const toursData = {
           name: "3 Nights 4 Days Rameswaram & Dhanushkodi Spiritual Retreat",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/15571574/pexels-photo-15571574.jpeg",
+          image:
+            "https://images.pexels.com/photos/15571574/pexels-photo-15571574.jpeg",
           start: "Madurai",
           end: "Rameswaram",
           description:
@@ -274,7 +285,8 @@ export const toursData = {
           name: "3 Nights 4 Days North Goa Beach Getaway",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/4428280/pexels-photo-4428280.jpeg",
+          image:
+            "https://images.pexels.com/photos/4428280/pexels-photo-4428280.jpeg",
           start: "Goa",
           end: "Goa",
           description:
@@ -285,7 +297,8 @@ export const toursData = {
           name: "4 Nights 5 Days North & South Goa Complete Experience",
           days: 5,
           nights: 4,
-          image: "https://images.pexels.com/photos/4428280/pexels-photo-4428280.jpeg",
+          image:
+            "https://images.pexels.com/photos/4428280/pexels-photo-4428280.jpeg",
           start: "Goa",
           end: "Goa",
           description:
@@ -303,7 +316,8 @@ export const toursData = {
           name: "4 Nights 5 Days Gangtok & Darjeeling Delight",
           days: 5,
           nights: 4,
-          image: "https://images.pexels.com/photos/2408962/pexels-photo-2408962.jpeg",
+          image:
+            "https://images.pexels.com/photos/2408962/pexels-photo-2408962.jpeg",
           start: "Bagdogra",
           end: "Bagdogra",
           description:
@@ -314,7 +328,8 @@ export const toursData = {
           name: "6 Nights 7 Days Complete Sikkim & Darjeeling Experience",
           days: 7,
           nights: 6,
-          image: "https://images.pexels.com/photos/2408962/pexels-photo-2408962.jpeg",
+          image:
+            "https://images.pexels.com/photos/2408962/pexels-photo-2408962.jpeg",
           start: "NJP/Bagdogra",
           end: "NJP/Bagdogra",
           description:
@@ -332,7 +347,8 @@ export const toursData = {
           name: "2 Nights 3 Days Bangalore City & Garden Tour",
           days: 3,
           nights: 2,
-          image: "https://images.unsplash.com/photo-1627798355807-3c07bcb22c4b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074",
+          image:
+            "https://images.unsplash.com/photo-1627798355807-3c07bcb22c4b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074",
           start: "Bangalore",
           end: "Bangalore",
           description:
@@ -343,7 +359,8 @@ export const toursData = {
           name: "3 Nights 4 Days Bangalore, Mysore & Srirangapatna Tour",
           days: 4,
           nights: 3,
-          image: "https://images.unsplash.com/photo-1627798355807-3c07bcb22c4b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074",
+          image:
+            "https://images.unsplash.com/photo-1627798355807-3c07bcb22c4b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074",
           start: "Bangalore",
           end: "Bangalore",
           description:
@@ -363,7 +380,8 @@ export const toursData = {
             "Discover the soul of Kolkata — its colonial charm, vibrant culture, and timeless heritage in this short city tour.",
           days: 3,
           nights: 2,
-          image: "https://images.pexels.com/photos/33277240/pexels-photo-33277240.jpeg",
+          image:
+            "https://images.pexels.com/photos/33277240/pexels-photo-33277240.jpeg",
           start: "Kolkata",
           end: "Kolkata",
           description:
@@ -376,7 +394,8 @@ export const toursData = {
             "A perfect mix of culture and wilderness — from the colonial charm of Kolkata to the exotic mangrove forests of the Sunderbans.",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/33277240/pexels-photo-33277240.jpeg",
+          image:
+            "https://images.pexels.com/photos/33277240/pexels-photo-33277240.jpeg",
           start: "Kolkata",
           end: "Kolkata",
           description:
@@ -394,7 +413,8 @@ export const toursData = {
           name: "2 Nights 3 Days Varanasi Spiritual Tour",
           days: 3,
           nights: 2,
-          image: "https://images.unsplash.com/photo-1600679471364-3a9e6b5b0f59?fm=jpg&q=60&w=3000",
+          image:
+            "https://images.unsplash.com/photo-1600679471364-3a9e6b5b0f59?fm=jpg&q=60&w=3000",
           start: "Varanasi",
           end: "Varanasi",
           description:
@@ -405,7 +425,8 @@ export const toursData = {
           name: "3 Nights 4 Days Varanasi–Sarnath–Ganga Experience",
           days: 4,
           nights: 3,
-          image: "https://images.unsplash.com/photo-1603025180657-3a7df4a9a5c3?fm=jpg&q=60&w=3000",
+          image:
+            "https://images.unsplash.com/photo-1603025180657-3a7df4a9a5c3?fm=jpg&q=60&w=3000",
           start: "Varanasi",
           end: "Varanasi",
           description:
@@ -423,7 +444,8 @@ export const toursData = {
           name: "2 Nights 3 Days Hyderabad Heritage & City Tour",
           days: 3,
           nights: 2,
-          image: "https://images.pexels.com/photos/11321242/pexels-photo-11321242.jpeg",
+          image:
+            "https://images.pexels.com/photos/11321242/pexels-photo-11321242.jpeg",
           start: "Hyderabad",
           end: "Hyderabad",
           description:
@@ -434,7 +456,8 @@ export const toursData = {
           name: "3 Nights 4 Days Hyderabad–Ramoji Film City–Heritage Experience",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/11321242/pexels-photo-11321242.jpeg",
+          image:
+            "https://images.pexels.com/photos/11321242/pexels-photo-11321242.jpeg",
           start: "Hyderabad",
           end: "Hyderabad",
           description:
@@ -454,7 +477,8 @@ export const toursData = {
             "A perfect short getaway to explore Chennai’s famous landmarks, temples, beaches, and culture — including Marina Beach, Kapaleeshwarar Temple, Fort St. George, and Santhome Cathedral.",
           days: 3,
           nights: 2,
-          image: "https://images.pexels.com/photos/28380912/pexels-photo-28380912.jpeg",
+          image:
+            "https://images.pexels.com/photos/28380912/pexels-photo-28380912.jpeg",
           start: "Chennai",
           end: "Chennai",
         },
@@ -465,7 +489,8 @@ export const toursData = {
             "Discover South India’s glorious history and Dravidian architecture with this 4-day trip across Chennai, Mahabalipuram, and Kanchipuram — temples, beaches, and UNESCO heritage sites all in one journey.",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/28380912/pexels-photo-28380912.jpeg",
+          image:
+            "https://images.pexels.com/photos/28380912/pexels-photo-28380912.jpeg",
           start: "Chennai",
           end: "Chennai",
         },
@@ -481,7 +506,8 @@ export const toursData = {
           name: "2 Nights 3 Days Agra Heritage Tour",
           days: 3,
           nights: 2,
-          image: "https://images.pexels.com/photos/2858690/pexels-photo-2858690.jpeg",
+          image:
+            "https://images.pexels.com/photos/2858690/pexels-photo-2858690.jpeg",
           start: "Agra",
           end: "Agra",
           description:
@@ -492,11 +518,48 @@ export const toursData = {
           name: "3 Nights 4 Days Golden Triangle Tour (Delhi–Agra–Jaipur)",
           days: 4,
           nights: 3,
-          image: "https://images.pexels.com/photos/2858690/pexels-photo-2858690.jpeg",
+          image:
+            "https://images.pexels.com/photos/2858690/pexels-photo-2858690.jpeg",
           start: "Delhi",
           end: "Jaipur",
           description:
             "A classic Golden Triangle journey connecting Delhi, Agra, and Jaipur — experience the best of India’s heritage, forts, and palaces in one iconic route.",
+        },
+      ],
+    },
+    {
+      id: "4dham",
+      name: "Char Dham Yatra",
+      img: "https://images.unsplash.com/photo-1621338615866-4e6bc5cf5762?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+      packages: [
+        {
+          id: "pkg1",
+          name: "12 Nights 13 Days Char Dham Pilgrimage Tour",
+          days: 13,
+          nights: 12,
+          image: in16,
+          start: "Delhi",
+          end: "Delhi",
+          description:
+            "Embark on a sacred journey across India’s four holy abodes — Badrinath in the North, Dwarka in the West, Puri in the East, and Rameswaram in the South. This divine pilgrimage blends spiritual bliss with India’s diverse culture, landscapes, and devotion. Perfect for seekers of peace and enlightenment.",
+        },
+      ],
+    },
+    {
+      id: "jyotirlinga-yatra",
+      name: "12 Jyotirlinga Yatra",
+      img: "https://media.istockphoto.com/id/1366135667/photo/shri-vishwanath-temple-in-varanasi-india.jpg?s=612x612&w=0&k=20&c=00ZOlsFGXVFdB7MR-UT4ht-Uc8Oh0JCpy6QDeM4M7Mw=",
+      packages: [
+        {
+          id: "pkg1",
+          name: "12 Jyotirlinga Spiritual Circuit Tour",
+          days: 20,
+          nights: 19,
+          image: in17,
+          start: "Somnath (Gujarat)",
+          end: "Rameswaram (Tamil Nadu)",
+          description:
+            "Embark on a sacred journey across India visiting all 12 Jyotirlingas — from Somnath to Rameswaram. This divine pilgrimage covers India’s most spiritual sites, offering blessings, cultural immersion, and lifetime memories for devotees seeking Lord Shiva’s darshan across the nation.",
         },
       ],
     },

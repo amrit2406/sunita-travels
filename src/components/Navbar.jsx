@@ -1,40 +1,54 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+// Lucide Icons (still used for utility/social outside of main nav)
+import { Menu, X, Phone, Mail, MapPin, Instagram } from "lucide-react";
+
+// React Icons Imports (Rx for Remix Icon, Fa for Font Awesome)
 import {
-  Menu,
-  X,
-  Facebook,
-  Instagram,
-  Twitter,
-  Phone,
-  Mail,
-  MapPin,
-} from "lucide-react";
+  RxHome,       // Home
+  RxInfoCircled ,       // About
+  RxGlobe,      // International
+  RxImage,      // Gallery
+  RxPencil2,    // Blogs (Pencil icon)
+  RxEnvelopeClosed, // Contact (Envelope icon)
+} from "react-icons/rx";
+
+import {
+  FaPlaneDeparture, // Tours & Packages
+  FaTicketAlt,      // Book Now
+} from "react-icons/fa";
+
 import { Link } from "react-router-dom";
-import logo from "../assets/st-logo.png";
+import logo from "../assets/st-logo2.svg";
 
 const navLinks = [
-  { name: "Home", href: "/" },
-  { name: "About", href: "/about" },
-  { name: "Tours & Packages", href: "/tours" },
-  { name: "International", href: "/destination" },
-  { name: "Gallery", href: "/gallery" },
-  { name: "Blogs", href: "/blog" },
-  { name: "Contact", href: "/contact" },
+  { name: "Home", href: "/", icon: RxHome },
+  { name: "About", href: "/about", icon: RxInfoCircled  },
+  { name: "Tours & Packages", href: "/tours", icon: FaPlaneDeparture }, // Font Awesome
+  { name: "International", href: "/destination", icon: RxGlobe },
+  { name: "Gallery", href: "/gallery", icon: RxImage },
+  { name: "Blogs", href: "/blog", icon: RxPencil2 },
+  { name: "Contact", href: "/contact", icon: RxEnvelopeClosed },
   {
     name: "Book Now",
     href: "/booking",
+    icon: FaTicketAlt, // Font Awesome
     style:
-      "bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300",
+      "bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300 flex items-center gap-2",
   },
 ];
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  // Common Icon Component updated for React Icons
+  const NavIcon = ({ Icon }) => (
+    <Icon className="w-5 h-5" /> // React Icons sizing is often controlled by Tailwind class
+  );
+
   return (
     <>
-      {/* Topbar */}
+      {/* Topbar (No changes here, Lucide icons are kept for simplicity) */}
       <div className="hidden md:block w-full bg-gradient-to-r from-teal-800 to-emerald-700 text-white text-sm py-2 px-6 fixed top-0 z-50">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           {/* Left: Contact Info */}
@@ -55,14 +69,6 @@ export default function Navbar() {
 
           {/* Right: Social Media */}
           <div className="flex gap-4">
-            {/* <a
-              href="https://www.facebook.com/people/Eastern-India-Travels/61567136137827/?sk=grid"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-teal-200 transition-colors duration-300"
-            >
-              <Facebook className="w-5 h-5" />
-            </a> */}
             <a
               href="https://www.instagram.com/sunita_travels_odisha?igsh=MWZtOTdtajV1b3N1eQ=="
               target="_blank"
@@ -83,7 +89,7 @@ export default function Navbar() {
             <img
               src={logo}
               alt="Eastern India Travels Logo"
-              className="w-24 h-20 object-contain"
+              className="w-34 h-20 object-contain"
             />
           </Link>
 
@@ -96,9 +102,11 @@ export default function Navbar() {
                 className={
                   link.style
                     ? link.style
-                    : "text-gray-700 font-medium hover:text-teal-700 transition-colors duration-300"
+                    : "text-gray-700 font-medium hover:text-teal-700 transition-colors duration-300 flex items-center gap-2"
                 }
               >
+                {/* Render Icon */}
+                {link.icon && <NavIcon Icon={link.icon} />}
                 {link.name}
               </Link>
             ))}
@@ -134,10 +142,12 @@ export default function Navbar() {
                   className={
                     link.style
                       ? link.style + " w-fit"
-                      : "text-gray-700 font-medium hover:text-teal-700 transition-colors duration-300 py-2"
+                      : "text-gray-700 font-medium hover:text-teal-700 transition-colors duration-300 py-2 flex items-center gap-2"
                   }
                   onClick={() => setMenuOpen(false)}
                 >
+                  {/* Render Icon */}
+                  {link.icon && <NavIcon Icon={link.icon} />}
                   {link.name}
                 </Link>
               ))}

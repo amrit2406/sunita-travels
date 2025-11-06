@@ -18,40 +18,46 @@ function Blog() {
   const blogPosts = [
     {
       id: 1,
-      title: "Explore Odisha's Hidden Gems: Your Ultimate Road Trip Guide",
+      title:
+        "Odisha Road Adventures: Discover the Untouched Beauty Beyond the Usual",
       description:
-        "Discover the lesser-known wonders of Odisha, from pristine beaches to ancient temples, all accessible with your rental car. Get ready for an unforgettable adventure!",
+        "Unveil Odisha’s best-kept secrets — from hidden waterfalls to coastal getaways — all from the comfort of your self-drive rental car.",
       imageUrl: odishaTripImg,
       date: "July 15, 2024",
-      author: "Travel Enthusiast",
-      content: `Odisha, often known as India's best-kept secret, is a treasure trove of breathtaking landscapes, ancient temples, serene beaches, lush forests, and vibrant tribal culture. A road trip through this eastern paradise offers an incredible mix of history, spirituality, and natural beauty. From the mystical Sun Temple of Konark and the spiritual aura of Puri to the unspoiled beaches of Gopalpur and the tranquil waters of Chilika Lake, Odisha is a dream destination for explorers and nature lovers alike.
-This guide is designed to help you discover the unexplored side of Odisha — from scenic drives through verdant hills to lesser-known waterfalls hidden in the heart of the state. You'll find curated routes, must-visit destinations, local food recommendations, and cultural experiences that make Odisha unique. Whether you're chasing the sunrise at Chandrabhaga Beach, walking through the ruins of Ratnagiri, or watching migratory birds at Mangalajodi, this road trip promises unforgettable memories.
-Pack your bags, fuel up your car, and embark on a journey where every turn reveals a new story, a hidden gem, or a mesmerizing view. Odisha's beauty is waiting to be explored — and there's no better way to experience it than on the open road.`,
+      author: "Wanderlust Writer",
+      content: `Odisha is a land of contrasts — ancient temples rise beside golden beaches, and dense forests hide breathtaking waterfalls. If you’ve been craving an offbeat road trip, this is your sign to explore Odisha like never before.
+  
+Hit the highway from Bhubaneswar and weave through scenic routes that reveal the state’s hidden gems. Discover the peace of Taptapani’s hot springs, the surreal blue of Satkosia Gorge, and the serenity of Atri’s natural spas. Every destination tells a story, blending nature, spirituality, and culture.
+  
+With a rental car, you have the freedom to stop wherever curiosity leads you — maybe a roadside stall serving hot chai, or a small village celebrating a local festival. Odisha’s charm lies in these spontaneous moments. So, fill up the tank, cue your favorite playlist, and let the road guide you through the heart of this incredible state.`,
     },
     {
       id: 2,
-      title: "Why Renting a Car is Best for Your Konark Sun Temple Visit",
+      title: "Drive to the Sun: A Perfect Day Trip to Konark Temple",
       description:
-        "Experience the majestic Konark Sun Temple at your own pace. Learn why a rental car offers unparalleled flexibility and comfort for this iconic journey.",
+        "Experience the legendary Konark Sun Temple your way — flexible, comfortable, and unforgettable with your own rental car.",
       imageUrl: konarkTempleImg,
       date: "July 10, 2024",
-      author: "Culture Explorer",
-      content: `Visiting the iconic Konark Sun Temple, a UNESCO World Heritage Site, is a journey into India's rich history and architectural brilliance. Nestled near the Bay of Bengal, the temple is surrounded by stunning coastal roads, serene beaches, and picturesque landscapes. To truly enjoy this experience at your own pace, renting a car is the smartest choice.
-Unlike crowded buses or fixed-schedule tours, a rented car offers freedom and flexibility. You can start early to witness a magical sunrise at Chandrabhaga Beach, make spontaneous stops at local markets, or take a detour to explore nearby attractions like Ramachandi Temple or the Marine Drive Eco Retreat. With a car at your disposal, you can avoid the hassle of waiting for public transport and enjoy a comfortable, private journey tailored to your preferences.
-Moreover, the scenic drive from Bhubaneswar or Puri to Konark is a road trip you wouldn't want to rush. Renting a car allows you to soak in the coastal charm, stop for photography, or savor authentic Odia snacks along the way. Whether you're traveling with family or friends, the convenience and cost-effectiveness of self-drive rentals make it a perfect choice for a memorable Konark experience.`,
+      author: "Culture Nomad",
+      content: `A journey to the Konark Sun Temple isn’t just a visit — it’s an experience steeped in art, history, and spirituality. Nestled on Odisha’s eastern coast, this UNESCO World Heritage marvel is best explored at your own rhythm, and renting a car is the perfect way to make that happen.
+  
+Skip the crowded tour buses and chart your own route along the picturesque Puri–Konark Marine Drive. You can catch a golden sunrise at Chandrabhaga Beach, make an impromptu detour to Ramachandi Temple, or stop for piping-hot pakoras at a local stall.
+  
+The flexibility of a rental car lets you truly savor the journey. Capture stunning coastal views, linger longer at your favorite spots, and travel in comfort. For families, couples, or solo explorers, self-drive rentals offer the independence to make the most of this iconic coastal trip.`,
     },
     {
       id: 3,
-      title: "Navigating Bhubaneswar: Tips for Your Rental Car",
+      title: "Smooth Rides in Bhubaneswar: Smart Driving Tips for Visitors",
       description:
-        "First time driving in Bhubaneswar? Our essential tips will help you navigate the city with ease, making your urban exploration smooth and stress-free.",
+        "Master the streets of Bhubaneswar with these essential driving tips — perfect for anyone renting a car in the Temple City.",
       imageUrl: bhubaneswarImg,
       date: "July 05, 2024",
-      author: "City Guide",
-      content: `Bhubaneswar, often called the "Temple City of India," is a perfect blend of ancient heritage and modern infrastructure. Exploring this vibrant city in a rental car gives you the freedom to experience its famous landmarks—such as Lingaraj Temple, Dhauli Shanti Stupa, and Ekamra Kanan—at your own pace. However, driving in Bhubaneswar requires some local know-how to ensure a smooth and stress-free journey.
-Start by familiarizing yourself with the city's major roads and landmarks. Areas like Janpath, KIIT Square, and Master Canteen can get busy during peak hours, so plan your routes with Google Maps or a reliable navigation app. Early mornings and late evenings are the best times to drive if you want to avoid heavy traffic.
-Parking is generally available near major attractions and shopping areas, but always opt for designated parking zones to avoid fines. If you're new to the city, consider renting a car with GPS and a backup camera for added convenience. Be cautious around narrow lanes in Old Bhubaneswar and stay alert for two-wheelers and auto-rickshaws that often weave through traffic.
-Lastly, fuel up before heading to distant attractions like Nandankanan Zoo or Khandagiri and Udayagiri Caves. With the right planning, a rental car in Bhubaneswar offers both comfort and flexibility, making it the best way to explore this culturally rich city.`,
+      author: "Urban Explorer",
+      content: `Exploring Bhubaneswar by car is one of the best ways to experience its balance of tradition and modernity. From ancient temples to vibrant street food lanes, the city has something for everyone — and having your own wheels makes it even better.
+  
+Before hitting the road, familiarize yourself with key areas like Jaydev Vihar, Patia, and Old Town. Rush hours can get busy, especially around major junctions, so plan your travel times accordingly. Parking is usually easy to find near malls and tourist attractions, but always use marked parking lots to avoid fines.
+  
+If you’re new to Indian city driving, go for a car with GPS navigation and rear-view assistance. Stay alert for two-wheelers and auto-rickshaws, especially in narrow lanes. With a little preparation, you can explore Bhubaneswar’s rich history, markets, and eateries stress-free. Whether you’re visiting Lingaraj Temple or heading to Nandankanan Zoo, a rental car ensures your journey is smooth, flexible, and fun.`,
     },
   ];
 
@@ -71,12 +77,12 @@ Lastly, fuel up before heading to distant attractions like Nandankanan Zoo or Kh
             alt={post.title}
             className="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-105"
           />
-          <div className="absolute top-4 left-4 z-20">
+          {/* <div className="absolute top-4 left-4 z-20">
             <span className="bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-3 py-1.5 rounded-full text-xs font-bold shadow-md flex items-center gap-1">
               <FaCalendarAlt className="text-xs" />
               {post.date}
             </span>
-          </div>
+          </div> */}
         </div>
 
         <div className="p-6 flex flex-col">

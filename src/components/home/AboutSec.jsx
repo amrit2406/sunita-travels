@@ -36,7 +36,7 @@ export default function AboutSection() {
 
           <p className="text-lg text-gray-300">
             Sunita Travels curates exclusive experiences that awaken your soul,
-            connecting you deeply with Eastern India's rich culture and
+            connecting you deeply with India's rich culture and
             breathtaking landscapes.
           </p>
 
@@ -51,12 +51,12 @@ export default function AboutSection() {
             {[
               {
                 icon: <FaBuilding className="text-teal-400 text-3xl" />,
-                value: "15+",
+                value: "17+",
                 label: "Years Experience",
               },
               {
                 icon: <FaPlane className="text-teal-400 text-3xl" />,
-                value: "2500+",
+                value: "45k+",
                 label: "Happy Travelers",
               },
               {

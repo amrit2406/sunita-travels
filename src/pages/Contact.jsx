@@ -113,6 +113,8 @@ export default function ContactPage() {
                     <h3 className="font-bold text-gray-900 text-lg">
                       Phone Number
                     </h3>
+                    <p className="text-gray-600 mt-1">+91 9338336867</p>
+                    <p className="text-gray-600 mt-1">+91 8249620746</p>
                     <p className="text-gray-600 mt-1">+91 7752036737</p>
                   </div>
                 </div>
@@ -124,7 +126,7 @@ export default function ContactPage() {
                     <h3 className="font-bold text-gray-900 text-lg">
                       Whatsapp Number
                     </h3>
-                    <p className="text-gray-600 mt-1">+91 7752036737 </p>
+                    <p className="text-gray-600 mt-1">+91 9338336867 </p>
                   </div>
                 </div>
 
@@ -294,7 +296,7 @@ export default function ContactPage() {
           </h2>
           <div className="rounded-xl overflow-hidden shadow-md h-96">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.5693737137276!2d85.86764577506065!3d20.31140978116444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190b0b21553449%3A0xfe9c7317982e08e1!2sEastern%20India%20Travels!5e1!3m2!1sen!2sin!4v1758278282810!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3596.3680336434672!2d85.7912420750597!3d20.276998081190907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a19a7890dbe3117%3A0x6824f462b629a32f!2sSunita%20Tours%20%26%20Travels!5e1!3m2!1sen!2sin!4v1765178102233!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0 }}

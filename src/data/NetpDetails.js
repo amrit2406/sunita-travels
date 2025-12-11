@@ -640,27 +640,27 @@ export const toursData = {
           ],
           itinerary: [
             {
-              day: "Day 1",
+              day: "Day 1 Arrival in Dehradun & Local Sightseeing",
               title: "Arrival in Dehradun & Local Sightseeing",
-              details:
+              detail:
                 "Arrive in Dehradun, check in to your hotel, and relax. Later, visit Robber’s Cave, Tapkeshwar Temple, and enjoy a walk along Rajpur Road. Overnight stay in Dehradun.",
             },
             {
-              day: "Day 2",
+              day: "Day 2 Dehradun to Mussoorie – Waterfalls & Mall Road",
               title: "Dehradun to Mussoorie – Waterfalls & Mall Road",
-              details:
+              detail:
                 "After breakfast, drive to Mussoorie (approx. 2 hours). Visit Kempty Falls, Company Garden, and Mall Road for shopping and local treats. Overnight stay in Mussoorie.",
             },
             {
-              day: "Day 3",
+              day: "Day 3 Mussoorie Exploration",
               title: "Mussoorie Exploration",
-              details:
+              detail:
                 "Visit Gun Hill Point for panoramic views, Lal Tibba for sunrise, and Mussoorie Lake. Spend the evening relaxing in your hotel or exploring cafes around the town.",
             },
             {
-              day: "Day 4",
+              day: "Day 4 Departure",
               title: "Departure",
-              details:
+              detail:
                 "After breakfast, check out and drive back to Dehradun for departure.",
             },
           ],
@@ -695,45 +695,45 @@ export const toursData = {
           ],
           itinerary: [
             {
-              day: "Day 1",
+              day: "Day 1 Arrival in Nainital & Lake Tour",
               title: "Arrival in Nainital & Lake Tour",
-              details:
+              detail:
                 "Arrive at Nainital and check into your hotel. Enjoy boating on Naini Lake and visit nearby lakes like Bhimtal and Sattal. Overnight stay in Nainital.",
             },
             {
-              day: "Day 2",
+              day: "Day 2 Explore Nainital",
               title: "Explore Nainital",
-              details:
+              detail:
                 "Visit Snow View Point, Naina Devi Temple, Eco Cave Garden, and Tiffin Top. Enjoy shopping at Mall Road in the evening. Overnight in Nainital.",
             },
             {
-              day: "Day 3",
+              day: "Day 3 Drive to Ranikhet",
               title: "Drive to Ranikhet",
-              details:
+              detail:
                 "After breakfast, drive to Ranikhet (approx. 2.5 hours). Visit Jhula Devi Temple and enjoy panoramic views of the Himalayas. Overnight stay in Ranikhet.",
             },
             {
-              day: "Day 4",
+              day: "Day 4 Ranikhet Sightseeing",
               title: "Ranikhet Sightseeing",
-              details:
+              detail:
                 "Explore Chaubatia Gardens, Golf Ground, and local markets. Spend a peaceful evening amidst pine forests.",
             },
             {
-              day: "Day 5",
+              day: "Day 5 Drive to Jim Corbett",
               title: "Drive to Jim Corbett",
-              details:
+              detail:
                 "Proceed to Jim Corbett National Park (approx. 3 hours). Check-in at resort and enjoy the scenic forest surroundings. Overnight stay near Corbett.",
             },
             {
-              day: "Day 6",
+              day: "Day 6 Jungle Safari & Nature Trails",
               title: "Jungle Safari & Nature Trails",
-              details:
+              detail:
                 "Early morning safari in Jim Corbett National Park to spot tigers, elephants, and other wildlife. Later, visit Corbett Museum and Garjia Temple. Overnight stay.",
             },
             {
-              day: "Day 7",
+              day: "Day 7 Departure",
               title: "Departure",
-              details:
+              detail:
                 "After breakfast, check out and proceed for departure from Corbett.",
             },
           ],
@@ -984,27 +984,27 @@ export const toursData = {
           ],
           itinerary: [
             {
-              day: 1,
+              day: "Day 1 Arrival in Goa | Baga Beach Evening",
               title: "Arrival in Goa | Baga Beach Evening",
-              details:
+              detail:
                 "Arrive at Dabolim Airport or Madgaon station and transfer to your hotel. After check-in, relax and head to Baga Beach for a beautiful sunset. Enjoy the cafes and beachside dinner.",
             },
             {
-              day: 2,
+              day: "Day 2 North Goa Sightseeing",
               title: "North Goa Sightseeing",
-              details:
+              detail:
                 "Visit Calangute Beach, Candolim Beach, Fort Aguada, and the lighthouse. Stop by the Aguada Fort viewpoint for ocean views. Evening free for local markets and shacks.",
             },
             {
-              day: 3,
+              day: "Day 3 Adventure & Island Fun",
               title: "Adventure & Island Fun",
-              details:
+              detail:
                 "Head for an optional island trip to Grand Island or try exciting water sports like parasailing, jet-ski, and banana rides. Relax by the pool or explore the vibrant night scene.",
             },
             {
-              day: 4,
+              day: "Day 4 Local Market & Departure",
               title: "Local Market & Departure",
-              details:
+              detail:
                 "Visit the famous Anjuna Flea Market or Mapusa Market for souvenirs. After breakfast, check out and proceed for your onward journey.",
             },
           ],
@@ -1038,33 +1038,33 @@ export const toursData = {
           ],
           itinerary: [
             {
-              day: 1,
+              day: "Day 1 Arrival & Beach Leisure",
               title: "Arrival & Beach Leisure",
-              details:
+              detail:
                 "Arrive in Goa, check-in at your resort. Spend the evening relaxing at Calangute Beach or enjoy a beachside dinner with live music.",
             },
             {
-              day: 2,
+              day: "Day 2 North Goa Sightseeing",
               title: "North Goa Sightseeing",
-              details:
+              detail:
                 "Explore Baga, Candolim, and Fort Aguada. Visit the Aguada Lighthouse and Anjuna Market. Enjoy optional water sports in the evening.",
             },
             {
-              day: 3,
+              day: "Day 3 South Goa Heritage Tour",
               title: "South Goa Heritage Tour",
-              details:
+              detail:
                 "Visit Basilica of Bom Jesus, Se Cathedral, Miramar Beach, and Colva. Spend the afternoon at serene Palolem Beach for sunset views.",
             },
             {
-              day: 4,
+              day: "Day 4 Dudhsagar Waterfall & Spice Plantation",
               title: "Dudhsagar Waterfall & Spice Plantation",
-              details:
+              detail:
                 "Enjoy a full-day trip to Dudhsagar Waterfalls followed by a visit to a local spice plantation. Taste authentic Goan lunch and learn spice cultivation.",
             },
             {
-              day: 5,
+              day: "Day 5 Morning Cruise & Departure",
               title: "Morning Cruise & Departure",
-              details:
+              detail:
                 "After breakfast, enjoy a morning Mandovi River cruise or shopping at Panjim market. Depart with beautiful memories.",
             },
           ],
@@ -1340,21 +1340,21 @@ export const toursData = {
           ],
           itinerary: [
             {
-              day: "Day 1",
+              day: "Day 1 Arrival & City Highlights",
               title: "Arrival & City Highlights",
-              details:
+              detail:
                 "Arrive in Kolkata and transfer to your hotel. Visit Victoria Memorial, Howrah Bridge, and Eden Gardens. In the evening, explore Park Street — Kolkata’s nightlife and dining hub.",
             },
             {
-              day: "Day 2",
+              day: "Day 2 Colonial Heritage & Culture",
               title: "Colonial Heritage & Culture",
-              details:
+              detail:
                 "Begin your day with St. Paul’s Cathedral and Indian Museum. Later, visit College Street and the famous Indian Coffee House. Experience a traditional Bengali dinner with live Rabindra Sangeet performance.",
             },
             {
-              day: "Day 3",
+              day: "Day 3 Spiritual Trail & Departure",
               title: "Spiritual Trail & Departure",
-              details:
+              detail:
                 "Visit Dakshineswar Kali Temple and Belur Math on the banks of the Hooghly River. Later, transfer to the airport or railway station for departure.",
             },
           ],
@@ -1387,27 +1387,27 @@ export const toursData = {
           ],
           itinerary: [
             {
-              day: "Day 1",
+              day: "Day 1 Welcome to Kolkata",
               title: "Welcome to Kolkata",
-              details:
+              detail:
                 "Arrive and check in at the hotel. Visit Howrah Bridge, Victoria Memorial, and Marble Palace. Stroll along the Hooghly River and enjoy local sweets like Rasgulla and Mishti Doi.",
             },
             {
-              day: "Day 2",
+              day: "Day 2 Journey to Sunderbans",
               title: "Journey to Sunderbans",
-              details:
+              detail:
                 "Early morning transfer to Godkhali Jetty. Board your boat for the Sunderbans cruise. Explore narrow creeks and witness the serene beauty of the delta. Stay overnight at a jungle resort.",
             },
             {
-              day: "Day 3",
+              day: "Day 3 Sunderbans Exploration",
               title: "Sunderbans Exploration",
-              details:
+              detail:
                 "Visit Sajnekhali Watch Tower and Dobanki Canopy Walk. Enjoy birdwatching and keep an eye out for crocodiles and tigers. In the evening, enjoy a folk dance show by local villagers.",
             },
             {
-              day: "Day 4",
+              day: "Day 4 Return to Kolkata",
               title: "Return to Kolkata",
-              details:
+              detail:
                 "After breakfast, take a return boat ride to Godkhali and drive back to Kolkata. Transfer to airport or railway station for departure.",
             },
           ],
@@ -1654,19 +1654,19 @@ export const toursData = {
             {
               day: "Day 1 Arrival & Beachside Stroll",
               title: "Arrival & Beachside Stroll",
-              details:
+              detail:
                 "Arrive in Chennai, check-in to your hotel, and relax. In the evening, enjoy a scenic walk at Marina Beach followed by dinner at a local restaurant.",
             },
             {
               day: "Day 2 Cultural Exploration",
               title: "Cultural Exploration",
-              details:
+              detail:
                 "Visit Kapaleeshwarar Temple, Fort St. George, Santhome Cathedral, and the Government Museum. In the evening, attend a classical dance performance or explore the city lights.",
             },
             {
-              day: "Day 3Shopping & Departure",
+              day: "Day 3 Shopping & Departure",
               title: "Shopping & Departure",
-              details:
+              detail:
                 "After breakfast, explore T. Nagar and Pondy Bazaar for shopping before heading to the airport or railway station.",
             },
           ],
@@ -1701,25 +1701,25 @@ export const toursData = {
             {
               day: "Day 1 Welcome to Chennai",
               title: "Welcome to Chennai",
-              details:
+              detail:
                 "Arrive in Chennai and explore Fort St. George, Marina Beach, and Kapaleeshwarar Temple. Overnight stay in Chennai.",
             },
             {
               day: "Day 2 Transfer to Mahabalipuram",
               title: "Transfer to Mahabalipuram",
-              details:
+              detail:
                 "Drive to Mahabalipuram (1.5 hours). Visit Shore Temple, Arjuna’s Penance, and Five Rathas. Enjoy seafood by the beach. Overnight stay in Mahabalipuram.",
             },
             {
               day: "Day 3 Explore Kanchipuram – City of Temples",
               title: "Explore Kanchipuram – City of Temples",
-              details:
+              detail:
                 "Travel to Kanchipuram (2 hours). Visit Ekambareswarar Temple, Kailasanathar Temple, and silk saree workshops. Overnight stay in Chennai.",
             },
             {
               day: "Day 4 Return & Departure",
               title: "Return & Departure",
-              details:
+              detail:
                 "After breakfast, return to Chennai for your onward journey with fond memories.",
             },
           ],
@@ -1759,19 +1759,19 @@ export const toursData = {
             {
               day: " Day 1 Arrival & Fort Tour",
               title: "Arrival & Fort Tour",
-              details:
+              detail:
                 "Arrive in Agra and check into your hotel. Visit Agra Fort in the afternoon and enjoy sunset views of the Taj Mahal from Mehtab Bagh.",
             },
             {
               day: "Day 2 Taj Mahal & Local Exploration",
               title: "Taj Mahal & Local Exploration",
-              details:
+              detail:
                 "Early morning visit to the Taj Mahal for a sunrise experience. Later, explore Itmad-ud-Daulah’s Tomb, the local markets, and sample traditional Mughlai cuisine.",
             },
             {
               day: "Day 3 Fatehpur Sikri & Departure",
               title: "Fatehpur Sikri & Departure",
-              details:
+              detail:
                 "After breakfast, drive to Fatehpur Sikri to visit Buland Darwaza and Jodha Bai’s Palace. Return to Agra and proceed for your onward journey.",
             },
           ],
@@ -1806,25 +1806,25 @@ export const toursData = {
             {
               day: "Day 1 Delhi Arrival & Tour",
               title: "Delhi Arrival & Tour",
-              details:
+              detail:
                 "Arrive in Delhi and visit India Gate, Rashtrapati Bhavan, Qutub Minar, and Lotus Temple. Overnight stay in Delhi.",
             },
             {
               day: "Day 2 Delhi to Agra",
               title: "Delhi to Agra",
-              details:
+              detail:
                 "Drive to Agra (4 hours). Visit the Taj Mahal and Agra Fort. In the evening, explore local markets and dine at a rooftop restaurant.",
             },
             {
               day: "Day 3 Agra to Jaipur via Fatehpur Sikri",
               title: "Agra to Jaipur via Fatehpur Sikri",
-              details:
+              detail:
                 "After breakfast, depart for Jaipur with an en-route visit to Fatehpur Sikri. Arrive in Jaipur and relax at the hotel.",
             },
             {
               day: "Day 4 Jaipur Sightseeing & Departure",
               title: "Jaipur Sightseeing & Departure",
-              details:
+              detail:
                 "Visit Amber Fort, City Palace, and Hawa Mahal. Later, transfer to the airport or railway station for departure.",
             },
           ],
@@ -1875,79 +1875,79 @@ export const toursData = {
             {
               day: "Day 1 Arrival in Delhi",
               title: "Arrival in Delhi & Orientation",
-              details:
+              detail:
                 "Arrive in Delhi and check in to your hotel. Attend an evening briefing about the Char Dham Yatra and visit Akshardham Temple. Overnight stay in Delhi.",
             },
             {
               day: "Day 2 Delhi to Haridwar",
               title: "Haridwar – Gateway to the Gods",
-              details:
+              detail:
                 "Drive to Haridwar (5-6 hrs). Visit Har Ki Pauri and witness the mesmerizing Ganga Aarti in the evening. Overnight stay in Haridwar.",
             },
             {
               day: "Day 3 Haridwar to Badrinath",
               title: "Journey to Badrinath",
-              details:
+              detail:
                 "Early morning scenic drive through the Himalayas to Badrinath. En route, stop at Devprayag and Rudraprayag — confluences of sacred rivers. Overnight stay in Badrinath.",
             },
             {
               day: "Day 4 Badrinath Temple Visit",
               title: "Divine Badrinath Darshan",
-              details:
+              detail:
                 "Attend early morning prayers at the Badrinath Temple, dedicated to Lord Vishnu. Visit Mana Village — the last Indian village before the Tibet border. Evening at leisure.",
             },
             {
               day: "Day 5 Fly to Dwarka",
               title: "Badrinath to Dwarka via Ahmedabad",
-              details:
+              detail:
                 "Fly from Dehradun to Ahmedabad and transfer to Dwarka (8 hrs). Rest upon arrival and prepare for next day’s temple visit.",
             },
             {
               day: "Day 6 Dwarka & Bet Dwarka Visit",
               title: "Sacred Dwarka Exploration",
-              details:
+              detail:
                 "Visit the Dwarkadhish Temple, Nageshwar Jyotirlinga, and Bet Dwarka Island. Attend evening aarti on the Dwarka Ghat. Overnight stay in Dwarka.",
             },
             {
               day: "Day 7 Fly to Puri",
               title: "Dwarka to Puri via Bhubaneswar",
-              details:
+              detail:
                 "Fly to Bhubaneswar and drive to Puri. Relax by the beach or attend the evening aarti at Jagannath Temple.",
             },
             {
               day: "Day 8 Puri & Konark Excursion",
               title: "Divine Puri & Sun Temple Visit",
-              details:
+              detail:
                 "Attend morning darshan at Jagannath Temple. Later, visit Konark Sun Temple and Chandrabhaga Beach. Overnight stay in Puri.",
             },
             {
               day: "Day 9 Puri to Rameswaram",
               title: "Fly to Madurai & Drive to Rameswaram",
-              details:
+              detail:
                 "Fly to Madurai and drive to Rameswaram. Check into your hotel and rest after a long travel day.",
             },
             {
               day: "Day 10 Rameswaram Temple Visit",
               title: "Rameswaram Darshan & Dhanushkodi",
-              details:
+              detail:
                 "Visit the Ramanathaswamy Temple for early morning rituals. Explore Dhanushkodi Beach and the ancient floating stone bridge site. Overnight stay in Rameswaram.",
             },
             {
               day: "Day 11 Return to Madurai",
               title: "Madurai Sightseeing & Leisure",
-              details:
+              detail:
                 "Drive back to Madurai and explore Meenakshi Temple and the local markets. Overnight stay in Madurai.",
             },
             {
               day: "Day 12 Fly Back to Delhi",
               title: "Return to Delhi",
-              details:
+              detail:
                 "Board your flight to Delhi. Evening free for shopping or optional visit to India Gate and local temples.",
             },
             {
               day: "Day 13 Departure",
               title: "Farewell with Blessings",
-              details:
+              detail:
                 "After breakfast, transfer to the airport for your onward journey. Depart with divine memories and blessings from the four sacred dhams.",
             },
           ],
@@ -2004,91 +2004,91 @@ export const toursData = {
             {
               day: "Day 1 Arrival in Somnath",
               title: "Somnath Temple Darshan",
-              details:
+              detail:
                 "Arrive in Somnath, Gujarat. Visit the first Jyotirlinga — Somnath Temple, located on the shores of the Arabian Sea. Attend evening aarti. Overnight stay in Somnath.",
             },
             {
               day: "Day 2 Dwarka & Nageshwar Visit",
               title: "Nageshwar Jyotirlinga",
-              details:
+              detail:
                 "Drive to Dwarka and visit the Nageshwar Jyotirlinga Temple, one of the 12 sacred Shiva shrines. Explore Dwarkadhish Temple and Gomti Ghat. Overnight in Dwarka.",
             },
             {
               day: "Day 3 Fly to Hyderabad",
               title: "Journey to Srisailam",
-              details:
+              detail:
                 "Fly to Hyderabad and drive to Srisailam. En route, visit scenic views of the Krishna River valley. Overnight stay in Srisailam.",
             },
             {
               day: "Day 4 Mallikarjun Temple",
               title: "Mallikarjun Jyotirlinga Darshan",
-              details:
+              detail:
                 "Attend morning darshan at Mallikarjun Temple, situated on the banks of the Krishna River. Explore nearby sacred sites before returning to Hyderabad. Overnight in Hyderabad.",
             },
             {
               day: "Day 5 Fly to Indore",
               title: "Omkareshwar Temple Visit",
-              details:
+              detail:
                 "Fly to Indore and drive to Omkareshwar (3 hrs). Visit the temple situated on an island in the Narmada River shaped like the Hindu symbol 'Om'. Overnight stay in Omkareshwar.",
             },
             {
               day: "Day 6 Ujjain Mahakaleshwar",
               title: "Mahakaleshwar Jyotirlinga Darshan",
-              details:
+              detail:
                 "Drive to Ujjain (3 hrs). Attend early morning Bhasma Aarti at Mahakaleshwar Temple, one of the most revered Jyotirlingas. Evening leisure. Overnight in Ujjain.",
             },
             {
               day: "Day 7 Pune & Bhimashankar",
               title: "Bhimashankar Jyotirlinga Darshan",
-              details:
+              detail:
                 "Fly to Pune and drive to Bhimashankar (4 hrs). Visit the Bhimashankar Temple nestled in the Sahyadri Hills. Overnight stay in Pune.",
             },
             {
               day: "Day 8 Nashik Trimbakeshwar",
               title: "Trimbakeshwar Jyotirlinga Darshan",
-              details:
+              detail:
                 "Drive to Nashik and visit the Trimbakeshwar Temple, located near the origin of the Godavari River. Explore Panchavati and Sita Gufa. Overnight stay in Nashik.",
             },
             {
               day: "Day 9 Varanasi – Kashi Vishwanath",
               title: "Sacred Ganga & Vishwanath Darshan",
-              details:
+              detail:
                 "Fly to Varanasi and visit the Kashi Vishwanath Temple. Take an evening boat ride on the Ganges and witness the famous Ganga Aarti. Overnight in Varanasi.",
             },
             {
               day: "Day 10 Deoghar – Baidyanath Temple",
               title: "Baidyanath Jyotirlinga Darshan",
-              details:
+              detail:
                 "Fly to Deoghar and visit Baidyanath Dham, one of the most powerful Shiva shrines. Attend rituals and explore nearby Basukinath Temple. Overnight in Deoghar.",
             },
             {
               day: "Day 11 Kedarnath",
               title: "Journey to Kedarnath",
-              details:
+              detail:
                 "Fly to Dehradun and drive to Sonprayag. Trek or take a helicopter to Kedarnath for darshan at the Himalayan Jyotirlinga. Overnight stay near Kedarnath.",
             },
             {
               day: "Day 12 Return from Kedarnath",
               title: "Back to Rishikesh",
-              details:
+              detail:
                 "Return from Kedarnath to Rishikesh via Rudraprayag. Rest and enjoy Ganga Aarti at Parmarth Niketan Ashram. Overnight in Rishikesh.",
             },
             {
               day: "Day 13 Rameswaram Temple",
               title: "Rameswaram Jyotirlinga Darshan",
-              details:
+              detail:
                 "Fly to Madurai and drive to Rameswaram. Visit Ramanathaswamy Temple, where Lord Rama worshipped Shiva. Overnight stay in Rameswaram.",
             },
             {
               day: "Day 14 Grishneshwar Temple",
               title: "Grishneshwar Jyotirlinga Darshan",
-              details:
+              detail:
                 "Fly to Aurangabad and visit Grishneshwar Temple near the Ellora Caves, marking the completion of your 12 Jyotirlinga pilgrimage. Overnight in Aurangabad.",
             },
             {
               day: "Day 15 Reflection & Departure",
               title: "Departure from Mumbai",
-              details:
+              detail:
                 "Drive to Mumbai and spend time reflecting on your spiritual journey. Depart with divine blessings and unforgettable experiences.",
             },
           ],

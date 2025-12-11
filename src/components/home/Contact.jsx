@@ -91,7 +91,13 @@ export default function ContactUsSection() {
                 <div>
                   <h4 className="font-semibold text-xl">Call</h4>
                   <a href="tel:+919337124745" className="text-teal-50 hover:text-white transition-colors block">
-                    +91 82496 20746
+                    +91 9338336867
+                  </a>
+                  <a href="tel:+918249620746" className="text-teal-50 hover:text-white transition-colors block">
+                    +91 8249620746
+                  </a>
+                  <a href="tel:+917752036737" className="text-teal-50 hover:text-white transition-colors block">
+                    +91 7752036737
                   </a>
                 </div>
               </div>
@@ -100,8 +106,8 @@ export default function ContactUsSection() {
                 <FaWhatsapp className="text-2xl mt-1 text-teal-200 flex-shrink-0" />
                 <div>
                   <h4 className="font-semibold text-xl">WhatsApp</h4>
-                  <a href="https://wa.me/917752036737" className="text-teal-50 hover:text-white transition-colors block">
-                    +91 7752036737 
+                  <a href="https://wa.me/919338336837" className="text-teal-50 hover:text-white transition-colors block">
+                    +91 9338336837 
                   </a>
                 </div>
               </div>

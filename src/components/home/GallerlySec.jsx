@@ -175,9 +175,9 @@ export default function GallerySection() {
 
                 {/* Image Title */}
                 <div className="absolute bottom-0 left-0 right-0 p-4 transform translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <h3 className="text-white font-semibold text-lg">
+                  {/* <h3 className="text-white font-semibold text-lg">
                     {image.title}
-                  </h3>
+                  </h3> */}
                   <div className="mt-1 flex items-center text-teal-300 text-sm">
                     <FaSearch className="mr-1" />
                     <span>Click to view</span>
@@ -185,9 +185,9 @@ export default function GallerySection() {
                 </div>
 
                 {/* Category Badge */}
-                <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-teal-800 text-xs font-medium px-2.5 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                {/* <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-teal-800 text-xs font-medium px-2.5 py-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   {image.category}
-                </div>
+                </div> */}
               </div>
             </motion.div>
           ))}

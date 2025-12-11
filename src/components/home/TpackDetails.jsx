@@ -29,7 +29,7 @@ export default function TourDetailsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-teal-50 to-white">
+    <div className="bg-gradient-to-br from-teal-50 to-white">
       {/* Hero Banner */}
       <div className="relative h-96 md:h-[500px] overflow-hidden">
         <div 
@@ -83,7 +83,7 @@ export default function TourDetailsPage() {
                     className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100"
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.5, delay: pkg.id * 0.1 }}
+                    // transition={{ duration: 0.5, delay: pkg.id * 0.1 }}
                     whileHover={{ y: -5 }}
                   >
                     <div className="relative">
@@ -133,7 +133,7 @@ export default function TourDetailsPage() {
                         </motion.button>
                         <motion.button
                           onClick={() =>
-                            (window.location.href = "tel:+917752036737")
+                            (window.location.href = "tel:+919338336867")
                           }
                           className="flex-1 bg-white border border-teal-500 text-teal-700 font-medium py-2.5 px-4 rounded-full text-sm shadow-sm hover:bg-teal-50 transition-all duration-300"
                           whileHover={{ scale: 1.02 }}
@@ -200,7 +200,7 @@ export default function TourDetailsPage() {
                   </div>
                   <div>
                     <p className="text-sm opacity-80">Call us now</p>
-                    <p className="font-semibold">+91 7752036737</p>
+                    <p className="font-semibold">+91 9338336867</p>
                   </div>
                 </div>
                 
@@ -216,7 +216,7 @@ export default function TourDetailsPage() {
               </div>
               
               <motion.button
-                onClick={() => (window.location.href = "tel:+917752036737")}
+                onClick={() => (window.location.href = "tel:+919338336867")}
                 className="mt-6 w-full bg-white text-teal-700 font-semibold py-3 px-6 rounded-full shadow-md hover:shadow-lg transition-all duration-300"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}

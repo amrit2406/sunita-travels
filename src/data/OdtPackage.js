@@ -159,7 +159,7 @@ export const toursData = {
           name: "1 Night 2 Days Koraput Tribal Tour",
           days: 2,
           nights: 1,
-          img: "https://scontent.fbbi4-1.fna.fbcdn.net/v/t1.6435-9/28951602_1346724312098386_9211954123996397568_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3ujXOpcubeIQ7kNvwEbcgHV&_nc_oc=AdlNJAC6lRy2IK_y3ReUBKkasjE7fmyHQyqT_TTA6nALPPU7b59l18H_-W4803Mrdkg&_nc_zt=23&_nc_ht=scontent.fbbi4-1.fna&_nc_gid=VP-GEYBytZVAjHi1bx24dg&oh=00_Afdnq3DUcddceVdm3QcZRiQeNPJpMn5MEU_MGCMBe6gHow&oe=6929BBD0",
+          img: "https://i.pinimg.com/originals/5d/ae/7e/5dae7eabdaadb6a3110b6dfbc92937ed.jpg",
           start: "Koraput",
           end: "Koraput",
           description:
@@ -443,7 +443,7 @@ export const toursData = {
           name: "1 Night 2 Days Chandipur & Panchalingeswar Getaway",
           days: 2,
           nights: 1,
-          img: "https://images.pexels.com/photos/1406995/pexels-photo-1406995.jpeg",
+          img: "https://www.shutterstock.com/image-photo/view-replica-jagannath-temple-balasore-600nw-2383449783.jpg",
           start: "Balasore",
           end: "Balasore",
           description:
@@ -465,7 +465,7 @@ export const toursData = {
           name: "3 Nights 4 Days Balasore Heritage & Coastal Experience",
           days: 4,
           nights: 3,
-          img: "https://images.pexels.com/photos/1406995/pexels-photo-1406995.jpeg",
+          img: "https://images.pexels.com/photos/27023253/pexels-photo-27023253/free-photo-of-view-of-the-emami-jagannath-temple-balasore-india.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
           start: "Bhubaneswar",
           end: "Balasore",
           description:

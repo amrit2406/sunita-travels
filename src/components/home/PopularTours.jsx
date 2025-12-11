@@ -1,10 +1,10 @@
-import React from "react";
+import React, { useRef } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
 import { motion } from "framer-motion";
 import "swiper/css";
 import "swiper/css/navigation";
-import { Phone, ArrowRight, MapPin } from "lucide-react";
+import { Phone, ArrowRight, ArrowLeft, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import { tours } from "../../data/Odtour";
 
@@ -52,13 +52,6 @@ const PopularTours = ({ showHeading = true }) => {
 
           {/* gradient fade bottom */}
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
-
-          {/* Floating Label (Green Accent) */}
-          {/* <div
-            className={`absolute top-4 left-4 bg-white/90 backdrop-blur-md text-xs font-semibold ${GREEN_ACCENT} uppercase px-3 py-1 rounded-full shadow-md border ${GREEN_BORDER_LIGHT}`}
-          >
-            {tour.days}D / {tour.nights}N
-          </div> */}
         </div>
 
         {/* CONTENT SECTION (Layered effect) */}
@@ -67,14 +60,6 @@ const PopularTours = ({ showHeading = true }) => {
           <h3 className="text-xl font-bold text-zinc-900 leading-snug mb-6 group-hover:text-teal-700 transition-colors duration-300">
             {tour.name}
           </h3>
-
-          {/* Route */}
-          {/* <div className="flex items-center gap-2 text-sm text-zinc-600 mb-4">
-            <MapPin size={16} className="text-emerald-600" />
-            <span>
-              {tour.start} → {tour.end}
-            </span>
-          </div> */}
 
           {/* Description */}
           {tour.description && (
@@ -93,7 +78,7 @@ const PopularTours = ({ showHeading = true }) => {
             </Link>
 
             <a
-              href="tel:+919337124745"
+              href="tel:+919338336867"
               className={`flex-1 flex items-center justify-center gap-2 border border-zinc-300 text-zinc-700 py-3 rounded-xl font-semibold hover:border-emerald-600 hover:text-emerald-700 hover:shadow-md transition-all duration-300`}
             >
               <Phone size={16} /> Call
@@ -103,6 +88,10 @@ const PopularTours = ({ showHeading = true }) => {
       </motion.div>
     </SwiperSlide>
   );
+
+  // Create refs for navigation buttons
+  const prevRef = useRef(null);
+  const nextRef = useRef(null);
 
   return (
     <section
@@ -138,7 +127,7 @@ const PopularTours = ({ showHeading = true }) => {
               variants={itemVariants}
               className="mt-6 text-lg text-zinc-600 font-light max-w-5xl mx-auto leading-relaxed"
             >
-              Explore Odisha’s timeless charm — from sacred temples and golden
+              Explore Odisha's timeless charm — from sacred temples and golden
               beaches to tranquil lakes and tribal heartlands. Experience
               culture, spirituality, and nature in perfect harmony.
             </motion.p>
@@ -151,18 +140,8 @@ const PopularTours = ({ showHeading = true }) => {
           whileInView="show"
           viewport={{ once: true, amount: 0.15 }}
           variants={containerVariants}
+          className="relative"
         >
-          {/* <motion.h3
-            variants={itemVariants}
-            className="text-3xl md:text-4xl font-bold tracking-wide text-zinc-800 mb-8 text-left"
-          >
-            Odisha
-            <div className="flex justify-start mt-3">
-              <div className="w-8 h-1 bg-teal-600 rounded-full mr-1" />
-              <div className="w-16 h-1 bg-emerald-400 rounded-full" />
-            </div>
-          </motion.h3> */}
-
           <Swiper
             modules={[Autoplay, Navigation]}
             spaceBetween={30}
@@ -174,10 +153,41 @@ const PopularTours = ({ showHeading = true }) => {
               1024: { slidesPerView: 3, spaceBetween: 32 },
               1280: { slidesPerView: 4, spaceBetween: 16 },
             }}
+            navigation={true}
+            onSwiper={(swiper) => {
+              setTimeout(() => {
+                swiper.params.navigation.prevEl = prevRef.current;
+                swiper.params.navigation.nextEl = nextRef.current;
+
+                swiper.navigation.destroy();
+                swiper.navigation.init();
+                swiper.navigation.update();
+              });
+            }}
+            onBeforeInit={(swiper) => {
+              swiper.params.navigation.prevEl = prevRef.current;
+              swiper.params.navigation.nextEl = nextRef.current;
+            }}
             className="tour-swiper"
           >
             {duplicatedTours.map(renderTourCard)}
           </Swiper>
+
+          {/* Custom Navigation Buttons - Responsive Design */}
+          <button
+            ref={prevRef}
+            className="absolute left-2 md:left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-r from-teal-600 to-emerald-500 text-white flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
+            aria-label="Previous slide"
+          >
+            <ArrowLeft className="w-5 h-5 md:w-6 md:h-6" />
+          </button>
+          <button
+            ref={nextRef}
+            className="absolute right-2 md:right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 md:w-12 md:h-12 rounded-full bg-gradient-to-r from-teal-600 to-emerald-500 text-white flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110"
+            aria-label="Next slide"
+          >
+            <ArrowRight className="w-5 h-5 md:w-6 md:h-6" />
+          </button>
         </motion.div>
       </div>
     </section>

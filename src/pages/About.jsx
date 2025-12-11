@@ -40,7 +40,7 @@ export default function AboutPage() {
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
             Since 2023, <strong>Sunita Travels</strong> has been curating
             exceptional travel experiences across{" "}
-            <strong>Odisha, Eastern India, and the world</strong>. We bring
+            <strong>Odisha, India, and the world</strong>. We bring
             together authentic local culture, seamless service, and personalized
             luxury — turning every journey into a story worth remembering.
           </p>
@@ -163,7 +163,7 @@ export default function AboutPage() {
                 At <strong>Sunita Travels</strong>, our mission is to craft
                 journeys that inspire, connect, and enrich. We aim to showcase
                 the cultural depth, natural beauty, and heartfelt hospitality of{" "}
-                <strong>Odisha</strong> and <strong>Eastern India</strong>
+                <strong>Odisha</strong> and <strong>India </strong>
                 while ensuring every traveler experiences comfort, authenticity,
                 and care.
               </p>
@@ -191,7 +191,7 @@ export default function AboutPage() {
               </h3>
               <p className="text-gray-600 leading-relaxed">
                 To become{" "}
-                <strong>Eastern India’s most trusted travel brand</strong>,
+                <strong>India’s most trusted travel brand</strong>,
                 known globally for curating meaningful adventures — from the
                 serene coasts of Odisha to the world’s most breathtaking
                 destinations. We envision journeys that go beyond sightseeing,

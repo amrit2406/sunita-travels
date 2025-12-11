@@ -42,7 +42,7 @@ export default function TourPackage() {
 
   if (!tour) {
     return (
-      <div className="min-h-screen flex items-center justify-center p-8 bg-gradient-to-br from-teal-50 to-white">
+      <div className="flex items-center justify-center p-8 bg-gradient-to-br from-teal-50 to-white">
         <motion.div 
           className="max-w-xl text-center bg-white rounded-2xl shadow-sm p-8 border border-gray-100"
           initial={{ opacity: 0, scale: 0.9 }}
@@ -267,7 +267,7 @@ export default function TourPackage() {
                   </div>
                   <div>
                     <p className="text-sm opacity-80">Call us now</p>
-                    <p className="font-semibold">+91 7752036737</p>
+                    <p className="font-semibold">+91 9338336867</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -283,7 +283,7 @@ export default function TourPackage() {
                 </div>
               </div>
               <motion.button
-                onClick={() => (window.location.href = "tel:+917752036737")}
+                onClick={() => (window.location.href = "tel:+919338336867")}
                 className="mt-6 w-full bg-white text-teal-700 font-semibold py-3 px-6 rounded-full shadow-md hover:shadow-lg transition-all duration-300"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}

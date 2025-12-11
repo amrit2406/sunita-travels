@@ -156,7 +156,7 @@ function Testi2() {
             variants={itemVariants}
             className="mt-6 text-lg text-gray-600 max-w-2xl mx-auto"
           >
-            Real experiences from real travelers who choose Eastern India Travels for their journey
+            Real experiences from real travelers who choose Sunita Travels for their journey
           </motion.p>
         </motion.div>
         

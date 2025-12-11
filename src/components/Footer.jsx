@@ -29,7 +29,7 @@ export default function Footer() {
   };
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "919338336867 ";
+    const phoneNumber = "919338336837";
     const message = encodeURIComponent(
       `Booking Request:
         Name: ${form.name}
@@ -75,7 +75,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <FaPhoneAlt className="text-teal-400 text-xl" />
-                <span>+91 7752036737</span>
+                <span>+91 9338336867</span>
               </div>
             </address>
           </div>
@@ -87,7 +87,7 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-400">
               <li>
                 <Link
-                  href="/"
+                  to="/"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Home
@@ -95,7 +95,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/tours"
+                  to="/tours"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Tours
@@ -103,7 +103,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/gallery"
+                  to="/gallery"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Gallery
@@ -111,7 +111,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/destination"
+                  to="/destination"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Destination
@@ -119,7 +119,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  to="/contact"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Contact
@@ -127,7 +127,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/blog"
+                  to="/blog"
                   className="hover:text-amber-500 transition-colors duration-300"
                 >
                   Blog
@@ -154,7 +154,7 @@ export default function Footer() {
         </div>
 
         {/* Middle Columns: Tour Packages */}
-        <div className="lg:col-span-2 grid grid-cols-2 gap-8 text-gray-400">
+        <div className="lg:col-span-2 grid grid-cols-2 gap-2 text-gray-400">
           <div>
             <h4 className="text-lg font-semibold text-white mb-2">Odisha</h4>
             <p className="flex flex-col gap-1">
@@ -260,7 +260,7 @@ export default function Footer() {
 
         {/* Right Column: Booking Form */}
         <motion.div
-          className="bg-gray-800 p-6 rounded-xl shadow-lg space-y-4"
+          className="bg-gray-800 p-4 rounded-xl shadow-lg space-y-4"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}

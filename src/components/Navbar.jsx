@@ -6,7 +6,7 @@ import { Menu, X, Phone, Mail, MapPin, Instagram } from "lucide-react";
 // React Icons Imports (Rx for Remix Icon, Fa for Font Awesome)
 import {
   RxHome,       // Home
-  RxInfoCircled ,       // About
+  RxInfoCircled, // About
   RxGlobe,      // International
   RxImage,      // Gallery
   RxPencil2,    // Blogs (Pencil icon)
@@ -23,8 +23,8 @@ import logo from "../assets/st-logo2.svg";
 
 const navLinks = [
   { name: "Home", href: "/", icon: RxHome },
-  { name: "About", href: "/about", icon: RxInfoCircled  },
-  { name: "Tours & Packages", href: "/tours", icon: FaPlaneDeparture }, // Font Awesome
+  { name: "About", href: "/about", icon: RxInfoCircled },
+  { name: "Tours & Packages", href: "/tours", icon: FaPlaneDeparture },
   { name: "International", href: "/destination", icon: RxGlobe },
   { name: "Gallery", href: "/gallery", icon: RxImage },
   { name: "Blogs", href: "/blog", icon: RxPencil2 },
@@ -32,7 +32,7 @@ const navLinks = [
   {
     name: "Book Now",
     href: "/booking",
-    icon: FaTicketAlt, // Font Awesome
+    icon: FaTicketAlt,
     style:
       "bg-gradient-to-r from-teal-600 to-emerald-500 text-white px-5 py-2.5 rounded-full font-semibold shadow-md hover:shadow-lg transition-all duration-300 flex items-center gap-2",
   },
@@ -43,13 +43,13 @@ export default function Navbar() {
 
   // Common Icon Component updated for React Icons
   const NavIcon = ({ Icon }) => (
-    <Icon className="w-5 h-5" /> // React Icons sizing is often controlled by Tailwind class
+    <Icon className="w-5 h-5" />
   );
 
   return (
     <>
       {/* Topbar (No changes here, Lucide icons are kept for simplicity) */}
-      <div className="hidden md:block w-full bg-gradient-to-r from-teal-800 to-emerald-700 text-white text-sm py-2 px-6 fixed top-0 z-50">
+      <div className="hidden lg:block w-full bg-gradient-to-r from-teal-800 to-emerald-700 text-white text-sm py-2 px-6 fixed top-0 z-50">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           {/* Left: Contact Info */}
           <div className="flex flex-wrap gap-6 items-center">
@@ -59,7 +59,7 @@ export default function Navbar() {
             </div>
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4" />
-              <span>+91 7752036737</span>
+              <span>+91 9338336867</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4" />
@@ -82,7 +82,7 @@ export default function Navbar() {
       </div>
 
       {/* Main Navbar */}
-      <nav className="fixed w-full z-40 bg-white shadow-sm mt-0 md:mt-9 backdrop-blur-sm bg-white/90">
+      <nav className="fixed w-full z-40 bg-white shadow-sm mt-0 lg:mt-9 backdrop-blur-sm bg-white/90">
         <div className="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
@@ -94,7 +94,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex gap-8 items-center">
+          <div className="hidden lg:flex gap-6 xl:gap-8 items-center">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -112,9 +112,9 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Mobile Hamburger */}
+          {/* Tablet & Mobile Hamburger */}
           <button
-            className="md:hidden focus:outline-none"
+            className="lg:hidden focus:outline-none"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >
@@ -126,13 +126,13 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Mobile Menu */}
+        {/* Tablet & Mobile Menu */}
         {menuOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-white shadow-lg py-4 px-6 rounded-b-lg border-t border-gray-100"
+            className="lg:hidden bg-white shadow-lg py-4 px-6 rounded-b-lg border-t border-gray-100"
           >
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
@@ -157,7 +157,7 @@ export default function Navbar() {
       </nav>
 
       {/* Spacer to prevent content overlap */}
-      <div className="md:h-28 h-20"></div>
+      <div className="h-20 lg:h-[7.25rem]"></div>
     </>
   );
 }

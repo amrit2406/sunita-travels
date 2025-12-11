@@ -170,7 +170,7 @@ function TravelGuides() {
                 Ready to Explore Odisha?
               </h3>
               <p className="text-teal-100 text-lg mb-8 max-w-2xl mx-auto">
-                Join thousands of travelers who've discovered the beauty of Eastern India with our expertly crafted journeys.
+                Join thousands of travelers who've discovered the beauty of India with our expertly crafted journeys.
               </p>
 
               <Link

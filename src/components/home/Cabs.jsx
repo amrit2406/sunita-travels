@@ -15,6 +15,7 @@ import c3 from "../../assets/c3.png";
 import c4 from "../../assets/c4.png";
 import c5 from "../../assets/c5.png";
 import c6 from "../../assets/c6.png";
+import c9 from "../../assets/c9.png";
 import m1 from "../../assets/m1.png";
 import m2 from "../../assets/m2.png";
 import m3 from "../../assets/m3.png";
@@ -164,6 +165,22 @@ const cabData = [
       "For large groups and corporate events. Equipped with charging points and ample space for luggage.",
     details: {
       seats: 26,
+      price24hr: "₹ 15,000",
+      amenities: [
+        "With 1 driver",
+        "Bottled Water (2)",
+        "24*7 support",
+      ],
+    },
+  },
+  {
+    id: 9,
+    name: "SML Bus 40",
+    image: c9,
+    description:
+      "For large groups and corporate events. Equipped with charging points and ample space for luggage.",
+    details: {
+      seats: 40 ,
       price24hr: "₹ 15,000",
       amenities: [
         "With 1 driver",

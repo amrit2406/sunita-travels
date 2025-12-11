@@ -1,0 +1,3 @@
+popular tour -> tourpackage -> tour details
+popular tour2 -> ptpackage -> ptpdetails
+tour -> tpackdetails -> tpddetails
